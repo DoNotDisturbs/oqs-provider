@@ -325,33 +325,75 @@ static OQS_SIGALG_CONSTANTS oqs_sigalg_list[] = {
     {0xfedb, 256, TLS1_3_VERSION, 0},
     {0xfedf, 256, TLS1_3_VERSION, 0},
     {0xfee0, 256, TLS1_3_VERSION, 0},
-    {0xff32, 128, TLS1_3_VERSION, 0},
-    {0xff36, 128, TLS1_3_VERSION, 0},
-    {0xff33, 128, TLS1_3_VERSION, 0},
-    {0xff37, 128, TLS1_3_VERSION, 0},
-    {0xff34, 192, TLS1_3_VERSION, 0},
-    {0xff38, 192, TLS1_3_VERSION, 0},
-    {0xff35, 256, TLS1_3_VERSION, 0},
-    {0xff39, 256, TLS1_3_VERSION, 0},
+    {0xff7b, 128, TLS1_3_VERSION, 0},
+    {0xff7c, 128, TLS1_3_VERSION, 0},
+    {0xff7d, 128, TLS1_3_VERSION, 0},
+    {0xff7e, 128, TLS1_3_VERSION, 0},
+    {0xff7f, 192, TLS1_3_VERSION, 0},
+    {0xff80, 192, TLS1_3_VERSION, 0},
+    {0xff81, 256, TLS1_3_VERSION, 0},
+    {0xff82, 256, TLS1_3_VERSION, 0},
     {0xff53, 128, TLS1_3_VERSION, 0},
-    {0xff0e, 128, -1, 0},
-    {0xff1a, 128, -1, 0},
-    {0xff0f, 128, TLS1_3_VERSION, 0},
-    {0xff1b, 128, TLS1_3_VERSION, 0},
-    {0xff12, 128, -1, 0},
-    {0xff1e, 128, -1, 0},
-    {0xff13, 128, TLS1_3_VERSION, 0},
-    {0xff1f, 128, TLS1_3_VERSION, 0},
-    {0xff3a, 128, TLS1_3_VERSION, 0},
-    {0xff3b, 128, TLS1_3_VERSION, 0},
-    {0xff3e, 128, TLS1_3_VERSION, 0},
-    {0xff3f, 128, TLS1_3_VERSION, 0},
-    {0xff42, 128, TLS1_3_VERSION, 0},
-    {0xff43, 128, TLS1_3_VERSION, 0},
-    {0xff4c, 192, TLS1_3_VERSION, 0},
-    {0xff4d, 192, TLS1_3_VERSION, 0},
-    {0xff51, 256, TLS1_3_VERSION, 0},
-    {0xff52, 256, TLS1_3_VERSION, 0},
+    {0xff83, 128, -1, 0},
+    {0xff84, 128, -1, 0},
+    {0xff85, 128, -1, 0},
+    {0xff86, 128, -1, 0},
+    {0xff87, 192, -1, 0},
+    {0xff88, 192, -1, 0},
+    {0xff89, 256, -1, 0},
+    {0xff8a, 256, -1, 0},
+    {0xff8b, 128, -1, 0},
+    {0xff8c, 128, -1, 0},
+    {0xff8d, 128, TLS1_3_VERSION, 0},
+    {0xff8e, 128, TLS1_3_VERSION, 0},
+    {0xff8f, 192, -1, 0},
+    {0xff90, 192, -1, 0},
+    {0xff91, 256, -1, 0},
+    {0xff92, 256, -1, 0},
+    {0xff93, 128, -1, 0},
+    {0xff94, 128, -1, 0},
+    {0xff95, 128, TLS1_3_VERSION, 0},
+    {0xff96, 128, TLS1_3_VERSION, 0},
+    {0xff97, 192, -1, 0},
+    {0xff98, 192, -1, 0},
+    {0xff99, 256, -1, 0},
+    {0xff9a, 256, -1, 0},
+    {0xff9b, 128, -1, 0},
+    {0xff9c, 128, -1, 0},
+    {0xff9d, 128, -1, 0},
+    {0xff9e, 128, -1, 0},
+    {0xff9f, 128, TLS1_3_VERSION, 0},
+    {0xffa0, 128, TLS1_3_VERSION, 0},
+    {0xffa1, 128, -1, 0},
+    {0xffa2, 128, -1, 0},
+    {0xffa3, 128, -1, 0},
+    {0xffa4, 128, -1, 0},
+    {0xffa5, 128, -1, 0},
+    {0xffa6, 128, -1, 0},
+    {0xffa7, 192, -1, 0},
+    {0xffa8, 192, -1, 0},
+    {0xffa9, 192, -1, 0},
+    {0xffaa, 192, -1, 0},
+    {0xffab, 192, TLS1_3_VERSION, 0},
+    {0xffac, 192, TLS1_3_VERSION, 0},
+    {0xffad, 192, -1, 0},
+    {0xffae, 192, -1, 0},
+    {0xffaf, 192, -1, 0},
+    {0xffb0, 192, -1, 0},
+    {0xffb1, 192, -1, 0},
+    {0xffb2, 192, -1, 0},
+    {0xffb3, 256, -1, 0},
+    {0xffb4, 256, -1, 0},
+    {0xffb5, 256, -1, 0},
+    {0xffb6, 256, -1, 0},
+    {0xffb7, 256, TLS1_3_VERSION, 0},
+    {0xffb8, 256, TLS1_3_VERSION, 0},
+    {0xffb9, 256, -1, 0},
+    {0xffba, 256, -1, 0},
+    {0xffbb, 256, -1, 0},
+    {0xffbc, 256, -1, 0},
+    {0xffbd, 256, -1, 0},
+    {0xffbe, 256, -1, 0},
     {0x0911, 128, TLS1_3_VERSION, 0},
     {0x0912, 128, TLS1_3_VERSION, 0},
     {0x0913, 192, TLS1_3_VERSION, 0},
@@ -364,12 +406,102 @@ static OQS_SIGALG_CONSTANTS oqs_sigalg_list[] = {
     {0x091A, 192, TLS1_3_VERSION, 0},
     {0x091B, 256, TLS1_3_VERSION, 0},
     {0x091C, 256, TLS1_3_VERSION, 0},
-    {0xff63, 128, TLS1_3_VERSION, 0},
-    {0xff64, 128, TLS1_3_VERSION, 0},
-    {0xff6b, 192, TLS1_3_VERSION, 0},
-    {0xff6c, 192, TLS1_3_VERSION, 0},
-    {0xff73, 256, TLS1_3_VERSION, 0},
-    {0xff74, 256, TLS1_3_VERSION, 0},
+    {0xffbf, 128, TLS1_3_VERSION, 0},
+    {0xffc0, 128, TLS1_3_VERSION, 0},
+    {0xffc1, 128, -1, 0},
+    {0xffc2, 128, -1, 0},
+    {0xffc3, 128, -1, 0},
+    {0xffc4, 128, -1, 0},
+    {0xffc5, 128, -1, 0},
+    {0xffc6, 128, -1, 0},
+    {0xffc7, 128, -1, 0},
+    {0xffc8, 128, -1, 0},
+    {0xffc9, 128, -1, 0},
+    {0xffca, 128, -1, 0},
+    {0xffcb, 192, TLS1_3_VERSION, 0},
+    {0xffcc, 192, TLS1_3_VERSION, 0},
+    {0xffcd, 192, -1, 0},
+    {0xffce, 192, -1, 0},
+    {0xffcf, 192, -1, 0},
+    {0xffd0, 192, -1, 0},
+    {0xffd1, 192, -1, 0},
+    {0xffd2, 192, -1, 0},
+    {0xffd3, 192, -1, 0},
+    {0xffd4, 192, -1, 0},
+    {0xffd5, 192, -1, 0},
+    {0xffd6, 192, -1, 0},
+    {0xffd7, 256, TLS1_3_VERSION, 0},
+    {0xffd8, 256, TLS1_3_VERSION, 0},
+    {0xffd9, 256, -1, 0},
+    {0xffda, 256, -1, 0},
+    {0xffdb, 256, -1, 0},
+    {0xffdc, 256, -1, 0},
+    {0xffdd, 256, -1, 0},
+    {0xffde, 256, -1, 0},
+    {0xffdf, 256, -1, 0},
+    {0xffe0, 256, -1, 0},
+    {0xffe1, 256, -1, 0},
+    {0xffe2, 256, -1, 0},
+    {0xffe3, 128, -1, 0},
+    {0xffe4, 128, TLS1_3_VERSION, 0},
+    {0xffe5, 192, -1, 0},
+    {0xffe6, 192, -1, 0},
+    {0xffe7, 256, -1, 0},
+    {0xffe8, 256, -1, 0},
+    {0xffe9, 128, -1, 0},
+    {0xffea, 128, -1, 0},
+    {0xffeb, 192, -1, 0},
+    {0xffec, 192, -1, 0},
+    {0xffed, 256, -1, 0},
+    {0xffee, 256, -1, 0},
+    {0xffef, 128, -1, 0},
+    {0xfff0, 128, TLS1_3_VERSION, 0},
+    {0xfff1, 192, -1, 0},
+    {0xfff2, 192, -1, 0},
+    {0xfff3, 256, -1, 0},
+    {0xfff4, 256, -1, 0},
+    {0xfff5, 128, -1, 0},
+    {0xfff6, 128, -1, 0},
+    {0xfff7, 192, -1, 0},
+    {0xfff8, 192, -1, 0},
+    {0xfff9, 256, -1, 0},
+    {0xfffa, 256, -1, 0},
+    {0xfffb, 128, -1, 0},
+    {0xfffc, 128, -1, 0},
+    {0xfffd, 128, -1, 0},
+    {0xfffe, 128, TLS1_3_VERSION, 0},
+    {0xffff, 128, -1, 0},
+    {0xff50, 128, -1, 0},
+    {0xfebf, 128, -1, 0},
+    {0xfe9f, 128, -1, 0},
+    {0xfe9e, 128, -1, 0},
+    {0xfe9d, 128, -1, 0},
+    {0xfe9c, 192, -1, 0},
+    {0xfe9b, 192, -1, 0},
+    {0xfe9a, 192, -1, 0},
+    {0xfe99, 192, -1, 0},
+    {0xfe2f, 192, -1, 0},
+    {0xfe2e, 192, -1, 0},
+    {0xfe2d, 192, -1, 0},
+    {0xfe2c, 192, -1, 0},
+    {0xfe2b, 192, -1, 0},
+    {0xfe2a, 192, -1, 0},
+    {0xfe26, 256, -1, 0},
+    {0xfe25, 256, -1, 0},
+    {0xfe24, 256, -1, 0},
+    {0xfe23, 256, -1, 0},
+    {0xfe22, 256, -1, 0},
+    {0xfe14, 256, -1, 0},
+    {0xfe13, 256, -1, 0},
+    {0xfe12, 256, -1, 0},
+    {0xfe11, 256, -1, 0},
+    {0xfe10, 256, -1, 0},
+    {0xfe0a, 128, TLS1_3_VERSION, 0},
+    {0xfe09, 128, TLS1_3_VERSION, 0},
+    {0xfe08, 192, -1, 0},
+    {0xfe07, 192, -1, 0},
+    {0xfe06, 256, -1, 0},
+    {0xfe05, 256, -1, 0},
     ///// OQS_TEMPLATE_FRAGMENT_SIGALG_ASSIGNMENTS_END
 };
 
@@ -610,114 +742,487 @@ int oqs_patch_codepoints() {
     if (getenv("OQS_CODEPOINT_CROSSRSDP128BALANCED"))
         oqs_sigalg_list[25].code_point =
             atoi(getenv("OQS_CODEPOINT_CROSSRSDP128BALANCED"));
+    if (getenv("OQS_CODEPOINT_OV_IS"))
+        oqs_sigalg_list[26].code_point = atoi(getenv("OQS_CODEPOINT_OV_IS"));
+    if (getenv("OQS_CODEPOINT_P256_OV_IS"))
+        oqs_sigalg_list[27].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_OV_IS"));
+    if (getenv("OQS_CODEPOINT_OV_IP"))
+        oqs_sigalg_list[28].code_point = atoi(getenv("OQS_CODEPOINT_OV_IP"));
+    if (getenv("OQS_CODEPOINT_P256_OV_IP"))
+        oqs_sigalg_list[29].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_OV_IP"));
+    if (getenv("OQS_CODEPOINT_OV_III"))
+        oqs_sigalg_list[30].code_point = atoi(getenv("OQS_CODEPOINT_OV_III"));
+    if (getenv("OQS_CODEPOINT_P384_OV_III"))
+        oqs_sigalg_list[31].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_OV_III"));
+    if (getenv("OQS_CODEPOINT_OV_V"))
+        oqs_sigalg_list[32].code_point = atoi(getenv("OQS_CODEPOINT_OV_V"));
+    if (getenv("OQS_CODEPOINT_P521_OV_V"))
+        oqs_sigalg_list[33].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_OV_V"));
     if (getenv("OQS_CODEPOINT_OV_IS_PKC"))
-        oqs_sigalg_list[26].code_point =
+        oqs_sigalg_list[34].code_point =
             atoi(getenv("OQS_CODEPOINT_OV_IS_PKC"));
     if (getenv("OQS_CODEPOINT_P256_OV_IS_PKC"))
-        oqs_sigalg_list[27].code_point =
+        oqs_sigalg_list[35].code_point =
             atoi(getenv("OQS_CODEPOINT_P256_OV_IS_PKC"));
     if (getenv("OQS_CODEPOINT_OV_IP_PKC"))
-        oqs_sigalg_list[28].code_point =
+        oqs_sigalg_list[36].code_point =
             atoi(getenv("OQS_CODEPOINT_OV_IP_PKC"));
     if (getenv("OQS_CODEPOINT_P256_OV_IP_PKC"))
-        oqs_sigalg_list[29].code_point =
+        oqs_sigalg_list[37].code_point =
             atoi(getenv("OQS_CODEPOINT_P256_OV_IP_PKC"));
+    if (getenv("OQS_CODEPOINT_OV_III_PKC"))
+        oqs_sigalg_list[38].code_point =
+            atoi(getenv("OQS_CODEPOINT_OV_III_PKC"));
+    if (getenv("OQS_CODEPOINT_P384_OV_III_PKC"))
+        oqs_sigalg_list[39].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_OV_III_PKC"));
+    if (getenv("OQS_CODEPOINT_OV_V_PKC"))
+        oqs_sigalg_list[40].code_point = atoi(getenv("OQS_CODEPOINT_OV_V_PKC"));
+    if (getenv("OQS_CODEPOINT_P521_OV_V_PKC"))
+        oqs_sigalg_list[41].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_OV_V_PKC"));
     if (getenv("OQS_CODEPOINT_OV_IS_PKC_SKC"))
-        oqs_sigalg_list[30].code_point =
+        oqs_sigalg_list[42].code_point =
             atoi(getenv("OQS_CODEPOINT_OV_IS_PKC_SKC"));
     if (getenv("OQS_CODEPOINT_P256_OV_IS_PKC_SKC"))
-        oqs_sigalg_list[31].code_point =
+        oqs_sigalg_list[43].code_point =
             atoi(getenv("OQS_CODEPOINT_P256_OV_IS_PKC_SKC"));
     if (getenv("OQS_CODEPOINT_OV_IP_PKC_SKC"))
-        oqs_sigalg_list[32].code_point =
+        oqs_sigalg_list[44].code_point =
             atoi(getenv("OQS_CODEPOINT_OV_IP_PKC_SKC"));
     if (getenv("OQS_CODEPOINT_P256_OV_IP_PKC_SKC"))
-        oqs_sigalg_list[33].code_point =
+        oqs_sigalg_list[45].code_point =
             atoi(getenv("OQS_CODEPOINT_P256_OV_IP_PKC_SKC"));
-    if (getenv("OQS_CODEPOINT_SNOVA2454"))
-        oqs_sigalg_list[34].code_point =
-            atoi(getenv("OQS_CODEPOINT_SNOVA2454"));
-    if (getenv("OQS_CODEPOINT_P256_SNOVA2454"))
-        oqs_sigalg_list[35].code_point =
-            atoi(getenv("OQS_CODEPOINT_P256_SNOVA2454"));
-    if (getenv("OQS_CODEPOINT_SNOVA2454ESK"))
-        oqs_sigalg_list[36].code_point =
-            atoi(getenv("OQS_CODEPOINT_SNOVA2454ESK"));
-    if (getenv("OQS_CODEPOINT_P256_SNOVA2454ESK"))
-        oqs_sigalg_list[37].code_point =
-            atoi(getenv("OQS_CODEPOINT_P256_SNOVA2454ESK"));
-    if (getenv("OQS_CODEPOINT_SNOVA37172"))
-        oqs_sigalg_list[38].code_point =
-            atoi(getenv("OQS_CODEPOINT_SNOVA37172"));
-    if (getenv("OQS_CODEPOINT_P256_SNOVA37172"))
-        oqs_sigalg_list[39].code_point =
-            atoi(getenv("OQS_CODEPOINT_P256_SNOVA37172"));
-    if (getenv("OQS_CODEPOINT_SNOVA2455"))
-        oqs_sigalg_list[40].code_point =
-            atoi(getenv("OQS_CODEPOINT_SNOVA2455"));
-    if (getenv("OQS_CODEPOINT_P384_SNOVA2455"))
-        oqs_sigalg_list[41].code_point =
-            atoi(getenv("OQS_CODEPOINT_P384_SNOVA2455"));
-    if (getenv("OQS_CODEPOINT_SNOVA2965"))
-        oqs_sigalg_list[42].code_point =
-            atoi(getenv("OQS_CODEPOINT_SNOVA2965"));
-    if (getenv("OQS_CODEPOINT_P521_SNOVA2965"))
-        oqs_sigalg_list[43].code_point =
-            atoi(getenv("OQS_CODEPOINT_P521_SNOVA2965"));
+    if (getenv("OQS_CODEPOINT_OV_III_PKC_SKC"))
+        oqs_sigalg_list[46].code_point =
+            atoi(getenv("OQS_CODEPOINT_OV_III_PKC_SKC"));
+    if (getenv("OQS_CODEPOINT_P384_OV_III_PKC_SKC"))
+        oqs_sigalg_list[47].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_OV_III_PKC_SKC"));
+    if (getenv("OQS_CODEPOINT_OV_V_PKC_SKC"))
+        oqs_sigalg_list[48].code_point =
+            atoi(getenv("OQS_CODEPOINT_OV_V_PKC_SKC"));
+    if (getenv("OQS_CODEPOINT_P521_OV_V_PKC_SKC"))
+        oqs_sigalg_list[49].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_OV_V_PKC_SKC"));
+    if (getenv("OQS_CODEPOINT_SNOVA1K"))
+        oqs_sigalg_list[50].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1K"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1K"))
+        oqs_sigalg_list[51].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1K"));
+    if (getenv("OQS_CODEPOINT_SNOVA1KA"))
+        oqs_sigalg_list[52].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1KA"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1KA"))
+        oqs_sigalg_list[53].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1KA"));
+    if (getenv("OQS_CODEPOINT_SNOVA1B"))
+        oqs_sigalg_list[54].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1B"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1B"))
+        oqs_sigalg_list[55].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1B"));
+    if (getenv("OQS_CODEPOINT_SNOVA1BA"))
+        oqs_sigalg_list[56].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1BA"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1BA"))
+        oqs_sigalg_list[57].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1BA"));
+    if (getenv("OQS_CODEPOINT_SNOVA1S"))
+        oqs_sigalg_list[58].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1S"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1S"))
+        oqs_sigalg_list[59].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1S"));
+    if (getenv("OQS_CODEPOINT_SNOVA1SA"))
+        oqs_sigalg_list[60].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA1SA"));
+    if (getenv("OQS_CODEPOINT_P256_SNOVA1SA"))
+        oqs_sigalg_list[61].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SNOVA1SA"));
+    if (getenv("OQS_CODEPOINT_SNOVA3K"))
+        oqs_sigalg_list[62].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3K"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3K"))
+        oqs_sigalg_list[63].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3K"));
+    if (getenv("OQS_CODEPOINT_SNOVA3KA"))
+        oqs_sigalg_list[64].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3KA"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3KA"))
+        oqs_sigalg_list[65].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3KA"));
+    if (getenv("OQS_CODEPOINT_SNOVA3B"))
+        oqs_sigalg_list[66].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3B"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3B"))
+        oqs_sigalg_list[67].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3B"));
+    if (getenv("OQS_CODEPOINT_SNOVA3BA"))
+        oqs_sigalg_list[68].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3BA"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3BA"))
+        oqs_sigalg_list[69].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3BA"));
+    if (getenv("OQS_CODEPOINT_SNOVA3S"))
+        oqs_sigalg_list[70].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3S"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3S"))
+        oqs_sigalg_list[71].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3S"));
+    if (getenv("OQS_CODEPOINT_SNOVA3SA"))
+        oqs_sigalg_list[72].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA3SA"));
+    if (getenv("OQS_CODEPOINT_P384_SNOVA3SA"))
+        oqs_sigalg_list[73].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SNOVA3SA"));
+    if (getenv("OQS_CODEPOINT_SNOVA5K"))
+        oqs_sigalg_list[74].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5K"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5K"))
+        oqs_sigalg_list[75].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5K"));
+    if (getenv("OQS_CODEPOINT_SNOVA5KA"))
+        oqs_sigalg_list[76].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5KA"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5KA"))
+        oqs_sigalg_list[77].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5KA"));
+    if (getenv("OQS_CODEPOINT_SNOVA5B"))
+        oqs_sigalg_list[78].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5B"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5B"))
+        oqs_sigalg_list[79].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5B"));
+    if (getenv("OQS_CODEPOINT_SNOVA5BA"))
+        oqs_sigalg_list[80].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5BA"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5BA"))
+        oqs_sigalg_list[81].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5BA"));
+    if (getenv("OQS_CODEPOINT_SNOVA5S"))
+        oqs_sigalg_list[82].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5S"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5S"))
+        oqs_sigalg_list[83].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5S"));
+    if (getenv("OQS_CODEPOINT_SNOVA5SA"))
+        oqs_sigalg_list[84].code_point = atoi(getenv("OQS_CODEPOINT_SNOVA5SA"));
+    if (getenv("OQS_CODEPOINT_P521_SNOVA5SA"))
+        oqs_sigalg_list[85].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SNOVA5SA"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2128S"))
-        oqs_sigalg_list[44].code_point =
+        oqs_sigalg_list[86].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2128S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2128F"))
-        oqs_sigalg_list[45].code_point =
+        oqs_sigalg_list[87].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2128F"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2192S"))
-        oqs_sigalg_list[46].code_point =
+        oqs_sigalg_list[88].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2192S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2192F"))
-        oqs_sigalg_list[47].code_point =
+        oqs_sigalg_list[89].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2192F"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2256S"))
-        oqs_sigalg_list[48].code_point =
+        oqs_sigalg_list[90].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2256S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHA2256F"))
-        oqs_sigalg_list[49].code_point =
+        oqs_sigalg_list[91].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHA2256F"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE128S"))
-        oqs_sigalg_list[50].code_point =
+        oqs_sigalg_list[92].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE128S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE128F"))
-        oqs_sigalg_list[51].code_point =
+        oqs_sigalg_list[93].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE128F"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE192S"))
-        oqs_sigalg_list[52].code_point =
+        oqs_sigalg_list[94].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE192S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE192F"))
-        oqs_sigalg_list[53].code_point =
+        oqs_sigalg_list[95].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE192F"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE256S"))
-        oqs_sigalg_list[54].code_point =
+        oqs_sigalg_list[96].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE256S"));
     if (getenv("OQS_CODEPOINT_SLHDSASHAKE256F"))
-        oqs_sigalg_list[55].code_point =
+        oqs_sigalg_list[97].code_point =
             atoi(getenv("OQS_CODEPOINT_SLHDSASHAKE256F"));
-    if (getenv("OQS_CODEPOINT_MQOM2CAT1GF16FASTR5"))
-        oqs_sigalg_list[56].code_point =
-            atoi(getenv("OQS_CODEPOINT_MQOM2CAT1GF16FASTR5"));
-    if (getenv("OQS_CODEPOINT_P256_MQOM2CAT1GF16FASTR5"))
-        oqs_sigalg_list[57].code_point =
-            atoi(getenv("OQS_CODEPOINT_P256_MQOM2CAT1GF16FASTR5"));
-    if (getenv("OQS_CODEPOINT_MQOM2CAT3GF16FASTR5"))
-        oqs_sigalg_list[58].code_point =
-            atoi(getenv("OQS_CODEPOINT_MQOM2CAT3GF16FASTR5"));
-    if (getenv("OQS_CODEPOINT_P384_MQOM2CAT3GF16FASTR5"))
-        oqs_sigalg_list[59].code_point =
-            atoi(getenv("OQS_CODEPOINT_P384_MQOM2CAT3GF16FASTR5"));
-    if (getenv("OQS_CODEPOINT_MQOM2CAT5GF16FASTR5"))
-        oqs_sigalg_list[60].code_point =
-            atoi(getenv("OQS_CODEPOINT_MQOM2CAT5GF16FASTR5"));
-    if (getenv("OQS_CODEPOINT_P521_MQOM2CAT5GF16FASTR5"))
-        oqs_sigalg_list[61].code_point =
-            atoi(getenv("OQS_CODEPOINT_P521_MQOM2CAT5GF16FASTR5"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF16FASTCT"))
+        oqs_sigalg_list[98].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16FASTCT"))
+        oqs_sigalg_list[99].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF16FASTOT"))
+        oqs_sigalg_list[100].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16FASTOT"))
+        oqs_sigalg_list[101].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF16SHORTCT"))
+        oqs_sigalg_list[102].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16SHORTCT"))
+        oqs_sigalg_list[103].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF16SHORTOT"))
+        oqs_sigalg_list[104].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16SHORTOT"))
+        oqs_sigalg_list[105].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF2SHORTERCT"))
+        oqs_sigalg_list[106].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF2SHORTERCT"))
+        oqs_sigalg_list[107].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT1GF2SHORTEROT"))
+        oqs_sigalg_list[108].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT1GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF2SHORTEROT"))
+        oqs_sigalg_list[109].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_MQOM3CAT1GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF16FASTCT"))
+        oqs_sigalg_list[110].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16FASTCT"))
+        oqs_sigalg_list[111].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF16FASTOT"))
+        oqs_sigalg_list[112].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16FASTOT"))
+        oqs_sigalg_list[113].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF16SHORTCT"))
+        oqs_sigalg_list[114].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16SHORTCT"))
+        oqs_sigalg_list[115].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF16SHORTOT"))
+        oqs_sigalg_list[116].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16SHORTOT"))
+        oqs_sigalg_list[117].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF2SHORTERCT"))
+        oqs_sigalg_list[118].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF2SHORTERCT"))
+        oqs_sigalg_list[119].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT3GF2SHORTEROT"))
+        oqs_sigalg_list[120].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT3GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF2SHORTEROT"))
+        oqs_sigalg_list[121].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_MQOM3CAT3GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF16FASTCT"))
+        oqs_sigalg_list[122].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16FASTCT"))
+        oqs_sigalg_list[123].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16FASTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF16FASTOT"))
+        oqs_sigalg_list[124].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16FASTOT"))
+        oqs_sigalg_list[125].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16FASTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF16SHORTCT"))
+        oqs_sigalg_list[126].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16SHORTCT"))
+        oqs_sigalg_list[127].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16SHORTCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF16SHORTOT"))
+        oqs_sigalg_list[128].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16SHORTOT"))
+        oqs_sigalg_list[129].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF16SHORTOT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF2SHORTERCT"))
+        oqs_sigalg_list[130].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF2SHORTERCT"))
+        oqs_sigalg_list[131].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF2SHORTERCT"));
+    if (getenv("OQS_CODEPOINT_MQOM3CAT5GF2SHORTEROT"))
+        oqs_sigalg_list[132].code_point =
+            atoi(getenv("OQS_CODEPOINT_MQOM3CAT5GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF2SHORTEROT"))
+        oqs_sigalg_list[133].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_MQOM3CAT5GF2SHORTEROT"));
+    if (getenv("OQS_CODEPOINT_FAEST128S"))
+        oqs_sigalg_list[134].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST128S"));
+    if (getenv("OQS_CODEPOINT_FAEST128F"))
+        oqs_sigalg_list[135].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST128F"));
+    if (getenv("OQS_CODEPOINT_FAEST192S"))
+        oqs_sigalg_list[136].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST192S"));
+    if (getenv("OQS_CODEPOINT_FAEST192F"))
+        oqs_sigalg_list[137].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST192F"));
+    if (getenv("OQS_CODEPOINT_FAEST256S"))
+        oqs_sigalg_list[138].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST256S"));
+    if (getenv("OQS_CODEPOINT_FAEST256F"))
+        oqs_sigalg_list[139].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAEST256F"));
+    if (getenv("OQS_CODEPOINT_FAESTEM128S"))
+        oqs_sigalg_list[140].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM128S"));
+    if (getenv("OQS_CODEPOINT_FAESTEM128F"))
+        oqs_sigalg_list[141].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM128F"));
+    if (getenv("OQS_CODEPOINT_FAESTEM192S"))
+        oqs_sigalg_list[142].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM192S"));
+    if (getenv("OQS_CODEPOINT_FAESTEM192F"))
+        oqs_sigalg_list[143].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM192F"));
+    if (getenv("OQS_CODEPOINT_FAESTEM256S"))
+        oqs_sigalg_list[144].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM256S"));
+    if (getenv("OQS_CODEPOINT_FAESTEM256F"))
+        oqs_sigalg_list[145].code_point =
+            atoi(getenv("OQS_CODEPOINT_FAESTEM256F"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT1SHORT"))
+        oqs_sigalg_list[146].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT1SHORT"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT1FAST"))
+        oqs_sigalg_list[147].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT1FAST"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT3SHORT"))
+        oqs_sigalg_list[148].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT3SHORT"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT3FAST"))
+        oqs_sigalg_list[149].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT3FAST"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT5SHORT"))
+        oqs_sigalg_list[150].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT5SHORT"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT5FAST"))
+        oqs_sigalg_list[151].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT5FAST"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT1SHORTCIPHERPOW"))
+        oqs_sigalg_list[152].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT1SHORTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT1FASTCIPHERPOW"))
+        oqs_sigalg_list[153].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT1FASTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT3SHORTCIPHERPOW"))
+        oqs_sigalg_list[154].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT3SHORTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT3FASTCIPHERPOW"))
+        oqs_sigalg_list[155].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT3FASTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT5SHORTCIPHERPOW"))
+        oqs_sigalg_list[156].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT5SHORTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_SDITHCAT5FASTCIPHERPOW"))
+        oqs_sigalg_list[157].code_point =
+            atoi(getenv("OQS_CODEPOINT_SDITHCAT5FASTCIPHERPOW"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q127L3V156M54AES"))
+        oqs_sigalg_list[158].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q127L3V156M54AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q127L3V156M54SHAKE"))
+        oqs_sigalg_list[159].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q127L3V156M54SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q127L10V540M60AES"))
+        oqs_sigalg_list[160].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q127L10V540M60AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q127L10V540M60SHAKE"))
+        oqs_sigalg_list[161].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q127L10V540M60SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q31L3V165M60AES"))
+        oqs_sigalg_list[162].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q31L3V165M60AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q31L3V165M60SHAKE"))
+        oqs_sigalg_list[163].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q31L3V165M60SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q31L10V600M70AES"))
+        oqs_sigalg_list[164].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q31L10V600M70AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q31L10V600M70SHAKE"))
+        oqs_sigalg_list[165].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q31L10V600M70SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q7L10V740M100AES"))
+        oqs_sigalg_list[166].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q7L10V740M100AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV1Q7L10V740M100SHAKE"))
+        oqs_sigalg_list[167].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV1Q7L10V740M100SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q127L3V228M78AES"))
+        oqs_sigalg_list[168].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q127L3V228M78AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q127L3V228M78SHAKE"))
+        oqs_sigalg_list[169].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q127L3V228M78SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q127L10V820M90AES"))
+        oqs_sigalg_list[170].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q127L10V820M90AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q127L10V820M90SHAKE"))
+        oqs_sigalg_list[171].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q127L10V820M90SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q31L3V246M87AES"))
+        oqs_sigalg_list[172].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q31L3V246M87AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q31L3V246M87SHAKE"))
+        oqs_sigalg_list[173].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q31L3V246M87SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q31L10V890M100AES"))
+        oqs_sigalg_list[174].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q31L10V890M100AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q31L10V890M100SHAKE"))
+        oqs_sigalg_list[175].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q31L10V890M100SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q7L10V1100M140AES"))
+        oqs_sigalg_list[176].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q7L10V1100M140AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV3Q7L10V1100M140SHAKE"))
+        oqs_sigalg_list[177].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV3Q7L10V1100M140SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q127L3V306M105AES"))
+        oqs_sigalg_list[178].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q127L3V306M105AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q127L3V306M105SHAKE"))
+        oqs_sigalg_list[179].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q127L3V306M105SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q127L10V1040M110AES"))
+        oqs_sigalg_list[180].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q127L10V1040M110AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q127L10V1040M110SHAKE"))
+        oqs_sigalg_list[181].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q127L10V1040M110SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q31L3V324M114AES"))
+        oqs_sigalg_list[182].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q31L3V324M114AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q31L3V324M114SHAKE"))
+        oqs_sigalg_list[183].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q31L3V324M114SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q31L10V1120M120AES"))
+        oqs_sigalg_list[184].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q31L10V1120M120AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q31L10V1120M120SHAKE"))
+        oqs_sigalg_list[185].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q31L10V1120M120SHAKE"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q7L10V1490M190AES"))
+        oqs_sigalg_list[186].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q7L10V1490M190AES"));
+    if (getenv("OQS_CODEPOINT_QRUOV5Q7L10V1490M190SHAKE"))
+        oqs_sigalg_list[187].code_point =
+            atoi(getenv("OQS_CODEPOINT_QRUOV5Q7L10V1490M190SHAKE"));
+    if (getenv("OQS_CODEPOINT_SQISIGNP3243"))
+        oqs_sigalg_list[188].code_point =
+            atoi(getenv("OQS_CODEPOINT_SQISIGNP3243"));
+    if (getenv("OQS_CODEPOINT_P256_SQISIGNP3243"))
+        oqs_sigalg_list[189].code_point =
+            atoi(getenv("OQS_CODEPOINT_P256_SQISIGNP3243"));
+    if (getenv("OQS_CODEPOINT_SQISIGNP50027"))
+        oqs_sigalg_list[190].code_point =
+            atoi(getenv("OQS_CODEPOINT_SQISIGNP50027"));
+    if (getenv("OQS_CODEPOINT_P384_SQISIGNP50027"))
+        oqs_sigalg_list[191].code_point =
+            atoi(getenv("OQS_CODEPOINT_P384_SQISIGNP50027"));
+    if (getenv("OQS_CODEPOINT_SQISIGNP66417"))
+        oqs_sigalg_list[192].code_point =
+            atoi(getenv("OQS_CODEPOINT_SQISIGNP66417"));
+    if (getenv("OQS_CODEPOINT_P521_SQISIGNP66417"))
+        oqs_sigalg_list[193].code_point =
+            atoi(getenv("OQS_CODEPOINT_P521_SQISIGNP66417"));
     ///// OQS_TEMPLATE_FRAGMENT_CODEPOINT_PATCHING_END
     return 1;
 }
@@ -802,138 +1307,559 @@ static const OSSL_PARAM oqs_param_sigalg_list[][12] = {
                      p521_falconpadded1024, "1.3.9999.3.20", 16),
 #endif
 #ifdef OQS_ENABLE_SIG_mayo_1
-    OQS_SIGALG_ENTRY(mayo1, mayo1, mayo1, "1.3.9999.8.1.3", 17),
-    OQS_SIGALG_ENTRY(p256_mayo1, p256_mayo1, p256_mayo1, "1.3.9999.8.1.4", 18),
+    OQS_SIGALG_ENTRY(mayo1, mayo1, mayo1, "1.3.9999.8.1.5", 17),
+    OQS_SIGALG_ENTRY(p256_mayo1, p256_mayo1, p256_mayo1, "1.3.9999.8.1.6", 18),
 #endif
 #ifdef OQS_ENABLE_SIG_mayo_2
-    OQS_SIGALG_ENTRY(mayo2, mayo2, mayo2, "1.3.9999.8.2.3", 19),
-    OQS_SIGALG_ENTRY(p256_mayo2, p256_mayo2, p256_mayo2, "1.3.9999.8.2.4", 20),
+    OQS_SIGALG_ENTRY(mayo2, mayo2, mayo2, "1.3.9999.8.2.5", 19),
+    OQS_SIGALG_ENTRY(p256_mayo2, p256_mayo2, p256_mayo2, "1.3.9999.8.2.6", 20),
 #endif
 #ifdef OQS_ENABLE_SIG_mayo_3
-    OQS_SIGALG_ENTRY(mayo3, mayo3, mayo3, "1.3.9999.8.3.3", 21),
-    OQS_SIGALG_ENTRY(p384_mayo3, p384_mayo3, p384_mayo3, "1.3.9999.8.3.4", 22),
+    OQS_SIGALG_ENTRY(mayo3, mayo3, mayo3, "1.3.9999.8.3.5", 21),
+    OQS_SIGALG_ENTRY(p384_mayo3, p384_mayo3, p384_mayo3, "1.3.9999.8.3.6", 22),
 #endif
 #ifdef OQS_ENABLE_SIG_mayo_5
-    OQS_SIGALG_ENTRY(mayo5, mayo5, mayo5, "1.3.9999.8.5.3", 23),
-    OQS_SIGALG_ENTRY(p521_mayo5, p521_mayo5, p521_mayo5, "1.3.9999.8.5.4", 24),
+    OQS_SIGALG_ENTRY(mayo5, mayo5, mayo5, "1.3.9999.8.5.5", 23),
+    OQS_SIGALG_ENTRY(p521_mayo5, p521_mayo5, p521_mayo5, "1.3.9999.8.5.6", 24),
 #endif
 #ifdef OQS_ENABLE_SIG_cross_rsdp_128_balanced
     OQS_SIGALG_ENTRY(CROSSrsdp128balanced, CROSSrsdp128balanced,
                      CROSSrsdp128balanced, "1.3.6.1.4.1.62245.2.1.1.2.2", 25),
 #endif
+#ifdef OQS_ENABLE_SIG_uov_ov_Is
+    OQS_SIGALG_ENTRY(OV_Is, OV_Is, OV_Is, "1.3.9999.9.1.3", 26),
+    OQS_SIGALG_ENTRY(p256_OV_Is, p256_OV_Is, p256_OV_Is, "1.3.9999.9.1.4", 27),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_Ip
+    OQS_SIGALG_ENTRY(OV_Ip, OV_Ip, OV_Ip, "1.3.9999.9.2.3", 28),
+    OQS_SIGALG_ENTRY(p256_OV_Ip, p256_OV_Ip, p256_OV_Ip, "1.3.9999.9.2.4", 29),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_III
+    OQS_SIGALG_ENTRY(OV_III, OV_III, OV_III, "1.3.9999.9.3.3", 30),
+    OQS_SIGALG_ENTRY(p384_OV_III, p384_OV_III, p384_OV_III, "1.3.9999.9.3.4",
+                     31),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_V
+    OQS_SIGALG_ENTRY(OV_V, OV_V, OV_V, "1.3.9999.9.4.3", 32),
+    OQS_SIGALG_ENTRY(p521_OV_V, p521_OV_V, p521_OV_V, "1.3.9999.9.4.4", 33),
+#endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Is_pkc
-    OQS_SIGALG_ENTRY(OV_Is_pkc, OV_Is_pkc, OV_Is_pkc, "1.3.9999.9.5.1", 26),
+    OQS_SIGALG_ENTRY(OV_Is_pkc, OV_Is_pkc, OV_Is_pkc, "1.3.9999.9.5.3", 34),
     OQS_SIGALG_ENTRY(p256_OV_Is_pkc, p256_OV_Is_pkc, p256_OV_Is_pkc,
-                     "1.3.9999.9.5.2", 27),
+                     "1.3.9999.9.5.4", 35),
 #endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Ip_pkc
-    OQS_SIGALG_ENTRY(OV_Ip_pkc, OV_Ip_pkc, OV_Ip_pkc, "1.3.9999.9.6.1", 28),
+    OQS_SIGALG_ENTRY(OV_Ip_pkc, OV_Ip_pkc, OV_Ip_pkc, "1.3.9999.9.6.3", 36),
     OQS_SIGALG_ENTRY(p256_OV_Ip_pkc, p256_OV_Ip_pkc, p256_OV_Ip_pkc,
-                     "1.3.9999.9.6.2", 29),
+                     "1.3.9999.9.6.4", 37),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_III_pkc
+    OQS_SIGALG_ENTRY(OV_III_pkc, OV_III_pkc, OV_III_pkc, "1.3.9999.9.7.3", 38),
+    OQS_SIGALG_ENTRY(p384_OV_III_pkc, p384_OV_III_pkc, p384_OV_III_pkc,
+                     "1.3.9999.9.7.4", 39),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_V_pkc
+    OQS_SIGALG_ENTRY(OV_V_pkc, OV_V_pkc, OV_V_pkc, "1.3.9999.9.8.3", 40),
+    OQS_SIGALG_ENTRY(p521_OV_V_pkc, p521_OV_V_pkc, p521_OV_V_pkc,
+                     "1.3.9999.9.8.4", 41),
 #endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Is_pkc_skc
     OQS_SIGALG_ENTRY(OV_Is_pkc_skc, OV_Is_pkc_skc, OV_Is_pkc_skc,
-                     "1.3.9999.9.9.1", 30),
+                     "1.3.9999.9.9.3", 42),
     OQS_SIGALG_ENTRY(p256_OV_Is_pkc_skc, p256_OV_Is_pkc_skc, p256_OV_Is_pkc_skc,
-                     "1.3.9999.9.9.2", 31),
+                     "1.3.9999.9.9.4", 43),
 #endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Ip_pkc_skc
     OQS_SIGALG_ENTRY(OV_Ip_pkc_skc, OV_Ip_pkc_skc, OV_Ip_pkc_skc,
-                     "1.3.9999.9.10.1", 32),
+                     "1.3.9999.9.10.3", 44),
     OQS_SIGALG_ENTRY(p256_OV_Ip_pkc_skc, p256_OV_Ip_pkc_skc, p256_OV_Ip_pkc_skc,
-                     "1.3.9999.9.10.2", 33),
+                     "1.3.9999.9.10.4", 45),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_4
-    OQS_SIGALG_ENTRY(snova2454, snova2454, snova2454, "1.3.9999.10.1.1", 34),
-    OQS_SIGALG_ENTRY(p256_snova2454, p256_snova2454, p256_snova2454,
-                     "1.3.9999.10.1.2", 35),
+#ifdef OQS_ENABLE_SIG_uov_ov_III_pkc_skc
+    OQS_SIGALG_ENTRY(OV_III_pkc_skc, OV_III_pkc_skc, OV_III_pkc_skc,
+                     "1.3.9999.9.11.3", 46),
+    OQS_SIGALG_ENTRY(p384_OV_III_pkc_skc, p384_OV_III_pkc_skc,
+                     p384_OV_III_pkc_skc, "1.3.9999.9.11.4", 47),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_4_esk
-    OQS_SIGALG_ENTRY(snova2454esk, snova2454esk, snova2454esk,
-                     "1.3.9999.10.3.1", 36),
-    OQS_SIGALG_ENTRY(p256_snova2454esk, p256_snova2454esk, p256_snova2454esk,
-                     "1.3.9999.10.3.2", 37),
+#ifdef OQS_ENABLE_SIG_uov_ov_V_pkc_skc
+    OQS_SIGALG_ENTRY(OV_V_pkc_skc, OV_V_pkc_skc, OV_V_pkc_skc,
+                     "1.3.9999.9.12.3", 48),
+    OQS_SIGALG_ENTRY(p521_OV_V_pkc_skc, p521_OV_V_pkc_skc, p521_OV_V_pkc_skc,
+                     "1.3.9999.9.12.4", 49),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_37_17_2
-    OQS_SIGALG_ENTRY(snova37172, snova37172, snova37172, "1.3.9999.10.5.1", 38),
-    OQS_SIGALG_ENTRY(p256_snova37172, p256_snova37172, p256_snova37172,
-                     "1.3.9999.10.5.2", 39),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_K
+    OQS_SIGALG_ENTRY(snova1k, snova1k, snova1k, "1.3.9999.10.13.1", 50),
+    OQS_SIGALG_ENTRY(p256_snova1k, p256_snova1k, p256_snova1k,
+                     "1.3.9999.10.13.2", 51),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_5
-    OQS_SIGALG_ENTRY(snova2455, snova2455, snova2455, "1.3.9999.10.10.1", 40),
-    OQS_SIGALG_ENTRY(p384_snova2455, p384_snova2455, p384_snova2455,
-                     "1.3.9999.10.10.2", 41),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_K_AES
+    OQS_SIGALG_ENTRY(snova1ka, snova1ka, snova1ka, "1.3.9999.10.14.1", 52),
+    OQS_SIGALG_ENTRY(p256_snova1ka, p256_snova1ka, p256_snova1ka,
+                     "1.3.9999.10.14.2", 53),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_29_6_5
-    OQS_SIGALG_ENTRY(snova2965, snova2965, snova2965, "1.3.9999.10.12.1", 42),
-    OQS_SIGALG_ENTRY(p521_snova2965, p521_snova2965, p521_snova2965,
-                     "1.3.9999.10.12.2", 43),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_B
+    OQS_SIGALG_ENTRY(snova1b, snova1b, snova1b, "1.3.9999.10.15.1", 54),
+    OQS_SIGALG_ENTRY(p256_snova1b, p256_snova1b, p256_snova1b,
+                     "1.3.9999.10.15.2", 55),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_B_AES
+    OQS_SIGALG_ENTRY(snova1ba, snova1ba, snova1ba, "1.3.9999.10.16.1", 56),
+    OQS_SIGALG_ENTRY(p256_snova1ba, p256_snova1ba, p256_snova1ba,
+                     "1.3.9999.10.16.2", 57),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_S
+    OQS_SIGALG_ENTRY(snova1s, snova1s, snova1s, "1.3.9999.10.17.1", 58),
+    OQS_SIGALG_ENTRY(p256_snova1s, p256_snova1s, p256_snova1s,
+                     "1.3.9999.10.17.2", 59),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_S_AES
+    OQS_SIGALG_ENTRY(snova1sa, snova1sa, snova1sa, "1.3.9999.10.18.1", 60),
+    OQS_SIGALG_ENTRY(p256_snova1sa, p256_snova1sa, p256_snova1sa,
+                     "1.3.9999.10.18.2", 61),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_K
+    OQS_SIGALG_ENTRY(snova3k, snova3k, snova3k, "1.3.9999.10.19.1", 62),
+    OQS_SIGALG_ENTRY(p384_snova3k, p384_snova3k, p384_snova3k,
+                     "1.3.9999.10.19.2", 63),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_K_AES
+    OQS_SIGALG_ENTRY(snova3ka, snova3ka, snova3ka, "1.3.9999.10.20.1", 64),
+    OQS_SIGALG_ENTRY(p384_snova3ka, p384_snova3ka, p384_snova3ka,
+                     "1.3.9999.10.20.2", 65),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_B
+    OQS_SIGALG_ENTRY(snova3b, snova3b, snova3b, "1.3.9999.10.21.1", 66),
+    OQS_SIGALG_ENTRY(p384_snova3b, p384_snova3b, p384_snova3b,
+                     "1.3.9999.10.21.2", 67),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_B_AES
+    OQS_SIGALG_ENTRY(snova3ba, snova3ba, snova3ba, "1.3.9999.10.22.1", 68),
+    OQS_SIGALG_ENTRY(p384_snova3ba, p384_snova3ba, p384_snova3ba,
+                     "1.3.9999.10.22.2", 69),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_S
+    OQS_SIGALG_ENTRY(snova3s, snova3s, snova3s, "1.3.9999.10.23.1", 70),
+    OQS_SIGALG_ENTRY(p384_snova3s, p384_snova3s, p384_snova3s,
+                     "1.3.9999.10.23.2", 71),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_S_AES
+    OQS_SIGALG_ENTRY(snova3sa, snova3sa, snova3sa, "1.3.9999.10.24.1", 72),
+    OQS_SIGALG_ENTRY(p384_snova3sa, p384_snova3sa, p384_snova3sa,
+                     "1.3.9999.10.24.2", 73),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_K
+    OQS_SIGALG_ENTRY(snova5k, snova5k, snova5k, "1.3.9999.10.25.1", 74),
+    OQS_SIGALG_ENTRY(p521_snova5k, p521_snova5k, p521_snova5k,
+                     "1.3.9999.10.25.2", 75),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_K_AES
+    OQS_SIGALG_ENTRY(snova5ka, snova5ka, snova5ka, "1.3.9999.10.26.1", 76),
+    OQS_SIGALG_ENTRY(p521_snova5ka, p521_snova5ka, p521_snova5ka,
+                     "1.3.9999.10.26.2", 77),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_B
+    OQS_SIGALG_ENTRY(snova5b, snova5b, snova5b, "1.3.9999.10.27.1", 78),
+    OQS_SIGALG_ENTRY(p521_snova5b, p521_snova5b, p521_snova5b,
+                     "1.3.9999.10.27.2", 79),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_B_AES
+    OQS_SIGALG_ENTRY(snova5ba, snova5ba, snova5ba, "1.3.9999.10.28.1", 80),
+    OQS_SIGALG_ENTRY(p521_snova5ba, p521_snova5ba, p521_snova5ba,
+                     "1.3.9999.10.28.2", 81),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_S
+    OQS_SIGALG_ENTRY(snova5s, snova5s, snova5s, "1.3.9999.10.29.1", 82),
+    OQS_SIGALG_ENTRY(p521_snova5s, p521_snova5s, p521_snova5s,
+                     "1.3.9999.10.29.2", 83),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_S_AES
+    OQS_SIGALG_ENTRY(snova5sa, snova5sa, snova5sa, "1.3.9999.10.30.1", 84),
+    OQS_SIGALG_ENTRY(p521_snova5sa, p521_snova5sa, p521_snova5sa,
+                     "1.3.9999.10.30.2", 85),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_128s
     OQS_SIGALG_ENTRY(slhdsasha2128s, slhdsasha2128s, slhdsasha2128s,
-                     "2.16.840.1.101.3.4.3.20", 44),
+                     "2.16.840.1.101.3.4.3.20", 86),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_128f
     OQS_SIGALG_ENTRY(slhdsasha2128f, slhdsasha2128f, slhdsasha2128f,
-                     "2.16.840.1.101.3.4.3.21", 45),
+                     "2.16.840.1.101.3.4.3.21", 87),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_192s
     OQS_SIGALG_ENTRY(slhdsasha2192s, slhdsasha2192s, slhdsasha2192s,
-                     "2.16.840.1.101.3.4.3.22", 46),
+                     "2.16.840.1.101.3.4.3.22", 88),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_192f
     OQS_SIGALG_ENTRY(slhdsasha2192f, slhdsasha2192f, slhdsasha2192f,
-                     "2.16.840.1.101.3.4.3.23", 47),
+                     "2.16.840.1.101.3.4.3.23", 89),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_256s
     OQS_SIGALG_ENTRY(slhdsasha2256s, slhdsasha2256s, slhdsasha2256s,
-                     "2.16.840.1.101.3.4.3.24", 48),
+                     "2.16.840.1.101.3.4.3.24", 90),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_256f
     OQS_SIGALG_ENTRY(slhdsasha2256f, slhdsasha2256f, slhdsasha2256f,
-                     "2.16.840.1.101.3.4.3.25", 49),
+                     "2.16.840.1.101.3.4.3.25", 91),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_128s
     OQS_SIGALG_ENTRY(slhdsashake128s, slhdsashake128s, slhdsashake128s,
-                     "2.16.840.1.101.3.4.3.26", 50),
+                     "2.16.840.1.101.3.4.3.26", 92),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_128f
     OQS_SIGALG_ENTRY(slhdsashake128f, slhdsashake128f, slhdsashake128f,
-                     "2.16.840.1.101.3.4.3.27", 51),
+                     "2.16.840.1.101.3.4.3.27", 93),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_192s
     OQS_SIGALG_ENTRY(slhdsashake192s, slhdsashake192s, slhdsashake192s,
-                     "2.16.840.1.101.3.4.3.28", 52),
+                     "2.16.840.1.101.3.4.3.28", 94),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_192f
     OQS_SIGALG_ENTRY(slhdsashake192f, slhdsashake192f, slhdsashake192f,
-                     "2.16.840.1.101.3.4.3.29", 53),
+                     "2.16.840.1.101.3.4.3.29", 95),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_256s
     OQS_SIGALG_ENTRY(slhdsashake256s, slhdsashake256s, slhdsashake256s,
-                     "2.16.840.1.101.3.4.3.30", 54),
+                     "2.16.840.1.101.3.4.3.30", 96),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_shake_256f
     OQS_SIGALG_ENTRY(slhdsashake256f, slhdsashake256f, slhdsashake256f,
-                     "2.16.840.1.101.3.4.3.31", 55),
+                     "2.16.840.1.101.3.4.3.31", 97),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r5
-    OQS_SIGALG_ENTRY(mqom2cat1gf16fastr5, mqom2cat1gf16fastr5,
-                     mqom2cat1gf16fastr5, "1.3.9999.11.1.1", 56),
-    OQS_SIGALG_ENTRY(p256_mqom2cat1gf16fastr5, p256_mqom2cat1gf16fastr5,
-                     p256_mqom2cat1gf16fastr5, "1.3.9999.11.1.2", 57),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ct
+    OQS_SIGALG_ENTRY(mqom3cat1gf16fastct, mqom3cat1gf16fastct,
+                     mqom3cat1gf16fastct, "1.3.9999.11.1.9", 98),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf16fastct, p256_mqom3cat1gf16fastct,
+                     p256_mqom3cat1gf16fastct, "1.3.9999.11.1.10", 99),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r5
-    OQS_SIGALG_ENTRY(mqom2cat3gf16fastr5, mqom2cat3gf16fastr5,
-                     mqom2cat3gf16fastr5, "1.3.9999.11.3.1", 58),
-    OQS_SIGALG_ENTRY(p384_mqom2cat3gf16fastr5, p384_mqom2cat3gf16fastr5,
-                     p384_mqom2cat3gf16fastr5, "1.3.9999.11.3.2", 59),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ot
+    OQS_SIGALG_ENTRY(mqom3cat1gf16fastot, mqom3cat1gf16fastot,
+                     mqom3cat1gf16fastot, "1.3.9999.11.1.11", 100),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf16fastot, p256_mqom3cat1gf16fastot,
+                     p256_mqom3cat1gf16fastot, "1.3.9999.11.1.12", 101),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r5
-    OQS_SIGALG_ENTRY(mqom2cat5gf16fastr5, mqom2cat5gf16fastr5,
-                     mqom2cat5gf16fastr5, "1.3.9999.11.5.1", 60),
-    OQS_SIGALG_ENTRY(p521_mqom2cat5gf16fastr5, p521_mqom2cat5gf16fastr5,
-                     p521_mqom2cat5gf16fastr5, "1.3.9999.11.5.2", 61),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ct
+    OQS_SIGALG_ENTRY(mqom3cat1gf16shortct, mqom3cat1gf16shortct,
+                     mqom3cat1gf16shortct, "1.3.9999.11.1.13", 102),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf16shortct, p256_mqom3cat1gf16shortct,
+                     p256_mqom3cat1gf16shortct, "1.3.9999.11.1.14", 103),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ot
+    OQS_SIGALG_ENTRY(mqom3cat1gf16shortot, mqom3cat1gf16shortot,
+                     mqom3cat1gf16shortot, "1.3.9999.11.1.15", 104),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf16shortot, p256_mqom3cat1gf16shortot,
+                     p256_mqom3cat1gf16shortot, "1.3.9999.11.1.16", 105),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ct
+    OQS_SIGALG_ENTRY(mqom3cat1gf2shorterct, mqom3cat1gf2shorterct,
+                     mqom3cat1gf2shorterct, "1.3.9999.11.1.17", 106),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf2shorterct, p256_mqom3cat1gf2shorterct,
+                     p256_mqom3cat1gf2shorterct, "1.3.9999.11.1.18", 107),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ot
+    OQS_SIGALG_ENTRY(mqom3cat1gf2shorterot, mqom3cat1gf2shorterot,
+                     mqom3cat1gf2shorterot, "1.3.9999.11.1.19", 108),
+    OQS_SIGALG_ENTRY(p256_mqom3cat1gf2shorterot, p256_mqom3cat1gf2shorterot,
+                     p256_mqom3cat1gf2shorterot, "1.3.9999.11.1.20", 109),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ct
+    OQS_SIGALG_ENTRY(mqom3cat3gf16fastct, mqom3cat3gf16fastct,
+                     mqom3cat3gf16fastct, "1.3.9999.11.3.9", 110),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf16fastct, p384_mqom3cat3gf16fastct,
+                     p384_mqom3cat3gf16fastct, "1.3.9999.11.3.10", 111),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ot
+    OQS_SIGALG_ENTRY(mqom3cat3gf16fastot, mqom3cat3gf16fastot,
+                     mqom3cat3gf16fastot, "1.3.9999.11.3.11", 112),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf16fastot, p384_mqom3cat3gf16fastot,
+                     p384_mqom3cat3gf16fastot, "1.3.9999.11.3.12", 113),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ct
+    OQS_SIGALG_ENTRY(mqom3cat3gf16shortct, mqom3cat3gf16shortct,
+                     mqom3cat3gf16shortct, "1.3.9999.11.3.13", 114),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf16shortct, p384_mqom3cat3gf16shortct,
+                     p384_mqom3cat3gf16shortct, "1.3.9999.11.3.14", 115),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ot
+    OQS_SIGALG_ENTRY(mqom3cat3gf16shortot, mqom3cat3gf16shortot,
+                     mqom3cat3gf16shortot, "1.3.9999.11.3.15", 116),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf16shortot, p384_mqom3cat3gf16shortot,
+                     p384_mqom3cat3gf16shortot, "1.3.9999.11.3.16", 117),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ct
+    OQS_SIGALG_ENTRY(mqom3cat3gf2shorterct, mqom3cat3gf2shorterct,
+                     mqom3cat3gf2shorterct, "1.3.9999.11.3.17", 118),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf2shorterct, p384_mqom3cat3gf2shorterct,
+                     p384_mqom3cat3gf2shorterct, "1.3.9999.11.3.18", 119),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ot
+    OQS_SIGALG_ENTRY(mqom3cat3gf2shorterot, mqom3cat3gf2shorterot,
+                     mqom3cat3gf2shorterot, "1.3.9999.11.3.19", 120),
+    OQS_SIGALG_ENTRY(p384_mqom3cat3gf2shorterot, p384_mqom3cat3gf2shorterot,
+                     p384_mqom3cat3gf2shorterot, "1.3.9999.11.3.20", 121),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ct
+    OQS_SIGALG_ENTRY(mqom3cat5gf16fastct, mqom3cat5gf16fastct,
+                     mqom3cat5gf16fastct, "1.3.9999.11.5.9", 122),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf16fastct, p521_mqom3cat5gf16fastct,
+                     p521_mqom3cat5gf16fastct, "1.3.9999.11.5.10", 123),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ot
+    OQS_SIGALG_ENTRY(mqom3cat5gf16fastot, mqom3cat5gf16fastot,
+                     mqom3cat5gf16fastot, "1.3.9999.11.5.11", 124),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf16fastot, p521_mqom3cat5gf16fastot,
+                     p521_mqom3cat5gf16fastot, "1.3.9999.11.5.12", 125),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ct
+    OQS_SIGALG_ENTRY(mqom3cat5gf16shortct, mqom3cat5gf16shortct,
+                     mqom3cat5gf16shortct, "1.3.9999.11.5.13", 126),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf16shortct, p521_mqom3cat5gf16shortct,
+                     p521_mqom3cat5gf16shortct, "1.3.9999.11.5.14", 127),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ot
+    OQS_SIGALG_ENTRY(mqom3cat5gf16shortot, mqom3cat5gf16shortot,
+                     mqom3cat5gf16shortot, "1.3.9999.11.5.15", 128),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf16shortot, p521_mqom3cat5gf16shortot,
+                     p521_mqom3cat5gf16shortot, "1.3.9999.11.5.16", 129),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ct
+    OQS_SIGALG_ENTRY(mqom3cat5gf2shorterct, mqom3cat5gf2shorterct,
+                     mqom3cat5gf2shorterct, "1.3.9999.11.5.17", 130),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf2shorterct, p521_mqom3cat5gf2shorterct,
+                     p521_mqom3cat5gf2shorterct, "1.3.9999.11.5.18", 131),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ot
+    OQS_SIGALG_ENTRY(mqom3cat5gf2shorterot, mqom3cat5gf2shorterot,
+                     mqom3cat5gf2shorterot, "1.3.9999.11.5.19", 132),
+    OQS_SIGALG_ENTRY(p521_mqom3cat5gf2shorterot, p521_mqom3cat5gf2shorterot,
+                     p521_mqom3cat5gf2shorterot, "1.3.9999.11.5.20", 133),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_128s
+    OQS_SIGALG_ENTRY(faest128s, faest128s, faest128s, "1.3.9999.12.1.1", 134),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_128f
+    OQS_SIGALG_ENTRY(faest128f, faest128f, faest128f, "1.3.9999.12.2.1", 135),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_192s
+    OQS_SIGALG_ENTRY(faest192s, faest192s, faest192s, "1.3.9999.12.3.1", 136),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_192f
+    OQS_SIGALG_ENTRY(faest192f, faest192f, faest192f, "1.3.9999.12.4.1", 137),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_256s
+    OQS_SIGALG_ENTRY(faest256s, faest256s, faest256s, "1.3.9999.12.5.1", 138),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_256f
+    OQS_SIGALG_ENTRY(faest256f, faest256f, faest256f, "1.3.9999.12.6.1", 139),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_128s
+    OQS_SIGALG_ENTRY(faestem128s, faestem128s, faestem128s, "1.3.9999.12.7.1",
+                     140),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_128f
+    OQS_SIGALG_ENTRY(faestem128f, faestem128f, faestem128f, "1.3.9999.12.8.1",
+                     141),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_192s
+    OQS_SIGALG_ENTRY(faestem192s, faestem192s, faestem192s, "1.3.9999.12.9.1",
+                     142),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_192f
+    OQS_SIGALG_ENTRY(faestem192f, faestem192f, faestem192f, "1.3.9999.12.10.1",
+                     143),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_256s
+    OQS_SIGALG_ENTRY(faestem256s, faestem256s, faestem256s, "1.3.9999.12.11.1",
+                     144),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_256f
+    OQS_SIGALG_ENTRY(faestem256f, faestem256f, faestem256f, "1.3.9999.12.12.1",
+                     145),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_short
+    OQS_SIGALG_ENTRY(sdithcat1short, sdithcat1short, sdithcat1short,
+                     "1.3.9999.13.1.1", 146),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_fast
+    OQS_SIGALG_ENTRY(sdithcat1fast, sdithcat1fast, sdithcat1fast,
+                     "1.3.9999.13.2.1", 147),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_short
+    OQS_SIGALG_ENTRY(sdithcat3short, sdithcat3short, sdithcat3short,
+                     "1.3.9999.13.3.1", 148),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_fast
+    OQS_SIGALG_ENTRY(sdithcat3fast, sdithcat3fast, sdithcat3fast,
+                     "1.3.9999.13.4.1", 149),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_short
+    OQS_SIGALG_ENTRY(sdithcat5short, sdithcat5short, sdithcat5short,
+                     "1.3.9999.13.5.1", 150),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_fast
+    OQS_SIGALG_ENTRY(sdithcat5fast, sdithcat5fast, sdithcat5fast,
+                     "1.3.9999.13.6.1", 151),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_short_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat1shortcipherpow, sdithcat1shortcipherpow,
+                     sdithcat1shortcipherpow, "1.3.9999.13.7.1", 152),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_fast_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat1fastcipherpow, sdithcat1fastcipherpow,
+                     sdithcat1fastcipherpow, "1.3.9999.13.8.1", 153),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_short_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat3shortcipherpow, sdithcat3shortcipherpow,
+                     sdithcat3shortcipherpow, "1.3.9999.13.9.1", 154),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_fast_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat3fastcipherpow, sdithcat3fastcipherpow,
+                     sdithcat3fastcipherpow, "1.3.9999.13.10.1", 155),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_short_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat5shortcipherpow, sdithcat5shortcipherpow,
+                     sdithcat5shortcipherpow, "1.3.9999.13.11.1", 156),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_fast_cipherpow
+    OQS_SIGALG_ENTRY(sdithcat5fastcipherpow, sdithcat5fastcipherpow,
+                     sdithcat5fastcipherpow, "1.3.9999.13.12.1", 157),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l3_aes
+    OQS_SIGALG_ENTRY(qruov1q127l3v156m54aes, qruov1q127l3v156m54aes,
+                     qruov1q127l3v156m54aes, "1.3.9999.14.1.1", 158),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l3_shake
+    OQS_SIGALG_ENTRY(qruov1q127l3v156m54shake, qruov1q127l3v156m54shake,
+                     qruov1q127l3v156m54shake, "1.3.9999.14.2.1", 159),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l10_aes
+    OQS_SIGALG_ENTRY(qruov1q127l10v540m60aes, qruov1q127l10v540m60aes,
+                     qruov1q127l10v540m60aes, "1.3.9999.14.3.1", 160),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l10_shake
+    OQS_SIGALG_ENTRY(qruov1q127l10v540m60shake, qruov1q127l10v540m60shake,
+                     qruov1q127l10v540m60shake, "1.3.9999.14.4.1", 161),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l3_aes
+    OQS_SIGALG_ENTRY(qruov1q31l3v165m60aes, qruov1q31l3v165m60aes,
+                     qruov1q31l3v165m60aes, "1.3.9999.14.5.1", 162),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l3_shake
+    OQS_SIGALG_ENTRY(qruov1q31l3v165m60shake, qruov1q31l3v165m60shake,
+                     qruov1q31l3v165m60shake, "1.3.9999.14.6.1", 163),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l10_aes
+    OQS_SIGALG_ENTRY(qruov1q31l10v600m70aes, qruov1q31l10v600m70aes,
+                     qruov1q31l10v600m70aes, "1.3.9999.14.7.1", 164),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l10_shake
+    OQS_SIGALG_ENTRY(qruov1q31l10v600m70shake, qruov1q31l10v600m70shake,
+                     qruov1q31l10v600m70shake, "1.3.9999.14.8.1", 165),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q7l10_aes
+    OQS_SIGALG_ENTRY(qruov1q7l10v740m100aes, qruov1q7l10v740m100aes,
+                     qruov1q7l10v740m100aes, "1.3.9999.14.9.1", 166),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q7l10_shake
+    OQS_SIGALG_ENTRY(qruov1q7l10v740m100shake, qruov1q7l10v740m100shake,
+                     qruov1q7l10v740m100shake, "1.3.9999.14.10.1", 167),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l3_aes
+    OQS_SIGALG_ENTRY(qruov3q127l3v228m78aes, qruov3q127l3v228m78aes,
+                     qruov3q127l3v228m78aes, "1.3.9999.14.11.1", 168),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l3_shake
+    OQS_SIGALG_ENTRY(qruov3q127l3v228m78shake, qruov3q127l3v228m78shake,
+                     qruov3q127l3v228m78shake, "1.3.9999.14.12.1", 169),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l10_aes
+    OQS_SIGALG_ENTRY(qruov3q127l10v820m90aes, qruov3q127l10v820m90aes,
+                     qruov3q127l10v820m90aes, "1.3.9999.14.13.1", 170),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l10_shake
+    OQS_SIGALG_ENTRY(qruov3q127l10v820m90shake, qruov3q127l10v820m90shake,
+                     qruov3q127l10v820m90shake, "1.3.9999.14.14.1", 171),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l3_aes
+    OQS_SIGALG_ENTRY(qruov3q31l3v246m87aes, qruov3q31l3v246m87aes,
+                     qruov3q31l3v246m87aes, "1.3.9999.14.15.1", 172),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l3_shake
+    OQS_SIGALG_ENTRY(qruov3q31l3v246m87shake, qruov3q31l3v246m87shake,
+                     qruov3q31l3v246m87shake, "1.3.9999.14.16.1", 173),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l10_aes
+    OQS_SIGALG_ENTRY(qruov3q31l10v890m100aes, qruov3q31l10v890m100aes,
+                     qruov3q31l10v890m100aes, "1.3.9999.14.17.1", 174),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l10_shake
+    OQS_SIGALG_ENTRY(qruov3q31l10v890m100shake, qruov3q31l10v890m100shake,
+                     qruov3q31l10v890m100shake, "1.3.9999.14.18.1", 175),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q7l10_aes
+    OQS_SIGALG_ENTRY(qruov3q7l10v1100m140aes, qruov3q7l10v1100m140aes,
+                     qruov3q7l10v1100m140aes, "1.3.9999.14.19.1", 176),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q7l10_shake
+    OQS_SIGALG_ENTRY(qruov3q7l10v1100m140shake, qruov3q7l10v1100m140shake,
+                     qruov3q7l10v1100m140shake, "1.3.9999.14.20.1", 177),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l3_aes
+    OQS_SIGALG_ENTRY(qruov5q127l3v306m105aes, qruov5q127l3v306m105aes,
+                     qruov5q127l3v306m105aes, "1.3.9999.14.21.1", 178),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l3_shake
+    OQS_SIGALG_ENTRY(qruov5q127l3v306m105shake, qruov5q127l3v306m105shake,
+                     qruov5q127l3v306m105shake, "1.3.9999.14.22.1", 179),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l10_aes
+    OQS_SIGALG_ENTRY(qruov5q127l10v1040m110aes, qruov5q127l10v1040m110aes,
+                     qruov5q127l10v1040m110aes, "1.3.9999.14.23.1", 180),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l10_shake
+    OQS_SIGALG_ENTRY(qruov5q127l10v1040m110shake, qruov5q127l10v1040m110shake,
+                     qruov5q127l10v1040m110shake, "1.3.9999.14.24.1", 181),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l3_aes
+    OQS_SIGALG_ENTRY(qruov5q31l3v324m114aes, qruov5q31l3v324m114aes,
+                     qruov5q31l3v324m114aes, "1.3.9999.14.25.1", 182),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l3_shake
+    OQS_SIGALG_ENTRY(qruov5q31l3v324m114shake, qruov5q31l3v324m114shake,
+                     qruov5q31l3v324m114shake, "1.3.9999.14.26.1", 183),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l10_aes
+    OQS_SIGALG_ENTRY(qruov5q31l10v1120m120aes, qruov5q31l10v1120m120aes,
+                     qruov5q31l10v1120m120aes, "1.3.9999.14.27.1", 184),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l10_shake
+    OQS_SIGALG_ENTRY(qruov5q31l10v1120m120shake, qruov5q31l10v1120m120shake,
+                     qruov5q31l10v1120m120shake, "1.3.9999.14.28.1", 185),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q7l10_aes
+    OQS_SIGALG_ENTRY(qruov5q7l10v1490m190aes, qruov5q7l10v1490m190aes,
+                     qruov5q7l10v1490m190aes, "1.3.9999.14.29.1", 186),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q7l10_shake
+    OQS_SIGALG_ENTRY(qruov5q7l10v1490m190shake, qruov5q7l10v1490m190shake,
+                     qruov5q7l10v1490m190shake, "1.3.9999.14.30.1", 187),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p324_3
+    OQS_SIGALG_ENTRY(sqisignp3243, sqisignp3243, sqisignp3243,
+                     "1.3.9999.15.1.1", 188),
+    OQS_SIGALG_ENTRY(p256_sqisignp3243, p256_sqisignp3243, p256_sqisignp3243,
+                     "1.3.9999.15.1.2", 189),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p500_27
+    OQS_SIGALG_ENTRY(sqisignp50027, sqisignp50027, sqisignp50027,
+                     "1.3.9999.15.2.1", 190),
+    OQS_SIGALG_ENTRY(p384_sqisignp50027, p384_sqisignp50027, p384_sqisignp50027,
+                     "1.3.9999.15.2.2", 191),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p664_17
+    OQS_SIGALG_ENTRY(sqisignp66417, sqisignp66417, sqisignp66417,
+                     "1.3.9999.15.3.1", 192),
+    OQS_SIGALG_ENTRY(p521_sqisignp66417, p521_sqisignp66417, p521_sqisignp66417,
+                     "1.3.9999.15.3.2", 193),
 #endif
     ///// OQS_TEMPLATE_FRAGMENT_SIGALG_NAMES_END
 };

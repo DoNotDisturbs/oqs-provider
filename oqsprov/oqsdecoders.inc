@@ -367,6 +367,30 @@ DECODER_w_structure("efrodo640aes", der, PrivateKeyInfo, efrodo640aes),
     DECODER_w_structure("CROSSrsdp128balanced", der, SubjectPublicKeyInfo,
                         CROSSrsdp128balanced),
 #endif
+#ifdef OQS_ENABLE_SIG_uov_ov_Is
+    DECODER_w_structure("OV_Is", der, PrivateKeyInfo, OV_Is),
+    DECODER_w_structure("OV_Is", der, SubjectPublicKeyInfo, OV_Is),
+    DECODER_w_structure("p256_OV_Is", der, PrivateKeyInfo, p256_OV_Is),
+    DECODER_w_structure("p256_OV_Is", der, SubjectPublicKeyInfo, p256_OV_Is),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_Ip
+    DECODER_w_structure("OV_Ip", der, PrivateKeyInfo, OV_Ip),
+    DECODER_w_structure("OV_Ip", der, SubjectPublicKeyInfo, OV_Ip),
+    DECODER_w_structure("p256_OV_Ip", der, PrivateKeyInfo, p256_OV_Ip),
+    DECODER_w_structure("p256_OV_Ip", der, SubjectPublicKeyInfo, p256_OV_Ip),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_III
+    DECODER_w_structure("OV_III", der, PrivateKeyInfo, OV_III),
+    DECODER_w_structure("OV_III", der, SubjectPublicKeyInfo, OV_III),
+    DECODER_w_structure("p384_OV_III", der, PrivateKeyInfo, p384_OV_III),
+    DECODER_w_structure("p384_OV_III", der, SubjectPublicKeyInfo, p384_OV_III),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_V
+    DECODER_w_structure("OV_V", der, PrivateKeyInfo, OV_V),
+    DECODER_w_structure("OV_V", der, SubjectPublicKeyInfo, OV_V),
+    DECODER_w_structure("p521_OV_V", der, PrivateKeyInfo, p521_OV_V),
+    DECODER_w_structure("p521_OV_V", der, SubjectPublicKeyInfo, p521_OV_V),
+#endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Is_pkc
     DECODER_w_structure("OV_Is_pkc", der, PrivateKeyInfo, OV_Is_pkc),
     DECODER_w_structure("OV_Is_pkc", der, SubjectPublicKeyInfo, OV_Is_pkc),
@@ -380,6 +404,21 @@ DECODER_w_structure("efrodo640aes", der, PrivateKeyInfo, efrodo640aes),
     DECODER_w_structure("p256_OV_Ip_pkc", der, PrivateKeyInfo, p256_OV_Ip_pkc),
     DECODER_w_structure("p256_OV_Ip_pkc", der, SubjectPublicKeyInfo,
                         p256_OV_Ip_pkc),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_III_pkc
+    DECODER_w_structure("OV_III_pkc", der, PrivateKeyInfo, OV_III_pkc),
+    DECODER_w_structure("OV_III_pkc", der, SubjectPublicKeyInfo, OV_III_pkc),
+    DECODER_w_structure("p384_OV_III_pkc", der, PrivateKeyInfo,
+                        p384_OV_III_pkc),
+    DECODER_w_structure("p384_OV_III_pkc", der, SubjectPublicKeyInfo,
+                        p384_OV_III_pkc),
+#endif
+#ifdef OQS_ENABLE_SIG_uov_ov_V_pkc
+    DECODER_w_structure("OV_V_pkc", der, PrivateKeyInfo, OV_V_pkc),
+    DECODER_w_structure("OV_V_pkc", der, SubjectPublicKeyInfo, OV_V_pkc),
+    DECODER_w_structure("p521_OV_V_pkc", der, PrivateKeyInfo, p521_OV_V_pkc),
+    DECODER_w_structure("p521_OV_V_pkc", der, SubjectPublicKeyInfo,
+                        p521_OV_V_pkc),
 #endif
 #ifdef OQS_ENABLE_SIG_uov_ov_Is_pkc_skc
     DECODER_w_structure("OV_Is_pkc_skc", der, PrivateKeyInfo, OV_Is_pkc_skc),
@@ -399,43 +438,149 @@ DECODER_w_structure("efrodo640aes", der, PrivateKeyInfo, efrodo640aes),
     DECODER_w_structure("p256_OV_Ip_pkc_skc", der, SubjectPublicKeyInfo,
                         p256_OV_Ip_pkc_skc),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_4
-    DECODER_w_structure("snova2454", der, PrivateKeyInfo, snova2454),
-    DECODER_w_structure("snova2454", der, SubjectPublicKeyInfo, snova2454),
-    DECODER_w_structure("p256_snova2454", der, PrivateKeyInfo, p256_snova2454),
-    DECODER_w_structure("p256_snova2454", der, SubjectPublicKeyInfo,
-                        p256_snova2454),
+#ifdef OQS_ENABLE_SIG_uov_ov_III_pkc_skc
+    DECODER_w_structure("OV_III_pkc_skc", der, PrivateKeyInfo, OV_III_pkc_skc),
+    DECODER_w_structure("OV_III_pkc_skc", der, SubjectPublicKeyInfo,
+                        OV_III_pkc_skc),
+    DECODER_w_structure("p384_OV_III_pkc_skc", der, PrivateKeyInfo,
+                        p384_OV_III_pkc_skc),
+    DECODER_w_structure("p384_OV_III_pkc_skc", der, SubjectPublicKeyInfo,
+                        p384_OV_III_pkc_skc),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_4_esk
-    DECODER_w_structure("snova2454esk", der, PrivateKeyInfo, snova2454esk),
-    DECODER_w_structure("snova2454esk", der, SubjectPublicKeyInfo,
-                        snova2454esk),
-    DECODER_w_structure("p256_snova2454esk", der, PrivateKeyInfo,
-                        p256_snova2454esk),
-    DECODER_w_structure("p256_snova2454esk", der, SubjectPublicKeyInfo,
-                        p256_snova2454esk),
+#ifdef OQS_ENABLE_SIG_uov_ov_V_pkc_skc
+    DECODER_w_structure("OV_V_pkc_skc", der, PrivateKeyInfo, OV_V_pkc_skc),
+    DECODER_w_structure("OV_V_pkc_skc", der, SubjectPublicKeyInfo,
+                        OV_V_pkc_skc),
+    DECODER_w_structure("p521_OV_V_pkc_skc", der, PrivateKeyInfo,
+                        p521_OV_V_pkc_skc),
+    DECODER_w_structure("p521_OV_V_pkc_skc", der, SubjectPublicKeyInfo,
+                        p521_OV_V_pkc_skc),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_37_17_2
-    DECODER_w_structure("snova37172", der, PrivateKeyInfo, snova37172),
-    DECODER_w_structure("snova37172", der, SubjectPublicKeyInfo, snova37172),
-    DECODER_w_structure("p256_snova37172", der, PrivateKeyInfo,
-                        p256_snova37172),
-    DECODER_w_structure("p256_snova37172", der, SubjectPublicKeyInfo,
-                        p256_snova37172),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_K
+    DECODER_w_structure("snova1k", der, PrivateKeyInfo, snova1k),
+    DECODER_w_structure("snova1k", der, SubjectPublicKeyInfo, snova1k),
+    DECODER_w_structure("p256_snova1k", der, PrivateKeyInfo, p256_snova1k),
+    DECODER_w_structure("p256_snova1k", der, SubjectPublicKeyInfo,
+                        p256_snova1k),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_24_5_5
-    DECODER_w_structure("snova2455", der, PrivateKeyInfo, snova2455),
-    DECODER_w_structure("snova2455", der, SubjectPublicKeyInfo, snova2455),
-    DECODER_w_structure("p384_snova2455", der, PrivateKeyInfo, p384_snova2455),
-    DECODER_w_structure("p384_snova2455", der, SubjectPublicKeyInfo,
-                        p384_snova2455),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_K_AES
+    DECODER_w_structure("snova1ka", der, PrivateKeyInfo, snova1ka),
+    DECODER_w_structure("snova1ka", der, SubjectPublicKeyInfo, snova1ka),
+    DECODER_w_structure("p256_snova1ka", der, PrivateKeyInfo, p256_snova1ka),
+    DECODER_w_structure("p256_snova1ka", der, SubjectPublicKeyInfo,
+                        p256_snova1ka),
 #endif
-#ifdef OQS_ENABLE_SIG_snova_SNOVA_29_6_5
-    DECODER_w_structure("snova2965", der, PrivateKeyInfo, snova2965),
-    DECODER_w_structure("snova2965", der, SubjectPublicKeyInfo, snova2965),
-    DECODER_w_structure("p521_snova2965", der, PrivateKeyInfo, p521_snova2965),
-    DECODER_w_structure("p521_snova2965", der, SubjectPublicKeyInfo,
-                        p521_snova2965),
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_B
+    DECODER_w_structure("snova1b", der, PrivateKeyInfo, snova1b),
+    DECODER_w_structure("snova1b", der, SubjectPublicKeyInfo, snova1b),
+    DECODER_w_structure("p256_snova1b", der, PrivateKeyInfo, p256_snova1b),
+    DECODER_w_structure("p256_snova1b", der, SubjectPublicKeyInfo,
+                        p256_snova1b),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_B_AES
+    DECODER_w_structure("snova1ba", der, PrivateKeyInfo, snova1ba),
+    DECODER_w_structure("snova1ba", der, SubjectPublicKeyInfo, snova1ba),
+    DECODER_w_structure("p256_snova1ba", der, PrivateKeyInfo, p256_snova1ba),
+    DECODER_w_structure("p256_snova1ba", der, SubjectPublicKeyInfo,
+                        p256_snova1ba),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_S
+    DECODER_w_structure("snova1s", der, PrivateKeyInfo, snova1s),
+    DECODER_w_structure("snova1s", der, SubjectPublicKeyInfo, snova1s),
+    DECODER_w_structure("p256_snova1s", der, PrivateKeyInfo, p256_snova1s),
+    DECODER_w_structure("p256_snova1s", der, SubjectPublicKeyInfo,
+                        p256_snova1s),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_I_S_AES
+    DECODER_w_structure("snova1sa", der, PrivateKeyInfo, snova1sa),
+    DECODER_w_structure("snova1sa", der, SubjectPublicKeyInfo, snova1sa),
+    DECODER_w_structure("p256_snova1sa", der, PrivateKeyInfo, p256_snova1sa),
+    DECODER_w_structure("p256_snova1sa", der, SubjectPublicKeyInfo,
+                        p256_snova1sa),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_K
+    DECODER_w_structure("snova3k", der, PrivateKeyInfo, snova3k),
+    DECODER_w_structure("snova3k", der, SubjectPublicKeyInfo, snova3k),
+    DECODER_w_structure("p384_snova3k", der, PrivateKeyInfo, p384_snova3k),
+    DECODER_w_structure("p384_snova3k", der, SubjectPublicKeyInfo,
+                        p384_snova3k),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_K_AES
+    DECODER_w_structure("snova3ka", der, PrivateKeyInfo, snova3ka),
+    DECODER_w_structure("snova3ka", der, SubjectPublicKeyInfo, snova3ka),
+    DECODER_w_structure("p384_snova3ka", der, PrivateKeyInfo, p384_snova3ka),
+    DECODER_w_structure("p384_snova3ka", der, SubjectPublicKeyInfo,
+                        p384_snova3ka),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_B
+    DECODER_w_structure("snova3b", der, PrivateKeyInfo, snova3b),
+    DECODER_w_structure("snova3b", der, SubjectPublicKeyInfo, snova3b),
+    DECODER_w_structure("p384_snova3b", der, PrivateKeyInfo, p384_snova3b),
+    DECODER_w_structure("p384_snova3b", der, SubjectPublicKeyInfo,
+                        p384_snova3b),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_B_AES
+    DECODER_w_structure("snova3ba", der, PrivateKeyInfo, snova3ba),
+    DECODER_w_structure("snova3ba", der, SubjectPublicKeyInfo, snova3ba),
+    DECODER_w_structure("p384_snova3ba", der, PrivateKeyInfo, p384_snova3ba),
+    DECODER_w_structure("p384_snova3ba", der, SubjectPublicKeyInfo,
+                        p384_snova3ba),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_S
+    DECODER_w_structure("snova3s", der, PrivateKeyInfo, snova3s),
+    DECODER_w_structure("snova3s", der, SubjectPublicKeyInfo, snova3s),
+    DECODER_w_structure("p384_snova3s", der, PrivateKeyInfo, p384_snova3s),
+    DECODER_w_structure("p384_snova3s", der, SubjectPublicKeyInfo,
+                        p384_snova3s),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_III_S_AES
+    DECODER_w_structure("snova3sa", der, PrivateKeyInfo, snova3sa),
+    DECODER_w_structure("snova3sa", der, SubjectPublicKeyInfo, snova3sa),
+    DECODER_w_structure("p384_snova3sa", der, PrivateKeyInfo, p384_snova3sa),
+    DECODER_w_structure("p384_snova3sa", der, SubjectPublicKeyInfo,
+                        p384_snova3sa),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_K
+    DECODER_w_structure("snova5k", der, PrivateKeyInfo, snova5k),
+    DECODER_w_structure("snova5k", der, SubjectPublicKeyInfo, snova5k),
+    DECODER_w_structure("p521_snova5k", der, PrivateKeyInfo, p521_snova5k),
+    DECODER_w_structure("p521_snova5k", der, SubjectPublicKeyInfo,
+                        p521_snova5k),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_K_AES
+    DECODER_w_structure("snova5ka", der, PrivateKeyInfo, snova5ka),
+    DECODER_w_structure("snova5ka", der, SubjectPublicKeyInfo, snova5ka),
+    DECODER_w_structure("p521_snova5ka", der, PrivateKeyInfo, p521_snova5ka),
+    DECODER_w_structure("p521_snova5ka", der, SubjectPublicKeyInfo,
+                        p521_snova5ka),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_B
+    DECODER_w_structure("snova5b", der, PrivateKeyInfo, snova5b),
+    DECODER_w_structure("snova5b", der, SubjectPublicKeyInfo, snova5b),
+    DECODER_w_structure("p521_snova5b", der, PrivateKeyInfo, p521_snova5b),
+    DECODER_w_structure("p521_snova5b", der, SubjectPublicKeyInfo,
+                        p521_snova5b),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_B_AES
+    DECODER_w_structure("snova5ba", der, PrivateKeyInfo, snova5ba),
+    DECODER_w_structure("snova5ba", der, SubjectPublicKeyInfo, snova5ba),
+    DECODER_w_structure("p521_snova5ba", der, PrivateKeyInfo, p521_snova5ba),
+    DECODER_w_structure("p521_snova5ba", der, SubjectPublicKeyInfo,
+                        p521_snova5ba),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_S
+    DECODER_w_structure("snova5s", der, PrivateKeyInfo, snova5s),
+    DECODER_w_structure("snova5s", der, SubjectPublicKeyInfo, snova5s),
+    DECODER_w_structure("p521_snova5s", der, PrivateKeyInfo, p521_snova5s),
+    DECODER_w_structure("p521_snova5s", der, SubjectPublicKeyInfo,
+                        p521_snova5s),
+#endif
+#ifdef OQS_ENABLE_SIG_snova_SNOVA_V_S_AES
+    DECODER_w_structure("snova5sa", der, PrivateKeyInfo, snova5sa),
+    DECODER_w_structure("snova5sa", der, SubjectPublicKeyInfo, snova5sa),
+    DECODER_w_structure("p521_snova5sa", der, PrivateKeyInfo, p521_snova5sa),
+    DECODER_w_structure("p521_snova5sa", der, SubjectPublicKeyInfo,
+                        p521_snova5sa),
 #endif
 #ifdef OQS_ENABLE_SIG_slh_dsa_pure_sha2_128s
     DECODER_w_structure("slhdsasha2128s", der, PrivateKeyInfo, slhdsasha2128s),
@@ -503,34 +648,505 @@ DECODER_w_structure("efrodo640aes", der, PrivateKeyInfo, efrodo640aes),
     DECODER_w_structure("slhdsashake256f", der, SubjectPublicKeyInfo,
                         slhdsashake256f),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat1_gf16_fast_r5
-    DECODER_w_structure("mqom2cat1gf16fastr5", der, PrivateKeyInfo,
-                        mqom2cat1gf16fastr5),
-    DECODER_w_structure("mqom2cat1gf16fastr5", der, SubjectPublicKeyInfo,
-                        mqom2cat1gf16fastr5),
-    DECODER_w_structure("p256_mqom2cat1gf16fastr5", der, PrivateKeyInfo,
-                        p256_mqom2cat1gf16fastr5),
-    DECODER_w_structure("p256_mqom2cat1gf16fastr5", der, SubjectPublicKeyInfo,
-                        p256_mqom2cat1gf16fastr5),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ct
+    DECODER_w_structure("mqom3cat1gf16fastct", der, PrivateKeyInfo,
+                        mqom3cat1gf16fastct),
+    DECODER_w_structure("mqom3cat1gf16fastct", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf16fastct),
+    DECODER_w_structure("p256_mqom3cat1gf16fastct", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf16fastct),
+    DECODER_w_structure("p256_mqom3cat1gf16fastct", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf16fastct),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat3_gf16_fast_r5
-    DECODER_w_structure("mqom2cat3gf16fastr5", der, PrivateKeyInfo,
-                        mqom2cat3gf16fastr5),
-    DECODER_w_structure("mqom2cat3gf16fastr5", der, SubjectPublicKeyInfo,
-                        mqom2cat3gf16fastr5),
-    DECODER_w_structure("p384_mqom2cat3gf16fastr5", der, PrivateKeyInfo,
-                        p384_mqom2cat3gf16fastr5),
-    DECODER_w_structure("p384_mqom2cat3gf16fastr5", der, SubjectPublicKeyInfo,
-                        p384_mqom2cat3gf16fastr5),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_fast_ot
+    DECODER_w_structure("mqom3cat1gf16fastot", der, PrivateKeyInfo,
+                        mqom3cat1gf16fastot),
+    DECODER_w_structure("mqom3cat1gf16fastot", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf16fastot),
+    DECODER_w_structure("p256_mqom3cat1gf16fastot", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf16fastot),
+    DECODER_w_structure("p256_mqom3cat1gf16fastot", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf16fastot),
 #endif
-#ifdef OQS_ENABLE_SIG_mqom_mqom2_cat5_gf16_fast_r5
-    DECODER_w_structure("mqom2cat5gf16fastr5", der, PrivateKeyInfo,
-                        mqom2cat5gf16fastr5),
-    DECODER_w_structure("mqom2cat5gf16fastr5", der, SubjectPublicKeyInfo,
-                        mqom2cat5gf16fastr5),
-    DECODER_w_structure("p521_mqom2cat5gf16fastr5", der, PrivateKeyInfo,
-                        p521_mqom2cat5gf16fastr5),
-    DECODER_w_structure("p521_mqom2cat5gf16fastr5", der, SubjectPublicKeyInfo,
-                        p521_mqom2cat5gf16fastr5),
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ct
+    DECODER_w_structure("mqom3cat1gf16shortct", der, PrivateKeyInfo,
+                        mqom3cat1gf16shortct),
+    DECODER_w_structure("mqom3cat1gf16shortct", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf16shortct),
+    DECODER_w_structure("p256_mqom3cat1gf16shortct", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf16shortct),
+    DECODER_w_structure("p256_mqom3cat1gf16shortct", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf16shortct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf16_short_ot
+    DECODER_w_structure("mqom3cat1gf16shortot", der, PrivateKeyInfo,
+                        mqom3cat1gf16shortot),
+    DECODER_w_structure("mqom3cat1gf16shortot", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf16shortot),
+    DECODER_w_structure("p256_mqom3cat1gf16shortot", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf16shortot),
+    DECODER_w_structure("p256_mqom3cat1gf16shortot", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf16shortot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ct
+    DECODER_w_structure("mqom3cat1gf2shorterct", der, PrivateKeyInfo,
+                        mqom3cat1gf2shorterct),
+    DECODER_w_structure("mqom3cat1gf2shorterct", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf2shorterct),
+    DECODER_w_structure("p256_mqom3cat1gf2shorterct", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf2shorterct),
+    DECODER_w_structure("p256_mqom3cat1gf2shorterct", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf2shorterct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat1_gf2_shorter_ot
+    DECODER_w_structure("mqom3cat1gf2shorterot", der, PrivateKeyInfo,
+                        mqom3cat1gf2shorterot),
+    DECODER_w_structure("mqom3cat1gf2shorterot", der, SubjectPublicKeyInfo,
+                        mqom3cat1gf2shorterot),
+    DECODER_w_structure("p256_mqom3cat1gf2shorterot", der, PrivateKeyInfo,
+                        p256_mqom3cat1gf2shorterot),
+    DECODER_w_structure("p256_mqom3cat1gf2shorterot", der, SubjectPublicKeyInfo,
+                        p256_mqom3cat1gf2shorterot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ct
+    DECODER_w_structure("mqom3cat3gf16fastct", der, PrivateKeyInfo,
+                        mqom3cat3gf16fastct),
+    DECODER_w_structure("mqom3cat3gf16fastct", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf16fastct),
+    DECODER_w_structure("p384_mqom3cat3gf16fastct", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf16fastct),
+    DECODER_w_structure("p384_mqom3cat3gf16fastct", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf16fastct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_fast_ot
+    DECODER_w_structure("mqom3cat3gf16fastot", der, PrivateKeyInfo,
+                        mqom3cat3gf16fastot),
+    DECODER_w_structure("mqom3cat3gf16fastot", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf16fastot),
+    DECODER_w_structure("p384_mqom3cat3gf16fastot", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf16fastot),
+    DECODER_w_structure("p384_mqom3cat3gf16fastot", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf16fastot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ct
+    DECODER_w_structure("mqom3cat3gf16shortct", der, PrivateKeyInfo,
+                        mqom3cat3gf16shortct),
+    DECODER_w_structure("mqom3cat3gf16shortct", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf16shortct),
+    DECODER_w_structure("p384_mqom3cat3gf16shortct", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf16shortct),
+    DECODER_w_structure("p384_mqom3cat3gf16shortct", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf16shortct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf16_short_ot
+    DECODER_w_structure("mqom3cat3gf16shortot", der, PrivateKeyInfo,
+                        mqom3cat3gf16shortot),
+    DECODER_w_structure("mqom3cat3gf16shortot", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf16shortot),
+    DECODER_w_structure("p384_mqom3cat3gf16shortot", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf16shortot),
+    DECODER_w_structure("p384_mqom3cat3gf16shortot", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf16shortot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ct
+    DECODER_w_structure("mqom3cat3gf2shorterct", der, PrivateKeyInfo,
+                        mqom3cat3gf2shorterct),
+    DECODER_w_structure("mqom3cat3gf2shorterct", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf2shorterct),
+    DECODER_w_structure("p384_mqom3cat3gf2shorterct", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf2shorterct),
+    DECODER_w_structure("p384_mqom3cat3gf2shorterct", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf2shorterct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat3_gf2_shorter_ot
+    DECODER_w_structure("mqom3cat3gf2shorterot", der, PrivateKeyInfo,
+                        mqom3cat3gf2shorterot),
+    DECODER_w_structure("mqom3cat3gf2shorterot", der, SubjectPublicKeyInfo,
+                        mqom3cat3gf2shorterot),
+    DECODER_w_structure("p384_mqom3cat3gf2shorterot", der, PrivateKeyInfo,
+                        p384_mqom3cat3gf2shorterot),
+    DECODER_w_structure("p384_mqom3cat3gf2shorterot", der, SubjectPublicKeyInfo,
+                        p384_mqom3cat3gf2shorterot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ct
+    DECODER_w_structure("mqom3cat5gf16fastct", der, PrivateKeyInfo,
+                        mqom3cat5gf16fastct),
+    DECODER_w_structure("mqom3cat5gf16fastct", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf16fastct),
+    DECODER_w_structure("p521_mqom3cat5gf16fastct", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf16fastct),
+    DECODER_w_structure("p521_mqom3cat5gf16fastct", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf16fastct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_fast_ot
+    DECODER_w_structure("mqom3cat5gf16fastot", der, PrivateKeyInfo,
+                        mqom3cat5gf16fastot),
+    DECODER_w_structure("mqom3cat5gf16fastot", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf16fastot),
+    DECODER_w_structure("p521_mqom3cat5gf16fastot", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf16fastot),
+    DECODER_w_structure("p521_mqom3cat5gf16fastot", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf16fastot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ct
+    DECODER_w_structure("mqom3cat5gf16shortct", der, PrivateKeyInfo,
+                        mqom3cat5gf16shortct),
+    DECODER_w_structure("mqom3cat5gf16shortct", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf16shortct),
+    DECODER_w_structure("p521_mqom3cat5gf16shortct", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf16shortct),
+    DECODER_w_structure("p521_mqom3cat5gf16shortct", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf16shortct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf16_short_ot
+    DECODER_w_structure("mqom3cat5gf16shortot", der, PrivateKeyInfo,
+                        mqom3cat5gf16shortot),
+    DECODER_w_structure("mqom3cat5gf16shortot", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf16shortot),
+    DECODER_w_structure("p521_mqom3cat5gf16shortot", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf16shortot),
+    DECODER_w_structure("p521_mqom3cat5gf16shortot", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf16shortot),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ct
+    DECODER_w_structure("mqom3cat5gf2shorterct", der, PrivateKeyInfo,
+                        mqom3cat5gf2shorterct),
+    DECODER_w_structure("mqom3cat5gf2shorterct", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf2shorterct),
+    DECODER_w_structure("p521_mqom3cat5gf2shorterct", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf2shorterct),
+    DECODER_w_structure("p521_mqom3cat5gf2shorterct", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf2shorterct),
+#endif
+#ifdef OQS_ENABLE_SIG_mqom_mqom3_cat5_gf2_shorter_ot
+    DECODER_w_structure("mqom3cat5gf2shorterot", der, PrivateKeyInfo,
+                        mqom3cat5gf2shorterot),
+    DECODER_w_structure("mqom3cat5gf2shorterot", der, SubjectPublicKeyInfo,
+                        mqom3cat5gf2shorterot),
+    DECODER_w_structure("p521_mqom3cat5gf2shorterot", der, PrivateKeyInfo,
+                        p521_mqom3cat5gf2shorterot),
+    DECODER_w_structure("p521_mqom3cat5gf2shorterot", der, SubjectPublicKeyInfo,
+                        p521_mqom3cat5gf2shorterot),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_128s
+    DECODER_w_structure("faest128s", der, PrivateKeyInfo, faest128s),
+    DECODER_w_structure("faest128s", der, SubjectPublicKeyInfo, faest128s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_128f
+    DECODER_w_structure("faest128f", der, PrivateKeyInfo, faest128f),
+    DECODER_w_structure("faest128f", der, SubjectPublicKeyInfo, faest128f),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_192s
+    DECODER_w_structure("faest192s", der, PrivateKeyInfo, faest192s),
+    DECODER_w_structure("faest192s", der, SubjectPublicKeyInfo, faest192s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_192f
+    DECODER_w_structure("faest192f", der, PrivateKeyInfo, faest192f),
+    DECODER_w_structure("faest192f", der, SubjectPublicKeyInfo, faest192f),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_256s
+    DECODER_w_structure("faest256s", der, PrivateKeyInfo, faest256s),
+    DECODER_w_structure("faest256s", der, SubjectPublicKeyInfo, faest256s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_256f
+    DECODER_w_structure("faest256f", der, PrivateKeyInfo, faest256f),
+    DECODER_w_structure("faest256f", der, SubjectPublicKeyInfo, faest256f),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_128s
+    DECODER_w_structure("faestem128s", der, PrivateKeyInfo, faestem128s),
+    DECODER_w_structure("faestem128s", der, SubjectPublicKeyInfo, faestem128s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_128f
+    DECODER_w_structure("faestem128f", der, PrivateKeyInfo, faestem128f),
+    DECODER_w_structure("faestem128f", der, SubjectPublicKeyInfo, faestem128f),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_192s
+    DECODER_w_structure("faestem192s", der, PrivateKeyInfo, faestem192s),
+    DECODER_w_structure("faestem192s", der, SubjectPublicKeyInfo, faestem192s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_192f
+    DECODER_w_structure("faestem192f", der, PrivateKeyInfo, faestem192f),
+    DECODER_w_structure("faestem192f", der, SubjectPublicKeyInfo, faestem192f),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_256s
+    DECODER_w_structure("faestem256s", der, PrivateKeyInfo, faestem256s),
+    DECODER_w_structure("faestem256s", der, SubjectPublicKeyInfo, faestem256s),
+#endif
+#ifdef OQS_ENABLE_SIG_faest_em_256f
+    DECODER_w_structure("faestem256f", der, PrivateKeyInfo, faestem256f),
+    DECODER_w_structure("faestem256f", der, SubjectPublicKeyInfo, faestem256f),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_short
+    DECODER_w_structure("sdithcat1short", der, PrivateKeyInfo, sdithcat1short),
+    DECODER_w_structure("sdithcat1short", der, SubjectPublicKeyInfo,
+                        sdithcat1short),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_fast
+    DECODER_w_structure("sdithcat1fast", der, PrivateKeyInfo, sdithcat1fast),
+    DECODER_w_structure("sdithcat1fast", der, SubjectPublicKeyInfo,
+                        sdithcat1fast),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_short
+    DECODER_w_structure("sdithcat3short", der, PrivateKeyInfo, sdithcat3short),
+    DECODER_w_structure("sdithcat3short", der, SubjectPublicKeyInfo,
+                        sdithcat3short),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_fast
+    DECODER_w_structure("sdithcat3fast", der, PrivateKeyInfo, sdithcat3fast),
+    DECODER_w_structure("sdithcat3fast", der, SubjectPublicKeyInfo,
+                        sdithcat3fast),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_short
+    DECODER_w_structure("sdithcat5short", der, PrivateKeyInfo, sdithcat5short),
+    DECODER_w_structure("sdithcat5short", der, SubjectPublicKeyInfo,
+                        sdithcat5short),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_fast
+    DECODER_w_structure("sdithcat5fast", der, PrivateKeyInfo, sdithcat5fast),
+    DECODER_w_structure("sdithcat5fast", der, SubjectPublicKeyInfo,
+                        sdithcat5fast),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_short_cipherpow
+    DECODER_w_structure("sdithcat1shortcipherpow", der, PrivateKeyInfo,
+                        sdithcat1shortcipherpow),
+    DECODER_w_structure("sdithcat1shortcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat1shortcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat1_fast_cipherpow
+    DECODER_w_structure("sdithcat1fastcipherpow", der, PrivateKeyInfo,
+                        sdithcat1fastcipherpow),
+    DECODER_w_structure("sdithcat1fastcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat1fastcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_short_cipherpow
+    DECODER_w_structure("sdithcat3shortcipherpow", der, PrivateKeyInfo,
+                        sdithcat3shortcipherpow),
+    DECODER_w_structure("sdithcat3shortcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat3shortcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat3_fast_cipherpow
+    DECODER_w_structure("sdithcat3fastcipherpow", der, PrivateKeyInfo,
+                        sdithcat3fastcipherpow),
+    DECODER_w_structure("sdithcat3fastcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat3fastcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_short_cipherpow
+    DECODER_w_structure("sdithcat5shortcipherpow", der, PrivateKeyInfo,
+                        sdithcat5shortcipherpow),
+    DECODER_w_structure("sdithcat5shortcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat5shortcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_sdith_cat5_fast_cipherpow
+    DECODER_w_structure("sdithcat5fastcipherpow", der, PrivateKeyInfo,
+                        sdithcat5fastcipherpow),
+    DECODER_w_structure("sdithcat5fastcipherpow", der, SubjectPublicKeyInfo,
+                        sdithcat5fastcipherpow),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l3_aes
+    DECODER_w_structure("qruov1q127l3v156m54aes", der, PrivateKeyInfo,
+                        qruov1q127l3v156m54aes),
+    DECODER_w_structure("qruov1q127l3v156m54aes", der, SubjectPublicKeyInfo,
+                        qruov1q127l3v156m54aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l3_shake
+    DECODER_w_structure("qruov1q127l3v156m54shake", der, PrivateKeyInfo,
+                        qruov1q127l3v156m54shake),
+    DECODER_w_structure("qruov1q127l3v156m54shake", der, SubjectPublicKeyInfo,
+                        qruov1q127l3v156m54shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l10_aes
+    DECODER_w_structure("qruov1q127l10v540m60aes", der, PrivateKeyInfo,
+                        qruov1q127l10v540m60aes),
+    DECODER_w_structure("qruov1q127l10v540m60aes", der, SubjectPublicKeyInfo,
+                        qruov1q127l10v540m60aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q127l10_shake
+    DECODER_w_structure("qruov1q127l10v540m60shake", der, PrivateKeyInfo,
+                        qruov1q127l10v540m60shake),
+    DECODER_w_structure("qruov1q127l10v540m60shake", der, SubjectPublicKeyInfo,
+                        qruov1q127l10v540m60shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l3_aes
+    DECODER_w_structure("qruov1q31l3v165m60aes", der, PrivateKeyInfo,
+                        qruov1q31l3v165m60aes),
+    DECODER_w_structure("qruov1q31l3v165m60aes", der, SubjectPublicKeyInfo,
+                        qruov1q31l3v165m60aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l3_shake
+    DECODER_w_structure("qruov1q31l3v165m60shake", der, PrivateKeyInfo,
+                        qruov1q31l3v165m60shake),
+    DECODER_w_structure("qruov1q31l3v165m60shake", der, SubjectPublicKeyInfo,
+                        qruov1q31l3v165m60shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l10_aes
+    DECODER_w_structure("qruov1q31l10v600m70aes", der, PrivateKeyInfo,
+                        qruov1q31l10v600m70aes),
+    DECODER_w_structure("qruov1q31l10v600m70aes", der, SubjectPublicKeyInfo,
+                        qruov1q31l10v600m70aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q31l10_shake
+    DECODER_w_structure("qruov1q31l10v600m70shake", der, PrivateKeyInfo,
+                        qruov1q31l10v600m70shake),
+    DECODER_w_structure("qruov1q31l10v600m70shake", der, SubjectPublicKeyInfo,
+                        qruov1q31l10v600m70shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q7l10_aes
+    DECODER_w_structure("qruov1q7l10v740m100aes", der, PrivateKeyInfo,
+                        qruov1q7l10v740m100aes),
+    DECODER_w_structure("qruov1q7l10v740m100aes", der, SubjectPublicKeyInfo,
+                        qruov1q7l10v740m100aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_1q7l10_shake
+    DECODER_w_structure("qruov1q7l10v740m100shake", der, PrivateKeyInfo,
+                        qruov1q7l10v740m100shake),
+    DECODER_w_structure("qruov1q7l10v740m100shake", der, SubjectPublicKeyInfo,
+                        qruov1q7l10v740m100shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l3_aes
+    DECODER_w_structure("qruov3q127l3v228m78aes", der, PrivateKeyInfo,
+                        qruov3q127l3v228m78aes),
+    DECODER_w_structure("qruov3q127l3v228m78aes", der, SubjectPublicKeyInfo,
+                        qruov3q127l3v228m78aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l3_shake
+    DECODER_w_structure("qruov3q127l3v228m78shake", der, PrivateKeyInfo,
+                        qruov3q127l3v228m78shake),
+    DECODER_w_structure("qruov3q127l3v228m78shake", der, SubjectPublicKeyInfo,
+                        qruov3q127l3v228m78shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l10_aes
+    DECODER_w_structure("qruov3q127l10v820m90aes", der, PrivateKeyInfo,
+                        qruov3q127l10v820m90aes),
+    DECODER_w_structure("qruov3q127l10v820m90aes", der, SubjectPublicKeyInfo,
+                        qruov3q127l10v820m90aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q127l10_shake
+    DECODER_w_structure("qruov3q127l10v820m90shake", der, PrivateKeyInfo,
+                        qruov3q127l10v820m90shake),
+    DECODER_w_structure("qruov3q127l10v820m90shake", der, SubjectPublicKeyInfo,
+                        qruov3q127l10v820m90shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l3_aes
+    DECODER_w_structure("qruov3q31l3v246m87aes", der, PrivateKeyInfo,
+                        qruov3q31l3v246m87aes),
+    DECODER_w_structure("qruov3q31l3v246m87aes", der, SubjectPublicKeyInfo,
+                        qruov3q31l3v246m87aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l3_shake
+    DECODER_w_structure("qruov3q31l3v246m87shake", der, PrivateKeyInfo,
+                        qruov3q31l3v246m87shake),
+    DECODER_w_structure("qruov3q31l3v246m87shake", der, SubjectPublicKeyInfo,
+                        qruov3q31l3v246m87shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l10_aes
+    DECODER_w_structure("qruov3q31l10v890m100aes", der, PrivateKeyInfo,
+                        qruov3q31l10v890m100aes),
+    DECODER_w_structure("qruov3q31l10v890m100aes", der, SubjectPublicKeyInfo,
+                        qruov3q31l10v890m100aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q31l10_shake
+    DECODER_w_structure("qruov3q31l10v890m100shake", der, PrivateKeyInfo,
+                        qruov3q31l10v890m100shake),
+    DECODER_w_structure("qruov3q31l10v890m100shake", der, SubjectPublicKeyInfo,
+                        qruov3q31l10v890m100shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q7l10_aes
+    DECODER_w_structure("qruov3q7l10v1100m140aes", der, PrivateKeyInfo,
+                        qruov3q7l10v1100m140aes),
+    DECODER_w_structure("qruov3q7l10v1100m140aes", der, SubjectPublicKeyInfo,
+                        qruov3q7l10v1100m140aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_3q7l10_shake
+    DECODER_w_structure("qruov3q7l10v1100m140shake", der, PrivateKeyInfo,
+                        qruov3q7l10v1100m140shake),
+    DECODER_w_structure("qruov3q7l10v1100m140shake", der, SubjectPublicKeyInfo,
+                        qruov3q7l10v1100m140shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l3_aes
+    DECODER_w_structure("qruov5q127l3v306m105aes", der, PrivateKeyInfo,
+                        qruov5q127l3v306m105aes),
+    DECODER_w_structure("qruov5q127l3v306m105aes", der, SubjectPublicKeyInfo,
+                        qruov5q127l3v306m105aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l3_shake
+    DECODER_w_structure("qruov5q127l3v306m105shake", der, PrivateKeyInfo,
+                        qruov5q127l3v306m105shake),
+    DECODER_w_structure("qruov5q127l3v306m105shake", der, SubjectPublicKeyInfo,
+                        qruov5q127l3v306m105shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l10_aes
+    DECODER_w_structure("qruov5q127l10v1040m110aes", der, PrivateKeyInfo,
+                        qruov5q127l10v1040m110aes),
+    DECODER_w_structure("qruov5q127l10v1040m110aes", der, SubjectPublicKeyInfo,
+                        qruov5q127l10v1040m110aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q127l10_shake
+    DECODER_w_structure("qruov5q127l10v1040m110shake", der, PrivateKeyInfo,
+                        qruov5q127l10v1040m110shake),
+    DECODER_w_structure("qruov5q127l10v1040m110shake", der,
+                        SubjectPublicKeyInfo, qruov5q127l10v1040m110shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l3_aes
+    DECODER_w_structure("qruov5q31l3v324m114aes", der, PrivateKeyInfo,
+                        qruov5q31l3v324m114aes),
+    DECODER_w_structure("qruov5q31l3v324m114aes", der, SubjectPublicKeyInfo,
+                        qruov5q31l3v324m114aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l3_shake
+    DECODER_w_structure("qruov5q31l3v324m114shake", der, PrivateKeyInfo,
+                        qruov5q31l3v324m114shake),
+    DECODER_w_structure("qruov5q31l3v324m114shake", der, SubjectPublicKeyInfo,
+                        qruov5q31l3v324m114shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l10_aes
+    DECODER_w_structure("qruov5q31l10v1120m120aes", der, PrivateKeyInfo,
+                        qruov5q31l10v1120m120aes),
+    DECODER_w_structure("qruov5q31l10v1120m120aes", der, SubjectPublicKeyInfo,
+                        qruov5q31l10v1120m120aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q31l10_shake
+    DECODER_w_structure("qruov5q31l10v1120m120shake", der, PrivateKeyInfo,
+                        qruov5q31l10v1120m120shake),
+    DECODER_w_structure("qruov5q31l10v1120m120shake", der, SubjectPublicKeyInfo,
+                        qruov5q31l10v1120m120shake),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q7l10_aes
+    DECODER_w_structure("qruov5q7l10v1490m190aes", der, PrivateKeyInfo,
+                        qruov5q7l10v1490m190aes),
+    DECODER_w_structure("qruov5q7l10v1490m190aes", der, SubjectPublicKeyInfo,
+                        qruov5q7l10v1490m190aes),
+#endif
+#ifdef OQS_ENABLE_SIG_qruov_5q7l10_shake
+    DECODER_w_structure("qruov5q7l10v1490m190shake", der, PrivateKeyInfo,
+                        qruov5q7l10v1490m190shake),
+    DECODER_w_structure("qruov5q7l10v1490m190shake", der, SubjectPublicKeyInfo,
+                        qruov5q7l10v1490m190shake),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p324_3
+    DECODER_w_structure("sqisignp3243", der, PrivateKeyInfo, sqisignp3243),
+    DECODER_w_structure("sqisignp3243", der, SubjectPublicKeyInfo,
+                        sqisignp3243),
+    DECODER_w_structure("p256_sqisignp3243", der, PrivateKeyInfo,
+                        p256_sqisignp3243),
+    DECODER_w_structure("p256_sqisignp3243", der, SubjectPublicKeyInfo,
+                        p256_sqisignp3243),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p500_27
+    DECODER_w_structure("sqisignp50027", der, PrivateKeyInfo, sqisignp50027),
+    DECODER_w_structure("sqisignp50027", der, SubjectPublicKeyInfo,
+                        sqisignp50027),
+    DECODER_w_structure("p384_sqisignp50027", der, PrivateKeyInfo,
+                        p384_sqisignp50027),
+    DECODER_w_structure("p384_sqisignp50027", der, SubjectPublicKeyInfo,
+                        p384_sqisignp50027),
+#endif
+#ifdef OQS_ENABLE_SIG_sqisign_p664_17
+    DECODER_w_structure("sqisignp66417", der, PrivateKeyInfo, sqisignp66417),
+    DECODER_w_structure("sqisignp66417", der, SubjectPublicKeyInfo,
+                        sqisignp66417),
+    DECODER_w_structure("p521_sqisignp66417", der, PrivateKeyInfo,
+                        p521_sqisignp66417),
+    DECODER_w_structure("p521_sqisignp66417", der, SubjectPublicKeyInfo,
+                        p521_sqisignp66417),
 #endif
     ///// OQS_TEMPLATE_FRAGMENT_MAKE_END

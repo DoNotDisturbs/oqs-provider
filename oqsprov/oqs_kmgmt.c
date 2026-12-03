@@ -960,376 +960,1712 @@ static void *CROSSrsdp128balanced_gen_init(void *provctx, int selection) {
                          "CROSSrsdp128balanced", 0, 128, 25, 0);
 }
 
+static void *OV_Is_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Is,
+                        "OV_Is", KEY_TYPE_SIG, NULL, 128, 26, 0);
+}
+
+static void *OV_Is_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is, "OV_Is", 0,
+                         128, 26, 0);
+}
+static void *p256_OV_Is_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Is,
+                        "p256_OV_Is", KEY_TYPE_HYB_SIG, NULL, 128, 27, 0);
+}
+
+static void *p256_OV_Is_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is,
+                         "p256_OV_Is", KEY_TYPE_HYB_SIG, 128, 27, 0);
+}
+static void *OV_Ip_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Ip,
+                        "OV_Ip", KEY_TYPE_SIG, NULL, 128, 28, 0);
+}
+
+static void *OV_Ip_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip, "OV_Ip", 0,
+                         128, 28, 0);
+}
+static void *p256_OV_Ip_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Ip,
+                        "p256_OV_Ip", KEY_TYPE_HYB_SIG, NULL, 128, 29, 0);
+}
+
+static void *p256_OV_Ip_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip,
+                         "p256_OV_Ip", KEY_TYPE_HYB_SIG, 128, 29, 0);
+}
+static void *OV_III_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_III,
+                        "OV_III", KEY_TYPE_SIG, NULL, 192, 30, 0);
+}
+
+static void *OV_III_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III, "OV_III",
+                         0, 192, 30, 0);
+}
+static void *p384_OV_III_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_III,
+                        "p384_OV_III", KEY_TYPE_HYB_SIG, NULL, 192, 31, 0);
+}
+
+static void *p384_OV_III_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III,
+                         "p384_OV_III", KEY_TYPE_HYB_SIG, 192, 31, 0);
+}
+static void *OV_V_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_V,
+                        "OV_V", KEY_TYPE_SIG, NULL, 256, 32, 0);
+}
+
+static void *OV_V_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V, "OV_V", 0,
+                         256, 32, 0);
+}
+static void *p521_OV_V_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_V,
+                        "p521_OV_V", KEY_TYPE_HYB_SIG, NULL, 256, 33, 0);
+}
+
+static void *p521_OV_V_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V, "p521_OV_V",
+                         KEY_TYPE_HYB_SIG, 256, 33, 0);
+}
 static void *OV_Is_pkc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Is_pkc,
-                        "OV_Is_pkc", KEY_TYPE_SIG, NULL, 128, 26, 0);
+                        "OV_Is_pkc", KEY_TYPE_SIG, NULL, 128, 34, 0);
 }
 
 static void *OV_Is_pkc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is_pkc,
-                         "OV_Is_pkc", 0, 128, 26, 0);
+                         "OV_Is_pkc", 0, 128, 34, 0);
 }
 static void *p256_OV_Is_pkc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Is_pkc,
-                        "p256_OV_Is_pkc", KEY_TYPE_HYB_SIG, NULL, 128, 27, 0);
+                        "p256_OV_Is_pkc", KEY_TYPE_HYB_SIG, NULL, 128, 35, 0);
 }
 
 static void *p256_OV_Is_pkc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is_pkc,
-                         "p256_OV_Is_pkc", KEY_TYPE_HYB_SIG, 128, 27, 0);
+                         "p256_OV_Is_pkc", KEY_TYPE_HYB_SIG, 128, 35, 0);
 }
 static void *OV_Ip_pkc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Ip_pkc,
-                        "OV_Ip_pkc", KEY_TYPE_SIG, NULL, 128, 28, 0);
+                        "OV_Ip_pkc", KEY_TYPE_SIG, NULL, 128, 36, 0);
 }
 
 static void *OV_Ip_pkc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip_pkc,
-                         "OV_Ip_pkc", 0, 128, 28, 0);
+                         "OV_Ip_pkc", 0, 128, 36, 0);
 }
 static void *p256_OV_Ip_pkc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_Ip_pkc,
-                        "p256_OV_Ip_pkc", KEY_TYPE_HYB_SIG, NULL, 128, 29, 0);
+                        "p256_OV_Ip_pkc", KEY_TYPE_HYB_SIG, NULL, 128, 37, 0);
 }
 
 static void *p256_OV_Ip_pkc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip_pkc,
-                         "p256_OV_Ip_pkc", KEY_TYPE_HYB_SIG, 128, 29, 0);
+                         "p256_OV_Ip_pkc", KEY_TYPE_HYB_SIG, 128, 37, 0);
+}
+static void *OV_III_pkc_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_III_pkc,
+                        "OV_III_pkc", KEY_TYPE_SIG, NULL, 192, 38, 0);
+}
+
+static void *OV_III_pkc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III_pkc,
+                         "OV_III_pkc", 0, 192, 38, 0);
+}
+static void *p384_OV_III_pkc_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_III_pkc,
+                        "p384_OV_III_pkc", KEY_TYPE_HYB_SIG, NULL, 192, 39, 0);
+}
+
+static void *p384_OV_III_pkc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III_pkc,
+                         "p384_OV_III_pkc", KEY_TYPE_HYB_SIG, 192, 39, 0);
+}
+static void *OV_V_pkc_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_V_pkc,
+                        "OV_V_pkc", KEY_TYPE_SIG, NULL, 256, 40, 0);
+}
+
+static void *OV_V_pkc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V_pkc,
+                         "OV_V_pkc", 0, 256, 40, 0);
+}
+static void *p521_OV_V_pkc_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_uov_ov_V_pkc,
+                        "p521_OV_V_pkc", KEY_TYPE_HYB_SIG, NULL, 256, 41, 0);
+}
+
+static void *p521_OV_V_pkc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V_pkc,
+                         "p521_OV_V_pkc", KEY_TYPE_HYB_SIG, 256, 41, 0);
 }
 static void *OV_Is_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_uov_ov_Is_pkc_skc, "OV_Is_pkc_skc",
-                        KEY_TYPE_SIG, NULL, 128, 30, 0);
+                        KEY_TYPE_SIG, NULL, 128, 42, 0);
 }
 
 static void *OV_Is_pkc_skc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is_pkc_skc,
-                         "OV_Is_pkc_skc", 0, 128, 30, 0);
+                         "OV_Is_pkc_skc", 0, 128, 42, 0);
 }
 static void *p256_OV_Is_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_uov_ov_Is_pkc_skc, "p256_OV_Is_pkc_skc",
-                        KEY_TYPE_HYB_SIG, NULL, 128, 31, 0);
+                        KEY_TYPE_HYB_SIG, NULL, 128, 43, 0);
 }
 
 static void *p256_OV_Is_pkc_skc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Is_pkc_skc,
-                         "p256_OV_Is_pkc_skc", KEY_TYPE_HYB_SIG, 128, 31, 0);
+                         "p256_OV_Is_pkc_skc", KEY_TYPE_HYB_SIG, 128, 43, 0);
 }
 static void *OV_Ip_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_uov_ov_Ip_pkc_skc, "OV_Ip_pkc_skc",
-                        KEY_TYPE_SIG, NULL, 128, 32, 0);
+                        KEY_TYPE_SIG, NULL, 128, 44, 0);
 }
 
 static void *OV_Ip_pkc_skc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip_pkc_skc,
-                         "OV_Ip_pkc_skc", 0, 128, 32, 0);
+                         "OV_Ip_pkc_skc", 0, 128, 44, 0);
 }
 static void *p256_OV_Ip_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_uov_ov_Ip_pkc_skc, "p256_OV_Ip_pkc_skc",
-                        KEY_TYPE_HYB_SIG, NULL, 128, 33, 0);
+                        KEY_TYPE_HYB_SIG, NULL, 128, 45, 0);
 }
 
 static void *p256_OV_Ip_pkc_skc_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_Ip_pkc_skc,
-                         "p256_OV_Ip_pkc_skc", KEY_TYPE_HYB_SIG, 128, 33, 0);
+                         "p256_OV_Ip_pkc_skc", KEY_TYPE_HYB_SIG, 128, 45, 0);
 }
-
-static void *snova2454_new_key(void *provctx) {
+static void *OV_III_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_4, "snova2454",
-                        KEY_TYPE_SIG, NULL, 128, 34, 0);
+                        OQS_SIG_alg_uov_ov_III_pkc_skc, "OV_III_pkc_skc",
+                        KEY_TYPE_SIG, NULL, 192, 46, 0);
 }
 
-static void *snova2454_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_4,
-                         "snova2454", 0, 128, 34, 0);
+static void *OV_III_pkc_skc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III_pkc_skc,
+                         "OV_III_pkc_skc", 0, 192, 46, 0);
 }
-static void *p256_snova2454_new_key(void *provctx) {
+static void *p384_OV_III_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_4, "p256_snova2454",
-                        KEY_TYPE_HYB_SIG, NULL, 128, 35, 0);
+                        OQS_SIG_alg_uov_ov_III_pkc_skc, "p384_OV_III_pkc_skc",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 47, 0);
 }
 
-static void *p256_snova2454_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_4,
-                         "p256_snova2454", KEY_TYPE_HYB_SIG, 128, 35, 0);
+static void *p384_OV_III_pkc_skc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_III_pkc_skc,
+                         "p384_OV_III_pkc_skc", KEY_TYPE_HYB_SIG, 192, 47, 0);
 }
-static void *snova2454esk_new_key(void *provctx) {
+static void *OV_V_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_4_esk, "snova2454esk",
-                        KEY_TYPE_SIG, NULL, 128, 36, 0);
+                        OQS_SIG_alg_uov_ov_V_pkc_skc, "OV_V_pkc_skc",
+                        KEY_TYPE_SIG, NULL, 256, 48, 0);
 }
 
-static void *snova2454esk_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_4_esk,
-                         "snova2454esk", 0, 128, 36, 0);
+static void *OV_V_pkc_skc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V_pkc_skc,
+                         "OV_V_pkc_skc", 0, 256, 48, 0);
 }
-static void *p256_snova2454esk_new_key(void *provctx) {
+static void *p521_OV_V_pkc_skc_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_4_esk, "p256_snova2454esk",
-                        KEY_TYPE_HYB_SIG, NULL, 128, 37, 0);
+                        OQS_SIG_alg_uov_ov_V_pkc_skc, "p521_OV_V_pkc_skc",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 49, 0);
 }
 
-static void *p256_snova2454esk_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_4_esk,
-                         "p256_snova2454esk", KEY_TYPE_HYB_SIG, 128, 37, 0);
+static void *p521_OV_V_pkc_skc_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_uov_ov_V_pkc_skc,
+                         "p521_OV_V_pkc_skc", KEY_TYPE_HYB_SIG, 256, 49, 0);
 }
-static void *snova37172_new_key(void *provctx) {
+
+static void *snova1k_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_37_17_2, "snova37172",
-                        KEY_TYPE_SIG, NULL, 128, 38, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_K, "snova1k", KEY_TYPE_SIG,
+                        NULL, 128, 50, 0);
 }
 
-static void *snova37172_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_37_17_2,
-                         "snova37172", 0, 128, 38, 0);
+static void *snova1k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_K,
+                         "snova1k", 0, 128, 50, 0);
 }
-static void *p256_snova37172_new_key(void *provctx) {
+static void *p256_snova1k_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_37_17_2, "p256_snova37172",
-                        KEY_TYPE_HYB_SIG, NULL, 128, 39, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_K, "p256_snova1k",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 51, 0);
 }
 
-static void *p256_snova37172_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_37_17_2,
-                         "p256_snova37172", KEY_TYPE_HYB_SIG, 128, 39, 0);
+static void *p256_snova1k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_K,
+                         "p256_snova1k", KEY_TYPE_HYB_SIG, 128, 51, 0);
 }
-static void *snova2455_new_key(void *provctx) {
+static void *snova1ka_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_5, "snova2455",
-                        KEY_TYPE_SIG, NULL, 192, 40, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_K_AES, "snova1ka",
+                        KEY_TYPE_SIG, NULL, 128, 52, 0);
 }
 
-static void *snova2455_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_5,
-                         "snova2455", 0, 192, 40, 0);
+static void *snova1ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_K_AES,
+                         "snova1ka", 0, 128, 52, 0);
 }
-static void *p384_snova2455_new_key(void *provctx) {
+static void *p256_snova1ka_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_24_5_5, "p384_snova2455",
-                        KEY_TYPE_HYB_SIG, NULL, 192, 41, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_K_AES, "p256_snova1ka",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 53, 0);
 }
 
-static void *p384_snova2455_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_24_5_5,
-                         "p384_snova2455", KEY_TYPE_HYB_SIG, 192, 41, 0);
+static void *p256_snova1ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_K_AES,
+                         "p256_snova1ka", KEY_TYPE_HYB_SIG, 128, 53, 0);
 }
-static void *snova2965_new_key(void *provctx) {
+static void *snova1b_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_29_6_5, "snova2965",
-                        KEY_TYPE_SIG, NULL, 256, 42, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_B, "snova1b", KEY_TYPE_SIG,
+                        NULL, 128, 54, 0);
 }
 
-static void *snova2965_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_29_6_5,
-                         "snova2965", 0, 256, 42, 0);
+static void *snova1b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_B,
+                         "snova1b", 0, 128, 54, 0);
 }
-static void *p521_snova2965_new_key(void *provctx) {
+static void *p256_snova1b_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_snova_SNOVA_29_6_5, "p521_snova2965",
-                        KEY_TYPE_HYB_SIG, NULL, 256, 43, 0);
+                        OQS_SIG_alg_snova_SNOVA_I_B, "p256_snova1b",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 55, 0);
 }
 
-static void *p521_snova2965_gen_init(void *provctx, int selection) {
-    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_29_6_5,
-                         "p521_snova2965", KEY_TYPE_HYB_SIG, 256, 43, 0);
+static void *p256_snova1b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_B,
+                         "p256_snova1b", KEY_TYPE_HYB_SIG, 128, 55, 0);
+}
+static void *snova1ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_B_AES, "snova1ba",
+                        KEY_TYPE_SIG, NULL, 128, 56, 0);
+}
+
+static void *snova1ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_B_AES,
+                         "snova1ba", 0, 128, 56, 0);
+}
+static void *p256_snova1ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_B_AES, "p256_snova1ba",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 57, 0);
+}
+
+static void *p256_snova1ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_B_AES,
+                         "p256_snova1ba", KEY_TYPE_HYB_SIG, 128, 57, 0);
+}
+static void *snova1s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_S, "snova1s", KEY_TYPE_SIG,
+                        NULL, 128, 58, 0);
+}
+
+static void *snova1s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_S,
+                         "snova1s", 0, 128, 58, 0);
+}
+static void *p256_snova1s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_S, "p256_snova1s",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 59, 0);
+}
+
+static void *p256_snova1s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_S,
+                         "p256_snova1s", KEY_TYPE_HYB_SIG, 128, 59, 0);
+}
+static void *snova1sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_S_AES, "snova1sa",
+                        KEY_TYPE_SIG, NULL, 128, 60, 0);
+}
+
+static void *snova1sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_S_AES,
+                         "snova1sa", 0, 128, 60, 0);
+}
+static void *p256_snova1sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_I_S_AES, "p256_snova1sa",
+                        KEY_TYPE_HYB_SIG, NULL, 128, 61, 0);
+}
+
+static void *p256_snova1sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_I_S_AES,
+                         "p256_snova1sa", KEY_TYPE_HYB_SIG, 128, 61, 0);
+}
+static void *snova3k_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_K, "snova3k", KEY_TYPE_SIG,
+                        NULL, 192, 62, 0);
+}
+
+static void *snova3k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_K,
+                         "snova3k", 0, 192, 62, 0);
+}
+static void *p384_snova3k_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_K, "p384_snova3k",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 63, 0);
+}
+
+static void *p384_snova3k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_K,
+                         "p384_snova3k", KEY_TYPE_HYB_SIG, 192, 63, 0);
+}
+static void *snova3ka_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_K_AES, "snova3ka",
+                        KEY_TYPE_SIG, NULL, 192, 64, 0);
+}
+
+static void *snova3ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_K_AES,
+                         "snova3ka", 0, 192, 64, 0);
+}
+static void *p384_snova3ka_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_K_AES, "p384_snova3ka",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 65, 0);
+}
+
+static void *p384_snova3ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_K_AES,
+                         "p384_snova3ka", KEY_TYPE_HYB_SIG, 192, 65, 0);
+}
+static void *snova3b_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_B, "snova3b", KEY_TYPE_SIG,
+                        NULL, 192, 66, 0);
+}
+
+static void *snova3b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_B,
+                         "snova3b", 0, 192, 66, 0);
+}
+static void *p384_snova3b_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_B, "p384_snova3b",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 67, 0);
+}
+
+static void *p384_snova3b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_B,
+                         "p384_snova3b", KEY_TYPE_HYB_SIG, 192, 67, 0);
+}
+static void *snova3ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_B_AES, "snova3ba",
+                        KEY_TYPE_SIG, NULL, 192, 68, 0);
+}
+
+static void *snova3ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_B_AES,
+                         "snova3ba", 0, 192, 68, 0);
+}
+static void *p384_snova3ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_B_AES, "p384_snova3ba",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 69, 0);
+}
+
+static void *p384_snova3ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_B_AES,
+                         "p384_snova3ba", KEY_TYPE_HYB_SIG, 192, 69, 0);
+}
+static void *snova3s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_S, "snova3s", KEY_TYPE_SIG,
+                        NULL, 192, 70, 0);
+}
+
+static void *snova3s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_S,
+                         "snova3s", 0, 192, 70, 0);
+}
+static void *p384_snova3s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_S, "p384_snova3s",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 71, 0);
+}
+
+static void *p384_snova3s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_S,
+                         "p384_snova3s", KEY_TYPE_HYB_SIG, 192, 71, 0);
+}
+static void *snova3sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_S_AES, "snova3sa",
+                        KEY_TYPE_SIG, NULL, 192, 72, 0);
+}
+
+static void *snova3sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_S_AES,
+                         "snova3sa", 0, 192, 72, 0);
+}
+static void *p384_snova3sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_III_S_AES, "p384_snova3sa",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 73, 0);
+}
+
+static void *p384_snova3sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_III_S_AES,
+                         "p384_snova3sa", KEY_TYPE_HYB_SIG, 192, 73, 0);
+}
+static void *snova5k_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_K, "snova5k", KEY_TYPE_SIG,
+                        NULL, 256, 74, 0);
+}
+
+static void *snova5k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_K,
+                         "snova5k", 0, 256, 74, 0);
+}
+static void *p521_snova5k_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_K, "p521_snova5k",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 75, 0);
+}
+
+static void *p521_snova5k_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_K,
+                         "p521_snova5k", KEY_TYPE_HYB_SIG, 256, 75, 0);
+}
+static void *snova5ka_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_K_AES, "snova5ka",
+                        KEY_TYPE_SIG, NULL, 256, 76, 0);
+}
+
+static void *snova5ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_K_AES,
+                         "snova5ka", 0, 256, 76, 0);
+}
+static void *p521_snova5ka_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_K_AES, "p521_snova5ka",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 77, 0);
+}
+
+static void *p521_snova5ka_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_K_AES,
+                         "p521_snova5ka", KEY_TYPE_HYB_SIG, 256, 77, 0);
+}
+static void *snova5b_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_B, "snova5b", KEY_TYPE_SIG,
+                        NULL, 256, 78, 0);
+}
+
+static void *snova5b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_B,
+                         "snova5b", 0, 256, 78, 0);
+}
+static void *p521_snova5b_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_B, "p521_snova5b",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 79, 0);
+}
+
+static void *p521_snova5b_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_B,
+                         "p521_snova5b", KEY_TYPE_HYB_SIG, 256, 79, 0);
+}
+static void *snova5ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_B_AES, "snova5ba",
+                        KEY_TYPE_SIG, NULL, 256, 80, 0);
+}
+
+static void *snova5ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_B_AES,
+                         "snova5ba", 0, 256, 80, 0);
+}
+static void *p521_snova5ba_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_B_AES, "p521_snova5ba",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 81, 0);
+}
+
+static void *p521_snova5ba_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_B_AES,
+                         "p521_snova5ba", KEY_TYPE_HYB_SIG, 256, 81, 0);
+}
+static void *snova5s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_S, "snova5s", KEY_TYPE_SIG,
+                        NULL, 256, 82, 0);
+}
+
+static void *snova5s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_S,
+                         "snova5s", 0, 256, 82, 0);
+}
+static void *p521_snova5s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_S, "p521_snova5s",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 83, 0);
+}
+
+static void *p521_snova5s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_S,
+                         "p521_snova5s", KEY_TYPE_HYB_SIG, 256, 83, 0);
+}
+static void *snova5sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_S_AES, "snova5sa",
+                        KEY_TYPE_SIG, NULL, 256, 84, 0);
+}
+
+static void *snova5sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_S_AES,
+                         "snova5sa", 0, 256, 84, 0);
+}
+static void *p521_snova5sa_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_snova_SNOVA_V_S_AES, "p521_snova5sa",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 85, 0);
+}
+
+static void *p521_snova5sa_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_snova_SNOVA_V_S_AES,
+                         "p521_snova5sa", KEY_TYPE_HYB_SIG, 256, 85, 0);
 }
 
 static void *slhdsasha2128s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_128s, "slhdsasha2128s",
-                        KEY_TYPE_SIG, NULL, 128, 44, 0);
+                        KEY_TYPE_SIG, NULL, 128, 86, 0);
 }
 
 static void *slhdsasha2128s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_128s,
-                         "slhdsasha2128s", 0, 128, 44, 0);
+                         "slhdsasha2128s", 0, 128, 86, 0);
 }
 static void *slhdsasha2128f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_128f, "slhdsasha2128f",
-                        KEY_TYPE_SIG, NULL, 128, 45, 0);
+                        KEY_TYPE_SIG, NULL, 128, 87, 0);
 }
 
 static void *slhdsasha2128f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_128f,
-                         "slhdsasha2128f", 0, 128, 45, 0);
+                         "slhdsasha2128f", 0, 128, 87, 0);
 }
 static void *slhdsasha2192s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_192s, "slhdsasha2192s",
-                        KEY_TYPE_SIG, NULL, 192, 46, 0);
+                        KEY_TYPE_SIG, NULL, 192, 88, 0);
 }
 
 static void *slhdsasha2192s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_192s,
-                         "slhdsasha2192s", 0, 192, 46, 0);
+                         "slhdsasha2192s", 0, 192, 88, 0);
 }
 static void *slhdsasha2192f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_192f, "slhdsasha2192f",
-                        KEY_TYPE_SIG, NULL, 192, 47, 0);
+                        KEY_TYPE_SIG, NULL, 192, 89, 0);
 }
 
 static void *slhdsasha2192f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_192f,
-                         "slhdsasha2192f", 0, 192, 47, 0);
+                         "slhdsasha2192f", 0, 192, 89, 0);
 }
 static void *slhdsasha2256s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_256s, "slhdsasha2256s",
-                        KEY_TYPE_SIG, NULL, 256, 48, 0);
+                        KEY_TYPE_SIG, NULL, 256, 90, 0);
 }
 
 static void *slhdsasha2256s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_256s,
-                         "slhdsasha2256s", 0, 256, 48, 0);
+                         "slhdsasha2256s", 0, 256, 90, 0);
 }
 static void *slhdsasha2256f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_sha2_256f, "slhdsasha2256f",
-                        KEY_TYPE_SIG, NULL, 256, 49, 0);
+                        KEY_TYPE_SIG, NULL, 256, 91, 0);
 }
 
 static void *slhdsasha2256f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection, OQS_SIG_alg_slh_dsa_pure_sha2_256f,
-                         "slhdsasha2256f", 0, 256, 49, 0);
+                         "slhdsasha2256f", 0, 256, 91, 0);
 }
 static void *slhdsashake128s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_128s, "slhdsashake128s",
-                        KEY_TYPE_SIG, NULL, 128, 50, 0);
+                        KEY_TYPE_SIG, NULL, 128, 92, 0);
 }
 
 static void *slhdsashake128s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_128s, "slhdsashake128s",
-                         0, 128, 50, 0);
+                         0, 128, 92, 0);
 }
 static void *slhdsashake128f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_128f, "slhdsashake128f",
-                        KEY_TYPE_SIG, NULL, 128, 51, 0);
+                        KEY_TYPE_SIG, NULL, 128, 93, 0);
 }
 
 static void *slhdsashake128f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_128f, "slhdsashake128f",
-                         0, 128, 51, 0);
+                         0, 128, 93, 0);
 }
 static void *slhdsashake192s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_192s, "slhdsashake192s",
-                        KEY_TYPE_SIG, NULL, 192, 52, 0);
+                        KEY_TYPE_SIG, NULL, 192, 94, 0);
 }
 
 static void *slhdsashake192s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_192s, "slhdsashake192s",
-                         0, 192, 52, 0);
+                         0, 192, 94, 0);
 }
 static void *slhdsashake192f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_192f, "slhdsashake192f",
-                        KEY_TYPE_SIG, NULL, 192, 53, 0);
+                        KEY_TYPE_SIG, NULL, 192, 95, 0);
 }
 
 static void *slhdsashake192f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_192f, "slhdsashake192f",
-                         0, 192, 53, 0);
+                         0, 192, 95, 0);
 }
 static void *slhdsashake256s_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_256s, "slhdsashake256s",
-                        KEY_TYPE_SIG, NULL, 256, 54, 0);
+                        KEY_TYPE_SIG, NULL, 256, 96, 0);
 }
 
 static void *slhdsashake256s_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_256s, "slhdsashake256s",
-                         0, 256, 54, 0);
+                         0, 256, 96, 0);
 }
 static void *slhdsashake256f_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
                         OQS_SIG_alg_slh_dsa_pure_shake_256f, "slhdsashake256f",
-                        KEY_TYPE_SIG, NULL, 256, 55, 0);
+                        KEY_TYPE_SIG, NULL, 256, 97, 0);
 }
 
 static void *slhdsashake256f_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
                          OQS_SIG_alg_slh_dsa_pure_shake_256f, "slhdsashake256f",
-                         0, 256, 55, 0);
+                         0, 256, 97, 0);
 }
 
-static void *mqom2cat1gf16fastr5_new_key(void *provctx) {
+static void *mqom3cat1gf16fastct_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r5,
-                        "mqom2cat1gf16fastr5", KEY_TYPE_SIG, NULL, 128, 56, 0);
+                        OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ct,
+                        "mqom3cat1gf16fastct", KEY_TYPE_SIG, NULL, 128, 98, 0);
 }
 
-static void *mqom2cat1gf16fastr5_gen_init(void *provctx, int selection) {
+static void *mqom3cat1gf16fastct_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
-                         OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r5,
-                         "mqom2cat1gf16fastr5", 0, 128, 56, 0);
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ct,
+                         "mqom3cat1gf16fastct", 0, 128, 98, 0);
 }
-static void *p256_mqom2cat1gf16fastr5_new_key(void *provctx) {
+static void *p256_mqom3cat1gf16fastct_new_key(void *provctx) {
     return oqsx_key_new(
-        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r5,
-        "p256_mqom2cat1gf16fastr5", KEY_TYPE_HYB_SIG, NULL, 128, 57, 0);
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ct,
+        "p256_mqom3cat1gf16fastct", KEY_TYPE_HYB_SIG, NULL, 128, 99, 0);
 }
 
-static void *p256_mqom2cat1gf16fastr5_gen_init(void *provctx, int selection) {
+static void *p256_mqom3cat1gf16fastct_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(
-        provctx, selection, OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r5,
-        "p256_mqom2cat1gf16fastr5", KEY_TYPE_HYB_SIG, 128, 57, 0);
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ct,
+        "p256_mqom3cat1gf16fastct", KEY_TYPE_HYB_SIG, 128, 99, 0);
 }
-static void *mqom2cat3gf16fastr5_new_key(void *provctx) {
+static void *mqom3cat1gf16fastot_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r5,
-                        "mqom2cat3gf16fastr5", KEY_TYPE_SIG, NULL, 192, 58, 0);
+                        OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ot,
+                        "mqom3cat1gf16fastot", KEY_TYPE_SIG, NULL, 128, 100, 0);
 }
 
-static void *mqom2cat3gf16fastr5_gen_init(void *provctx, int selection) {
+static void *mqom3cat1gf16fastot_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
-                         OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r5,
-                         "mqom2cat3gf16fastr5", 0, 192, 58, 0);
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ot,
+                         "mqom3cat1gf16fastot", 0, 128, 100, 0);
 }
-static void *p384_mqom2cat3gf16fastr5_new_key(void *provctx) {
+static void *p256_mqom3cat1gf16fastot_new_key(void *provctx) {
     return oqsx_key_new(
-        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r5,
-        "p384_mqom2cat3gf16fastr5", KEY_TYPE_HYB_SIG, NULL, 192, 59, 0);
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ot,
+        "p256_mqom3cat1gf16fastot", KEY_TYPE_HYB_SIG, NULL, 128, 101, 0);
 }
 
-static void *p384_mqom2cat3gf16fastr5_gen_init(void *provctx, int selection) {
+static void *p256_mqom3cat1gf16fastot_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(
-        provctx, selection, OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r5,
-        "p384_mqom2cat3gf16fastr5", KEY_TYPE_HYB_SIG, 192, 59, 0);
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf16_fast_ot,
+        "p256_mqom3cat1gf16fastot", KEY_TYPE_HYB_SIG, 128, 101, 0);
 }
-static void *mqom2cat5gf16fastr5_new_key(void *provctx) {
+static void *mqom3cat1gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ct,
+        "mqom3cat1gf16shortct", KEY_TYPE_SIG, NULL, 128, 102, 0);
+}
+
+static void *mqom3cat1gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ct,
+                         "mqom3cat1gf16shortct", 0, 128, 102, 0);
+}
+static void *p256_mqom3cat1gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ct,
+        "p256_mqom3cat1gf16shortct", KEY_TYPE_HYB_SIG, NULL, 128, 103, 0);
+}
+
+static void *p256_mqom3cat1gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ct,
+        "p256_mqom3cat1gf16shortct", KEY_TYPE_HYB_SIG, 128, 103, 0);
+}
+static void *mqom3cat1gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ot,
+        "mqom3cat1gf16shortot", KEY_TYPE_SIG, NULL, 128, 104, 0);
+}
+
+static void *mqom3cat1gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ot,
+                         "mqom3cat1gf16shortot", 0, 128, 104, 0);
+}
+static void *p256_mqom3cat1gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ot,
+        "p256_mqom3cat1gf16shortot", KEY_TYPE_HYB_SIG, NULL, 128, 105, 0);
+}
+
+static void *p256_mqom3cat1gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf16_short_ot,
+        "p256_mqom3cat1gf16shortot", KEY_TYPE_HYB_SIG, 128, 105, 0);
+}
+static void *mqom3cat1gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ct,
+        "mqom3cat1gf2shorterct", KEY_TYPE_SIG, NULL, 128, 106, 0);
+}
+
+static void *mqom3cat1gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ct,
+                         "mqom3cat1gf2shorterct", 0, 128, 106, 0);
+}
+static void *p256_mqom3cat1gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ct,
+        "p256_mqom3cat1gf2shorterct", KEY_TYPE_HYB_SIG, NULL, 128, 107, 0);
+}
+
+static void *p256_mqom3cat1gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ct,
+        "p256_mqom3cat1gf2shorterct", KEY_TYPE_HYB_SIG, 128, 107, 0);
+}
+static void *mqom3cat1gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ot,
+        "mqom3cat1gf2shorterot", KEY_TYPE_SIG, NULL, 128, 108, 0);
+}
+
+static void *mqom3cat1gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ot,
+                         "mqom3cat1gf2shorterot", 0, 128, 108, 0);
+}
+static void *p256_mqom3cat1gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ot,
+        "p256_mqom3cat1gf2shorterot", KEY_TYPE_HYB_SIG, NULL, 128, 109, 0);
+}
+
+static void *p256_mqom3cat1gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat1_gf2_shorter_ot,
+        "p256_mqom3cat1gf2shorterot", KEY_TYPE_HYB_SIG, 128, 109, 0);
+}
+static void *mqom3cat3gf16fastct_new_key(void *provctx) {
     return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
-                        OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r5,
-                        "mqom2cat5gf16fastr5", KEY_TYPE_SIG, NULL, 256, 60, 0);
+                        OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ct,
+                        "mqom3cat3gf16fastct", KEY_TYPE_SIG, NULL, 192, 110, 0);
 }
 
-static void *mqom2cat5gf16fastr5_gen_init(void *provctx, int selection) {
+static void *mqom3cat3gf16fastct_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(provctx, selection,
-                         OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r5,
-                         "mqom2cat5gf16fastr5", 0, 256, 60, 0);
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ct,
+                         "mqom3cat3gf16fastct", 0, 192, 110, 0);
 }
-static void *p521_mqom2cat5gf16fastr5_new_key(void *provctx) {
+static void *p384_mqom3cat3gf16fastct_new_key(void *provctx) {
     return oqsx_key_new(
-        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r5,
-        "p521_mqom2cat5gf16fastr5", KEY_TYPE_HYB_SIG, NULL, 256, 61, 0);
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ct,
+        "p384_mqom3cat3gf16fastct", KEY_TYPE_HYB_SIG, NULL, 192, 111, 0);
 }
 
-static void *p521_mqom2cat5gf16fastr5_gen_init(void *provctx, int selection) {
+static void *p384_mqom3cat3gf16fastct_gen_init(void *provctx, int selection) {
     return oqsx_gen_init(
-        provctx, selection, OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r5,
-        "p521_mqom2cat5gf16fastr5", KEY_TYPE_HYB_SIG, 256, 61, 0);
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ct,
+        "p384_mqom3cat3gf16fastct", KEY_TYPE_HYB_SIG, 192, 111, 0);
+}
+static void *mqom3cat3gf16fastot_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ot,
+                        "mqom3cat3gf16fastot", KEY_TYPE_SIG, NULL, 192, 112, 0);
+}
+
+static void *mqom3cat3gf16fastot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ot,
+                         "mqom3cat3gf16fastot", 0, 192, 112, 0);
+}
+static void *p384_mqom3cat3gf16fastot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ot,
+        "p384_mqom3cat3gf16fastot", KEY_TYPE_HYB_SIG, NULL, 192, 113, 0);
+}
+
+static void *p384_mqom3cat3gf16fastot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf16_fast_ot,
+        "p384_mqom3cat3gf16fastot", KEY_TYPE_HYB_SIG, 192, 113, 0);
+}
+static void *mqom3cat3gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ct,
+        "mqom3cat3gf16shortct", KEY_TYPE_SIG, NULL, 192, 114, 0);
+}
+
+static void *mqom3cat3gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ct,
+                         "mqom3cat3gf16shortct", 0, 192, 114, 0);
+}
+static void *p384_mqom3cat3gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ct,
+        "p384_mqom3cat3gf16shortct", KEY_TYPE_HYB_SIG, NULL, 192, 115, 0);
+}
+
+static void *p384_mqom3cat3gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ct,
+        "p384_mqom3cat3gf16shortct", KEY_TYPE_HYB_SIG, 192, 115, 0);
+}
+static void *mqom3cat3gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ot,
+        "mqom3cat3gf16shortot", KEY_TYPE_SIG, NULL, 192, 116, 0);
+}
+
+static void *mqom3cat3gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ot,
+                         "mqom3cat3gf16shortot", 0, 192, 116, 0);
+}
+static void *p384_mqom3cat3gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ot,
+        "p384_mqom3cat3gf16shortot", KEY_TYPE_HYB_SIG, NULL, 192, 117, 0);
+}
+
+static void *p384_mqom3cat3gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf16_short_ot,
+        "p384_mqom3cat3gf16shortot", KEY_TYPE_HYB_SIG, 192, 117, 0);
+}
+static void *mqom3cat3gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ct,
+        "mqom3cat3gf2shorterct", KEY_TYPE_SIG, NULL, 192, 118, 0);
+}
+
+static void *mqom3cat3gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ct,
+                         "mqom3cat3gf2shorterct", 0, 192, 118, 0);
+}
+static void *p384_mqom3cat3gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ct,
+        "p384_mqom3cat3gf2shorterct", KEY_TYPE_HYB_SIG, NULL, 192, 119, 0);
+}
+
+static void *p384_mqom3cat3gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ct,
+        "p384_mqom3cat3gf2shorterct", KEY_TYPE_HYB_SIG, 192, 119, 0);
+}
+static void *mqom3cat3gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ot,
+        "mqom3cat3gf2shorterot", KEY_TYPE_SIG, NULL, 192, 120, 0);
+}
+
+static void *mqom3cat3gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ot,
+                         "mqom3cat3gf2shorterot", 0, 192, 120, 0);
+}
+static void *p384_mqom3cat3gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ot,
+        "p384_mqom3cat3gf2shorterot", KEY_TYPE_HYB_SIG, NULL, 192, 121, 0);
+}
+
+static void *p384_mqom3cat3gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat3_gf2_shorter_ot,
+        "p384_mqom3cat3gf2shorterot", KEY_TYPE_HYB_SIG, 192, 121, 0);
+}
+static void *mqom3cat5gf16fastct_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ct,
+                        "mqom3cat5gf16fastct", KEY_TYPE_SIG, NULL, 256, 122, 0);
+}
+
+static void *mqom3cat5gf16fastct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ct,
+                         "mqom3cat5gf16fastct", 0, 256, 122, 0);
+}
+static void *p521_mqom3cat5gf16fastct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ct,
+        "p521_mqom3cat5gf16fastct", KEY_TYPE_HYB_SIG, NULL, 256, 123, 0);
+}
+
+static void *p521_mqom3cat5gf16fastct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ct,
+        "p521_mqom3cat5gf16fastct", KEY_TYPE_HYB_SIG, 256, 123, 0);
+}
+static void *mqom3cat5gf16fastot_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ot,
+                        "mqom3cat5gf16fastot", KEY_TYPE_SIG, NULL, 256, 124, 0);
+}
+
+static void *mqom3cat5gf16fastot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ot,
+                         "mqom3cat5gf16fastot", 0, 256, 124, 0);
+}
+static void *p521_mqom3cat5gf16fastot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ot,
+        "p521_mqom3cat5gf16fastot", KEY_TYPE_HYB_SIG, NULL, 256, 125, 0);
+}
+
+static void *p521_mqom3cat5gf16fastot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf16_fast_ot,
+        "p521_mqom3cat5gf16fastot", KEY_TYPE_HYB_SIG, 256, 125, 0);
+}
+static void *mqom3cat5gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ct,
+        "mqom3cat5gf16shortct", KEY_TYPE_SIG, NULL, 256, 126, 0);
+}
+
+static void *mqom3cat5gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ct,
+                         "mqom3cat5gf16shortct", 0, 256, 126, 0);
+}
+static void *p521_mqom3cat5gf16shortct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ct,
+        "p521_mqom3cat5gf16shortct", KEY_TYPE_HYB_SIG, NULL, 256, 127, 0);
+}
+
+static void *p521_mqom3cat5gf16shortct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ct,
+        "p521_mqom3cat5gf16shortct", KEY_TYPE_HYB_SIG, 256, 127, 0);
+}
+static void *mqom3cat5gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ot,
+        "mqom3cat5gf16shortot", KEY_TYPE_SIG, NULL, 256, 128, 0);
+}
+
+static void *mqom3cat5gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ot,
+                         "mqom3cat5gf16shortot", 0, 256, 128, 0);
+}
+static void *p521_mqom3cat5gf16shortot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ot,
+        "p521_mqom3cat5gf16shortot", KEY_TYPE_HYB_SIG, NULL, 256, 129, 0);
+}
+
+static void *p521_mqom3cat5gf16shortot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf16_short_ot,
+        "p521_mqom3cat5gf16shortot", KEY_TYPE_HYB_SIG, 256, 129, 0);
+}
+static void *mqom3cat5gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ct,
+        "mqom3cat5gf2shorterct", KEY_TYPE_SIG, NULL, 256, 130, 0);
+}
+
+static void *mqom3cat5gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ct,
+                         "mqom3cat5gf2shorterct", 0, 256, 130, 0);
+}
+static void *p521_mqom3cat5gf2shorterct_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ct,
+        "p521_mqom3cat5gf2shorterct", KEY_TYPE_HYB_SIG, NULL, 256, 131, 0);
+}
+
+static void *p521_mqom3cat5gf2shorterct_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ct,
+        "p521_mqom3cat5gf2shorterct", KEY_TYPE_HYB_SIG, 256, 131, 0);
+}
+static void *mqom3cat5gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ot,
+        "mqom3cat5gf2shorterot", KEY_TYPE_SIG, NULL, 256, 132, 0);
+}
+
+static void *mqom3cat5gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ot,
+                         "mqom3cat5gf2shorterot", 0, 256, 132, 0);
+}
+static void *p521_mqom3cat5gf2shorterot_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ot,
+        "p521_mqom3cat5gf2shorterot", KEY_TYPE_HYB_SIG, NULL, 256, 133, 0);
+}
+
+static void *p521_mqom3cat5gf2shorterot_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(
+        provctx, selection, OQS_SIG_alg_mqom_mqom3_cat5_gf2_shorter_ot,
+        "p521_mqom3cat5gf2shorterot", KEY_TYPE_HYB_SIG, 256, 133, 0);
+}
+
+static void *faest128s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_128s,
+                        "faest128s", KEY_TYPE_SIG, NULL, 128, 134, 0);
+}
+
+static void *faest128s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_128s,
+                         "faest128s", 0, 128, 134, 0);
+}
+static void *faest128f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_128f,
+                        "faest128f", KEY_TYPE_SIG, NULL, 128, 135, 0);
+}
+
+static void *faest128f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_128f,
+                         "faest128f", 0, 128, 135, 0);
+}
+static void *faest192s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_192s,
+                        "faest192s", KEY_TYPE_SIG, NULL, 192, 136, 0);
+}
+
+static void *faest192s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_192s,
+                         "faest192s", 0, 192, 136, 0);
+}
+static void *faest192f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_192f,
+                        "faest192f", KEY_TYPE_SIG, NULL, 192, 137, 0);
+}
+
+static void *faest192f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_192f,
+                         "faest192f", 0, 192, 137, 0);
+}
+static void *faest256s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_256s,
+                        "faest256s", KEY_TYPE_SIG, NULL, 256, 138, 0);
+}
+
+static void *faest256s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_256s,
+                         "faest256s", 0, 256, 138, 0);
+}
+static void *faest256f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_256f,
+                        "faest256f", KEY_TYPE_SIG, NULL, 256, 139, 0);
+}
+
+static void *faest256f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_256f,
+                         "faest256f", 0, 256, 139, 0);
+}
+static void *faestem128s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_128s,
+                        "faestem128s", KEY_TYPE_SIG, NULL, 128, 140, 0);
+}
+
+static void *faestem128s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_128s,
+                         "faestem128s", 0, 128, 140, 0);
+}
+static void *faestem128f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_128f,
+                        "faestem128f", KEY_TYPE_SIG, NULL, 128, 141, 0);
+}
+
+static void *faestem128f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_128f,
+                         "faestem128f", 0, 128, 141, 0);
+}
+static void *faestem192s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_192s,
+                        "faestem192s", KEY_TYPE_SIG, NULL, 192, 142, 0);
+}
+
+static void *faestem192s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_192s,
+                         "faestem192s", 0, 192, 142, 0);
+}
+static void *faestem192f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_192f,
+                        "faestem192f", KEY_TYPE_SIG, NULL, 192, 143, 0);
+}
+
+static void *faestem192f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_192f,
+                         "faestem192f", 0, 192, 143, 0);
+}
+static void *faestem256s_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_256s,
+                        "faestem256s", KEY_TYPE_SIG, NULL, 256, 144, 0);
+}
+
+static void *faestem256s_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_256s,
+                         "faestem256s", 0, 256, 144, 0);
+}
+static void *faestem256f_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_faest_em_256f,
+                        "faestem256f", KEY_TYPE_SIG, NULL, 256, 145, 0);
+}
+
+static void *faestem256f_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_faest_em_256f,
+                         "faestem256f", 0, 256, 145, 0);
+}
+
+static void *sdithcat1short_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat1_short, "sdithcat1short",
+                        KEY_TYPE_SIG, NULL, 128, 146, 0);
+}
+
+static void *sdithcat1short_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat1_short,
+                         "sdithcat1short", 0, 128, 146, 0);
+}
+static void *sdithcat1fast_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat1_fast, "sdithcat1fast",
+                        KEY_TYPE_SIG, NULL, 128, 147, 0);
+}
+
+static void *sdithcat1fast_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat1_fast,
+                         "sdithcat1fast", 0, 128, 147, 0);
+}
+static void *sdithcat3short_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat3_short, "sdithcat3short",
+                        KEY_TYPE_SIG, NULL, 192, 148, 0);
+}
+
+static void *sdithcat3short_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat3_short,
+                         "sdithcat3short", 0, 192, 148, 0);
+}
+static void *sdithcat3fast_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat3_fast, "sdithcat3fast",
+                        KEY_TYPE_SIG, NULL, 192, 149, 0);
+}
+
+static void *sdithcat3fast_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat3_fast,
+                         "sdithcat3fast", 0, 192, 149, 0);
+}
+static void *sdithcat5short_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat5_short, "sdithcat5short",
+                        KEY_TYPE_SIG, NULL, 256, 150, 0);
+}
+
+static void *sdithcat5short_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat5_short,
+                         "sdithcat5short", 0, 256, 150, 0);
+}
+static void *sdithcat5fast_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sdith_cat5_fast, "sdithcat5fast",
+                        KEY_TYPE_SIG, NULL, 256, 151, 0);
+}
+
+static void *sdithcat5fast_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sdith_cat5_fast,
+                         "sdithcat5fast", 0, 256, 151, 0);
+}
+static void *sdithcat1shortcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat1_short_cipherpow,
+        "sdithcat1shortcipherpow", KEY_TYPE_SIG, NULL, 128, 152, 0);
+}
+
+static void *sdithcat1shortcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat1_short_cipherpow,
+                         "sdithcat1shortcipherpow", 0, 128, 152, 0);
+}
+static void *sdithcat1fastcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat1_fast_cipherpow,
+        "sdithcat1fastcipherpow", KEY_TYPE_SIG, NULL, 128, 153, 0);
+}
+
+static void *sdithcat1fastcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat1_fast_cipherpow,
+                         "sdithcat1fastcipherpow", 0, 128, 153, 0);
+}
+static void *sdithcat3shortcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat3_short_cipherpow,
+        "sdithcat3shortcipherpow", KEY_TYPE_SIG, NULL, 192, 154, 0);
+}
+
+static void *sdithcat3shortcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat3_short_cipherpow,
+                         "sdithcat3shortcipherpow", 0, 192, 154, 0);
+}
+static void *sdithcat3fastcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat3_fast_cipherpow,
+        "sdithcat3fastcipherpow", KEY_TYPE_SIG, NULL, 192, 155, 0);
+}
+
+static void *sdithcat3fastcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat3_fast_cipherpow,
+                         "sdithcat3fastcipherpow", 0, 192, 155, 0);
+}
+static void *sdithcat5shortcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat5_short_cipherpow,
+        "sdithcat5shortcipherpow", KEY_TYPE_SIG, NULL, 256, 156, 0);
+}
+
+static void *sdithcat5shortcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat5_short_cipherpow,
+                         "sdithcat5shortcipherpow", 0, 256, 156, 0);
+}
+static void *sdithcat5fastcipherpow_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sdith_cat5_fast_cipherpow,
+        "sdithcat5fastcipherpow", KEY_TYPE_SIG, NULL, 256, 157, 0);
+}
+
+static void *sdithcat5fastcipherpow_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection,
+                         OQS_SIG_alg_sdith_cat5_fast_cipherpow,
+                         "sdithcat5fastcipherpow", 0, 256, 157, 0);
+}
+
+static void *qruov1q127l3v156m54aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_1q127l3_aes, "qruov1q127l3v156m54aes",
+                        KEY_TYPE_SIG, NULL, 128, 158, 0);
+}
+
+static void *qruov1q127l3v156m54aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q127l3_aes,
+                         "qruov1q127l3v156m54aes", 0, 128, 158, 0);
+}
+static void *qruov1q127l3v156m54shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q127l3_shake,
+        "qruov1q127l3v156m54shake", KEY_TYPE_SIG, NULL, 128, 159, 0);
+}
+
+static void *qruov1q127l3v156m54shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q127l3_shake,
+                         "qruov1q127l3v156m54shake", 0, 128, 159, 0);
+}
+static void *qruov1q127l10v540m60aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q127l10_aes,
+        "qruov1q127l10v540m60aes", KEY_TYPE_SIG, NULL, 128, 160, 0);
+}
+
+static void *qruov1q127l10v540m60aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q127l10_aes,
+                         "qruov1q127l10v540m60aes", 0, 128, 160, 0);
+}
+static void *qruov1q127l10v540m60shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q127l10_shake,
+        "qruov1q127l10v540m60shake", KEY_TYPE_SIG, NULL, 128, 161, 0);
+}
+
+static void *qruov1q127l10v540m60shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q127l10_shake,
+                         "qruov1q127l10v540m60shake", 0, 128, 161, 0);
+}
+static void *qruov1q31l3v165m60aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_1q31l3_aes, "qruov1q31l3v165m60aes",
+                        KEY_TYPE_SIG, NULL, 128, 162, 0);
+}
+
+static void *qruov1q31l3v165m60aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q31l3_aes,
+                         "qruov1q31l3v165m60aes", 0, 128, 162, 0);
+}
+static void *qruov1q31l3v165m60shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q31l3_shake,
+        "qruov1q31l3v165m60shake", KEY_TYPE_SIG, NULL, 128, 163, 0);
+}
+
+static void *qruov1q31l3v165m60shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q31l3_shake,
+                         "qruov1q31l3v165m60shake", 0, 128, 163, 0);
+}
+static void *qruov1q31l10v600m70aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_1q31l10_aes, "qruov1q31l10v600m70aes",
+                        KEY_TYPE_SIG, NULL, 128, 164, 0);
+}
+
+static void *qruov1q31l10v600m70aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q31l10_aes,
+                         "qruov1q31l10v600m70aes", 0, 128, 164, 0);
+}
+static void *qruov1q31l10v600m70shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q31l10_shake,
+        "qruov1q31l10v600m70shake", KEY_TYPE_SIG, NULL, 128, 165, 0);
+}
+
+static void *qruov1q31l10v600m70shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q31l10_shake,
+                         "qruov1q31l10v600m70shake", 0, 128, 165, 0);
+}
+static void *qruov1q7l10v740m100aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_1q7l10_aes, "qruov1q7l10v740m100aes",
+                        KEY_TYPE_SIG, NULL, 128, 166, 0);
+}
+
+static void *qruov1q7l10v740m100aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q7l10_aes,
+                         "qruov1q7l10v740m100aes", 0, 128, 166, 0);
+}
+static void *qruov1q7l10v740m100shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_1q7l10_shake,
+        "qruov1q7l10v740m100shake", KEY_TYPE_SIG, NULL, 128, 167, 0);
+}
+
+static void *qruov1q7l10v740m100shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_1q7l10_shake,
+                         "qruov1q7l10v740m100shake", 0, 128, 167, 0);
+}
+static void *qruov3q127l3v228m78aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_3q127l3_aes, "qruov3q127l3v228m78aes",
+                        KEY_TYPE_SIG, NULL, 192, 168, 0);
+}
+
+static void *qruov3q127l3v228m78aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q127l3_aes,
+                         "qruov3q127l3v228m78aes", 0, 192, 168, 0);
+}
+static void *qruov3q127l3v228m78shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q127l3_shake,
+        "qruov3q127l3v228m78shake", KEY_TYPE_SIG, NULL, 192, 169, 0);
+}
+
+static void *qruov3q127l3v228m78shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q127l3_shake,
+                         "qruov3q127l3v228m78shake", 0, 192, 169, 0);
+}
+static void *qruov3q127l10v820m90aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q127l10_aes,
+        "qruov3q127l10v820m90aes", KEY_TYPE_SIG, NULL, 192, 170, 0);
+}
+
+static void *qruov3q127l10v820m90aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q127l10_aes,
+                         "qruov3q127l10v820m90aes", 0, 192, 170, 0);
+}
+static void *qruov3q127l10v820m90shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q127l10_shake,
+        "qruov3q127l10v820m90shake", KEY_TYPE_SIG, NULL, 192, 171, 0);
+}
+
+static void *qruov3q127l10v820m90shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q127l10_shake,
+                         "qruov3q127l10v820m90shake", 0, 192, 171, 0);
+}
+static void *qruov3q31l3v246m87aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_3q31l3_aes, "qruov3q31l3v246m87aes",
+                        KEY_TYPE_SIG, NULL, 192, 172, 0);
+}
+
+static void *qruov3q31l3v246m87aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q31l3_aes,
+                         "qruov3q31l3v246m87aes", 0, 192, 172, 0);
+}
+static void *qruov3q31l3v246m87shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q31l3_shake,
+        "qruov3q31l3v246m87shake", KEY_TYPE_SIG, NULL, 192, 173, 0);
+}
+
+static void *qruov3q31l3v246m87shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q31l3_shake,
+                         "qruov3q31l3v246m87shake", 0, 192, 173, 0);
+}
+static void *qruov3q31l10v890m100aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q31l10_aes,
+        "qruov3q31l10v890m100aes", KEY_TYPE_SIG, NULL, 192, 174, 0);
+}
+
+static void *qruov3q31l10v890m100aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q31l10_aes,
+                         "qruov3q31l10v890m100aes", 0, 192, 174, 0);
+}
+static void *qruov3q31l10v890m100shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q31l10_shake,
+        "qruov3q31l10v890m100shake", KEY_TYPE_SIG, NULL, 192, 175, 0);
+}
+
+static void *qruov3q31l10v890m100shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q31l10_shake,
+                         "qruov3q31l10v890m100shake", 0, 192, 175, 0);
+}
+static void *qruov3q7l10v1100m140aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_3q7l10_aes, "qruov3q7l10v1100m140aes",
+                        KEY_TYPE_SIG, NULL, 192, 176, 0);
+}
+
+static void *qruov3q7l10v1100m140aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q7l10_aes,
+                         "qruov3q7l10v1100m140aes", 0, 192, 176, 0);
+}
+static void *qruov3q7l10v1100m140shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_3q7l10_shake,
+        "qruov3q7l10v1100m140shake", KEY_TYPE_SIG, NULL, 192, 177, 0);
+}
+
+static void *qruov3q7l10v1100m140shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_3q7l10_shake,
+                         "qruov3q7l10v1100m140shake", 0, 192, 177, 0);
+}
+static void *qruov5q127l3v306m105aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q127l3_aes,
+        "qruov5q127l3v306m105aes", KEY_TYPE_SIG, NULL, 256, 178, 0);
+}
+
+static void *qruov5q127l3v306m105aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q127l3_aes,
+                         "qruov5q127l3v306m105aes", 0, 256, 178, 0);
+}
+static void *qruov5q127l3v306m105shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q127l3_shake,
+        "qruov5q127l3v306m105shake", KEY_TYPE_SIG, NULL, 256, 179, 0);
+}
+
+static void *qruov5q127l3v306m105shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q127l3_shake,
+                         "qruov5q127l3v306m105shake", 0, 256, 179, 0);
+}
+static void *qruov5q127l10v1040m110aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q127l10_aes,
+        "qruov5q127l10v1040m110aes", KEY_TYPE_SIG, NULL, 256, 180, 0);
+}
+
+static void *qruov5q127l10v1040m110aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q127l10_aes,
+                         "qruov5q127l10v1040m110aes", 0, 256, 180, 0);
+}
+static void *qruov5q127l10v1040m110shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q127l10_shake,
+        "qruov5q127l10v1040m110shake", KEY_TYPE_SIG, NULL, 256, 181, 0);
+}
+
+static void *qruov5q127l10v1040m110shake_gen_init(void *provctx,
+                                                  int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q127l10_shake,
+                         "qruov5q127l10v1040m110shake", 0, 256, 181, 0);
+}
+static void *qruov5q31l3v324m114aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_5q31l3_aes, "qruov5q31l3v324m114aes",
+                        KEY_TYPE_SIG, NULL, 256, 182, 0);
+}
+
+static void *qruov5q31l3v324m114aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q31l3_aes,
+                         "qruov5q31l3v324m114aes", 0, 256, 182, 0);
+}
+static void *qruov5q31l3v324m114shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q31l3_shake,
+        "qruov5q31l3v324m114shake", KEY_TYPE_SIG, NULL, 256, 183, 0);
+}
+
+static void *qruov5q31l3v324m114shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q31l3_shake,
+                         "qruov5q31l3v324m114shake", 0, 256, 183, 0);
+}
+static void *qruov5q31l10v1120m120aes_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q31l10_aes,
+        "qruov5q31l10v1120m120aes", KEY_TYPE_SIG, NULL, 256, 184, 0);
+}
+
+static void *qruov5q31l10v1120m120aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q31l10_aes,
+                         "qruov5q31l10v1120m120aes", 0, 256, 184, 0);
+}
+static void *qruov5q31l10v1120m120shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q31l10_shake,
+        "qruov5q31l10v1120m120shake", KEY_TYPE_SIG, NULL, 256, 185, 0);
+}
+
+static void *qruov5q31l10v1120m120shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q31l10_shake,
+                         "qruov5q31l10v1120m120shake", 0, 256, 185, 0);
+}
+static void *qruov5q7l10v1490m190aes_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_qruov_5q7l10_aes, "qruov5q7l10v1490m190aes",
+                        KEY_TYPE_SIG, NULL, 256, 186, 0);
+}
+
+static void *qruov5q7l10v1490m190aes_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q7l10_aes,
+                         "qruov5q7l10v1490m190aes", 0, 256, 186, 0);
+}
+static void *qruov5q7l10v1490m190shake_new_key(void *provctx) {
+    return oqsx_key_new(
+        PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_qruov_5q7l10_shake,
+        "qruov5q7l10v1490m190shake", KEY_TYPE_SIG, NULL, 256, 187, 0);
+}
+
+static void *qruov5q7l10v1490m190shake_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_qruov_5q7l10_shake,
+                         "qruov5q7l10v1490m190shake", 0, 256, 187, 0);
+}
+
+static void *sqisignp3243_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sqisign_p324_3,
+                        "sqisignp3243", KEY_TYPE_SIG, NULL, 128, 188, 0);
+}
+
+static void *sqisignp3243_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p324_3,
+                         "sqisignp3243", 0, 128, 188, 0);
+}
+static void *p256_sqisignp3243_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx), OQS_SIG_alg_sqisign_p324_3,
+                        "p256_sqisignp3243", KEY_TYPE_HYB_SIG, NULL, 128, 189,
+                        0);
+}
+
+static void *p256_sqisignp3243_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p324_3,
+                         "p256_sqisignp3243", KEY_TYPE_HYB_SIG, 128, 189, 0);
+}
+static void *sqisignp50027_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sqisign_p500_27, "sqisignp50027",
+                        KEY_TYPE_SIG, NULL, 192, 190, 0);
+}
+
+static void *sqisignp50027_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p500_27,
+                         "sqisignp50027", 0, 192, 190, 0);
+}
+static void *p384_sqisignp50027_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sqisign_p500_27, "p384_sqisignp50027",
+                        KEY_TYPE_HYB_SIG, NULL, 192, 191, 0);
+}
+
+static void *p384_sqisignp50027_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p500_27,
+                         "p384_sqisignp50027", KEY_TYPE_HYB_SIG, 192, 191, 0);
+}
+static void *sqisignp66417_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sqisign_p664_17, "sqisignp66417",
+                        KEY_TYPE_SIG, NULL, 256, 192, 0);
+}
+
+static void *sqisignp66417_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p664_17,
+                         "sqisignp66417", 0, 256, 192, 0);
+}
+static void *p521_sqisignp66417_new_key(void *provctx) {
+    return oqsx_key_new(PROV_OQS_LIBCTX_OF(provctx),
+                        OQS_SIG_alg_sqisign_p664_17, "p521_sqisignp66417",
+                        KEY_TYPE_HYB_SIG, NULL, 256, 193, 0);
+}
+
+static void *p521_sqisignp66417_gen_init(void *provctx, int selection) {
+    return oqsx_gen_init(provctx, selection, OQS_SIG_alg_sqisign_p664_17,
+                         "p521_sqisignp66417", KEY_TYPE_HYB_SIG, 256, 193, 0);
 }
 
 ///// OQS_TEMPLATE_FRAGMENT_KEYMGMT_CONSTRUCTORS_END
@@ -1541,24 +2877,66 @@ MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mayo3)
 MAKE_SIG_KEYMGMT_FUNCTIONS(mayo5)
 MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mayo5)
 MAKE_SIG_KEYMGMT_FUNCTIONS(CROSSrsdp128balanced)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Is)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Is)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Ip)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Ip)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_III)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_OV_III)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_V)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_OV_V)
 MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Is_pkc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Is_pkc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Ip_pkc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Ip_pkc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_III_pkc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_OV_III_pkc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_V_pkc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_OV_V_pkc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Is_pkc_skc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Is_pkc_skc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(OV_Ip_pkc_skc)
 MAKE_SIG_KEYMGMT_FUNCTIONS(p256_OV_Ip_pkc_skc)
-MAKE_SIG_KEYMGMT_FUNCTIONS(snova2454)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova2454)
-MAKE_SIG_KEYMGMT_FUNCTIONS(snova2454esk)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova2454esk)
-MAKE_SIG_KEYMGMT_FUNCTIONS(snova37172)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova37172)
-MAKE_SIG_KEYMGMT_FUNCTIONS(snova2455)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova2455)
-MAKE_SIG_KEYMGMT_FUNCTIONS(snova2965)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova2965)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_III_pkc_skc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_OV_III_pkc_skc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(OV_V_pkc_skc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_OV_V_pkc_skc)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova1sa)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_snova1sa)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova3sa)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_snova3sa)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5k)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5ka)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5b)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5ba)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(snova5sa)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_snova5sa)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsasha2128s)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsasha2128f)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsasha2192s)
@@ -1571,12 +2949,102 @@ MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsashake192s)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsashake192f)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsashake256s)
 MAKE_SIG_KEYMGMT_FUNCTIONS(slhdsashake256f)
-MAKE_SIG_KEYMGMT_FUNCTIONS(mqom2cat1gf16fastr5)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom2cat1gf16fastr5)
-MAKE_SIG_KEYMGMT_FUNCTIONS(mqom2cat3gf16fastr5)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom2cat3gf16fastr5)
-MAKE_SIG_KEYMGMT_FUNCTIONS(mqom2cat5gf16fastr5)
-MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom2cat5gf16fastr5)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat1gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_mqom3cat1gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat3gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_mqom3cat3gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf16fastct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf16fastot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf16shortct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf16shortot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf2shorterct)
+MAKE_SIG_KEYMGMT_FUNCTIONS(mqom3cat5gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_mqom3cat5gf2shorterot)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest128s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest128f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest192s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest192f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest256s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faest256f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem128s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem128f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem192s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem192f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem256s)
+MAKE_SIG_KEYMGMT_FUNCTIONS(faestem256f)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat1short)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat1fast)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat3short)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat3fast)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat5short)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat5fast)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat1shortcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat1fastcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat3shortcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat3fastcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat5shortcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sdithcat5fastcipherpow)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q127l3v156m54aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q127l3v156m54shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q127l10v540m60aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q127l10v540m60shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q31l3v165m60aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q31l3v165m60shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q31l10v600m70aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q31l10v600m70shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q7l10v740m100aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov1q7l10v740m100shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q127l3v228m78aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q127l3v228m78shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q127l10v820m90aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q127l10v820m90shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q31l3v246m87aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q31l3v246m87shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q31l10v890m100aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q31l10v890m100shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q7l10v1100m140aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov3q7l10v1100m140shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q127l3v306m105aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q127l3v306m105shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q127l10v1040m110aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q127l10v1040m110shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q31l3v324m114aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q31l3v324m114shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q31l10v1120m120aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q31l10v1120m120shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q7l10v1490m190aes)
+MAKE_SIG_KEYMGMT_FUNCTIONS(qruov5q7l10v1490m190shake)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sqisignp3243)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p256_sqisignp3243)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sqisignp50027)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p384_sqisignp50027)
+MAKE_SIG_KEYMGMT_FUNCTIONS(sqisignp66417)
+MAKE_SIG_KEYMGMT_FUNCTIONS(p521_sqisignp66417)
 
 MAKE_KEM_KEYMGMT_FUNCTIONS(efrodo640aes, OQS_KEM_alg_efrodokem_640_aes, 128)
 

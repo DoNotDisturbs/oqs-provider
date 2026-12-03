@@ -1719,6 +1719,130 @@ extern const OSSL_DISPATCH
     oqs_PrivateKeyInfo_der_to_CROSSrsdp128balanced_decoder_functions[];
 extern const OSSL_DISPATCH
     oqs_SubjectPublicKeyInfo_der_to_CROSSrsdp128balanced_decoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Is_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Is_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Is_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Is_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Is_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Is_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Is_to_text_encoder_functions[];
+extern const OSSL_DISPATCH oqs_PrivateKeyInfo_der_to_OV_Is_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_Is_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Is_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_OV_Is_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_OV_Is_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_OV_Is_decoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Ip_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Ip_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Ip_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Ip_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Ip_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_Ip_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_Ip_to_text_encoder_functions[];
+extern const OSSL_DISPATCH oqs_PrivateKeyInfo_der_to_OV_Ip_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_Ip_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_OV_Ip_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_OV_Ip_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_OV_Ip_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_OV_Ip_decoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_to_text_encoder_functions[];
+extern const OSSL_DISPATCH oqs_PrivateKeyInfo_der_to_OV_III_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_III_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_OV_III_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_OV_III_decoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_to_text_encoder_functions[];
+extern const OSSL_DISPATCH oqs_PrivateKeyInfo_der_to_OV_V_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_V_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_OV_V_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_OV_V_decoder_functions[];
 extern const OSSL_DISPATCH
     oqs_OV_Is_pkc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
@@ -1788,6 +1912,74 @@ extern const OSSL_DISPATCH
 extern const OSSL_DISPATCH
     oqs_SubjectPublicKeyInfo_der_to_p256_OV_Ip_pkc_decoder_functions[];
 extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_III_pkc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_pkc_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_OV_III_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_III_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_OV_III_pkc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_pkc_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_OV_III_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_OV_III_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_OV_V_pkc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_pkc_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_OV_V_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_OV_V_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_OV_V_pkc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_pkc_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_OV_V_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_OV_V_pkc_decoder_functions[];
+extern const OSSL_DISPATCH
     oqs_OV_Is_pkc_skc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
     oqs_OV_Is_pkc_skc_to_PrivateKeyInfo_pem_encoder_functions[];
@@ -1856,175 +2048,685 @@ extern const OSSL_DISPATCH
 extern const OSSL_DISPATCH
     oqs_SubjectPublicKeyInfo_der_to_p256_OV_Ip_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_snova2454_to_text_encoder_functions[];
+    oqs_OV_III_pkc_skc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_pkc_skc_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_snova2454_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_OV_III_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_snova2454_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_OV_III_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova2454_to_text_encoder_functions[];
+    oqs_p384_OV_III_pkc_skc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_pkc_skc_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p256_snova2454_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p384_OV_III_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p256_snova2454_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_p384_OV_III_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2454esk_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_snova2454esk_to_text_encoder_functions[];
+    oqs_OV_V_pkc_skc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_pkc_skc_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_snova2454esk_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_OV_V_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_snova2454esk_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_OV_V_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova2454esk_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova2454esk_to_text_encoder_functions[];
+    oqs_p521_OV_V_pkc_skc_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_pkc_skc_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p256_snova2454esk_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p521_OV_V_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p256_snova2454esk_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_p521_OV_V_pkc_skc_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1k_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1k_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_snova1k_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova37172_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_snova37172_to_text_encoder_functions[];
+    oqs_snova1k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1k_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_snova37172_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_snova1k_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_snova37172_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_snova1k_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1k_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1k_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1k_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_snova37172_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova37172_to_text_encoder_functions[];
+    oqs_p256_snova1k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1k_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p256_snova37172_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_snova1k_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p256_snova37172_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1k_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1ka_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1ka_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_snova1ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2455_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_snova2455_to_text_encoder_functions[];
+    oqs_snova1ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1ka_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_snova2455_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_snova1ka_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_snova2455_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_snova1ka_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1ka_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1ka_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_snova2455_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_p384_snova2455_to_text_encoder_functions[];
+    oqs_p256_snova1ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1ka_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p384_snova2455_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_snova1ka_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p384_snova2455_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1ka_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1b_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1b_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_snova1b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_snova1b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_snova1b_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_snova2965_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_snova2965_to_text_encoder_functions[];
+    oqs_snova1b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1b_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_snova2965_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_snova1b_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_snova2965_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_snova1b_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1b_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1b_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_snova1b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_p256_snova1b_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_snova2965_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_p521_snova2965_to_text_encoder_functions[];
+    oqs_p256_snova1b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1b_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p521_snova2965_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_snova1b_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p521_snova2965_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova1ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova1ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_snova1ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova1s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova1s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_snova1s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova1sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova1sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova1sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova1sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_snova1sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_snova1sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_snova1sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3k_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3k_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3ka_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3ka_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3b_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3b_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova3sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova3sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova3sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova3sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_snova3sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_snova3sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_snova3sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5k_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5k_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5k_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5k_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5ka_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ka_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5ka_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5ka_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5b_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5b_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5b_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5b_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5ba_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5ba_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5ba_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_snova5sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_snova5sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_snova5sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_snova5sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_snova5sa_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5sa_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_snova5sa_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_snova5sa_decoder_functions[];
 extern const OSSL_DISPATCH
     oqs_slhdsasha2128s_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
@@ -2230,125 +2932,1916 @@ extern const OSSL_DISPATCH
 extern const OSSL_DISPATCH
     oqs_SubjectPublicKeyInfo_der_to_slhdsashake256f_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat1gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat1gf16fastr5_to_text_encoder_functions[];
+    oqs_mqom3cat1gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16fastct_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_mqom2cat1gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf16fastct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_mqom2cat1gf16fastr5_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf16fastct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p256_mqom2cat1gf16fastr5_to_text_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastct_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p256_mqom2cat1gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf16fastct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p256_mqom2cat1gf16fastr5_decoder_functions
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf16fastct_decoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat3gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat3gf16fastr5_to_text_encoder_functions[];
+    oqs_mqom3cat1gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16fastot_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_mqom2cat3gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf16fastot_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_mqom2cat3gf16fastr5_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf16fastot_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p384_mqom2cat3gf16fastr5_to_text_encoder_functions[];
+    oqs_p256_mqom3cat1gf16fastot_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p384_mqom2cat3gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf16fastot_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p384_mqom2cat3gf16fastr5_decoder_functions
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf16fastot_decoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_mqom2cat5gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat5gf16fastr5_to_text_encoder_functions[];
+    oqs_mqom3cat1gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16shortct_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_mqom2cat5gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf16shortct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_mqom2cat5gf16fastr5_decoder_functions[];
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf16shortct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_PrivateKeyInfo_der_encoder_functions[];
+    oqs_p256_mqom3cat1gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_PrivateKeyInfo_pem_encoder_functions[];
+    oqs_p256_mqom3cat1gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_EncryptedPrivateKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_SubjectPublicKeyInfo_der_encoder_functions
+    oqs_p256_mqom3cat1gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_SubjectPublicKeyInfo_pem_encoder_functions
+    oqs_p256_mqom3cat1gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions
         [];
 extern const OSSL_DISPATCH
-    oqs_p521_mqom2cat5gf16fastr5_to_text_encoder_functions[];
+    oqs_p256_mqom3cat1gf16shortct_to_text_encoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_PrivateKeyInfo_der_to_p521_mqom2cat5gf16fastr5_decoder_functions[];
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf16shortct_decoder_functions[];
 extern const OSSL_DISPATCH
-    oqs_SubjectPublicKeyInfo_der_to_p521_mqom2cat5gf16fastr5_decoder_functions
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf16shortct_decoder_functions
         [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf16shortot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf2shorterct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat1gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat1gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat1gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p256_mqom3cat1gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_mqom3cat1gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_mqom3cat1gf2shorterot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16fastct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf16fastct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16fastot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16fastot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf16fastot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16shortct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf16shortct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf16shortot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf2shorterct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat3gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat3gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat3gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p384_mqom3cat3gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_mqom3cat3gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_mqom3cat3gf2shorterot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16fastct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf16fastct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf16fastct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16fastot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16fastot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf16fastot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf16fastot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16shortct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf16shortct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf16shortct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf16shortot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf16shortot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf16shortot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterct_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf2shorterct_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf2shorterct_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_mqom3cat5gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_mqom3cat5gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_mqom3cat5gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_p521_mqom3cat5gf2shorterot_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_mqom3cat5gf2shorterot_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_mqom3cat5gf2shorterot_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest128s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest128s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest128s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest128f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest128f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest128f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest128f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest192s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest192s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest192s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest192f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest192f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest192f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest192f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest256s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest256s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest256s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faest256f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faest256f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faest256f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faest256f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem128s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem128s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem128s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem128f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem128f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem128f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem128f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem192s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem192s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem192s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem192f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem192f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem192f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem192f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256s_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem256s_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem256s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem256s_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_faestem256f_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_faestem256f_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_faestem256f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_faestem256f_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1short_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1short_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat1short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat1short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fast_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1fast_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat1fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat1fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3short_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3short_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat3short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat3short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fast_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3fast_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat3fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat3fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5short_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5short_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat5short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat5short_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fast_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5fast_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat5fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat5fast_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1shortcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat1shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat1shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat1fastcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat1fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat1fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3shortcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat3shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat3shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat3fastcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat3fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat3fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5shortcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat5shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat5shortcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sdithcat5fastcipherpow_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sdithcat5fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sdithcat5fastcipherpow_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q127l3v156m54aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q127l3v156m54aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l3v156m54shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q127l3v156m54shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q127l3v156m54shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q127l10v540m60aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q127l10v540m60aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q127l10v540m60shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q127l10v540m60shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q127l10v540m60shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q31l3v165m60aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q31l3v165m60aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l3v165m60shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q31l3v165m60shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q31l3v165m60shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q31l10v600m70aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q31l10v600m70aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q31l10v600m70shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q31l10v600m70shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q31l10v600m70shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q7l10v740m100aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q7l10v740m100aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov1q7l10v740m100shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov1q7l10v740m100shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov1q7l10v740m100shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q127l3v228m78aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q127l3v228m78aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l3v228m78shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q127l3v228m78shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q127l3v228m78shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q127l10v820m90aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q127l10v820m90aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q127l10v820m90shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q127l10v820m90shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q127l10v820m90shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q31l3v246m87aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q31l3v246m87aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l3v246m87shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q31l3v246m87shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q31l3v246m87shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q31l10v890m100aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q31l10v890m100aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q31l10v890m100shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q31l10v890m100shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q31l10v890m100shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q7l10v1100m140aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q7l10v1100m140aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov3q7l10v1100m140shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov3q7l10v1100m140shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov3q7l10v1100m140shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q127l3v306m105aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q127l3v306m105aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l3v306m105shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q127l3v306m105shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q127l3v306m105shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q127l10v1040m110aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q127l10v1040m110aes_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q127l10v1040m110shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q127l10v1040m110shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q127l10v1040m110shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q31l3v324m114aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q31l3v324m114aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l3v324m114shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q31l3v324m114shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q31l3v324m114shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q31l10v1120m120aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q31l10v1120m120aes_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q31l10v1120m120shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q31l10v1120m120shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q31l10v1120m120shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190aes_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q7l10v1490m190aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q7l10v1490m190aes_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_EncryptedPrivateKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_EncryptedPrivateKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_SubjectPublicKeyInfo_der_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_SubjectPublicKeyInfo_pem_encoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_qruov5q7l10v1490m190shake_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_qruov5q7l10v1490m190shake_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_qruov5q7l10v1490m190shake_decoder_functions
+        [];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp3243_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp3243_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sqisignp3243_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sqisignp3243_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p256_sqisignp3243_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p256_sqisignp3243_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p256_sqisignp3243_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p256_sqisignp3243_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp50027_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp50027_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sqisignp50027_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sqisignp50027_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p384_sqisignp50027_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p384_sqisignp50027_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p384_sqisignp50027_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p384_sqisignp50027_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_sqisignp66417_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp66417_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_sqisignp66417_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_sqisignp66417_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_PrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_PrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_EncryptedPrivateKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_EncryptedPrivateKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_SubjectPublicKeyInfo_der_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_p521_sqisignp66417_to_SubjectPublicKeyInfo_pem_encoder_functions[];
+extern const OSSL_DISPATCH oqs_p521_sqisignp66417_to_text_encoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_PrivateKeyInfo_der_to_p521_sqisignp66417_decoder_functions[];
+extern const OSSL_DISPATCH
+    oqs_SubjectPublicKeyInfo_der_to_p521_sqisignp66417_decoder_functions[];
 ///// OQS_TEMPLATE_FRAGMENT_ENDECODER_FUNCTIONS_END
 
 ///// OQS_TEMPLATE_FRAGMENT_ALG_FUNCTIONS_START
@@ -2378,24 +4871,66 @@ extern const OSSL_DISPATCH oqs_p384_mayo3_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_mayo5_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_p521_mayo5_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_CROSSrsdp128balanced_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_Is_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_OV_Is_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_Ip_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_OV_Ip_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_OV_Is_pkc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_p256_OV_Is_pkc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_OV_Ip_pkc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_p256_OV_Ip_pkc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_pkc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_pkc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_pkc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_pkc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_OV_Is_pkc_skc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_p256_OV_Is_pkc_skc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_OV_Ip_pkc_skc_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_p256_OV_Ip_pkc_skc_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_snova2454_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova2454_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_snova2454esk_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova2454esk_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_snova37172_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p256_snova37172_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_snova2455_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p384_snova2455_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_snova2965_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p521_snova2965_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_III_pkc_skc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_OV_III_pkc_skc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_OV_V_pkc_skc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_OV_V_pkc_skc_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova1sa_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_snova1sa_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova3sa_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_snova3sa_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5k_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5ka_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5b_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5ba_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_snova5sa_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_snova5sa_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsasha2128s_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsasha2128f_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsasha2192s_keymgmt_functions[];
@@ -2408,12 +4943,102 @@ extern const OSSL_DISPATCH oqs_slhdsashake192s_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsashake192f_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsashake256s_keymgmt_functions[];
 extern const OSSL_DISPATCH oqs_slhdsashake256f_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat1gf16fastr5_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p256_mqom2cat1gf16fastr5_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat3gf16fastr5_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p384_mqom2cat3gf16fastr5_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_mqom2cat5gf16fastr5_keymgmt_functions[];
-extern const OSSL_DISPATCH oqs_p521_mqom2cat5gf16fastr5_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat1gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_mqom3cat1gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat3gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_mqom3cat3gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf16fastct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf16fastot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf16shortct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf16shortot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf2shorterct_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_mqom3cat5gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_mqom3cat5gf2shorterot_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest128s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest128f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest192s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest192f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest256s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faest256f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem128s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem128f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem192s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem192f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem256s_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_faestem256f_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1short_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1fast_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3short_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3fast_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5short_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5fast_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1shortcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat1fastcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3shortcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat3fastcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5shortcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sdithcat5fastcipherpow_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q127l3v156m54aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q127l3v156m54shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q127l10v540m60aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q127l10v540m60shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q31l3v165m60aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q31l3v165m60shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q31l10v600m70aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q31l10v600m70shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q7l10v740m100aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov1q7l10v740m100shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q127l3v228m78aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q127l3v228m78shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q127l10v820m90aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q127l10v820m90shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q31l3v246m87aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q31l3v246m87shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q31l10v890m100aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q31l10v890m100shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q7l10v1100m140aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov3q7l10v1100m140shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q127l3v306m105aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q127l3v306m105shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q127l10v1040m110aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q127l10v1040m110shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q31l3v324m114aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q31l3v324m114shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q31l10v1120m120aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q31l10v1120m120shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q7l10v1490m190aes_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_qruov5q7l10v1490m190shake_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp3243_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p256_sqisignp3243_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp50027_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p384_sqisignp50027_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_sqisignp66417_keymgmt_functions[];
+extern const OSSL_DISPATCH oqs_p521_sqisignp66417_keymgmt_functions[];
 
 extern const OSSL_DISPATCH oqs_efrodo640aes_keymgmt_functions[];
 
