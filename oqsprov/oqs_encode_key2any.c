@@ -892,6 +892,30 @@ done:
 #define CROSSrsdp128balanced_evp_type 0
 #define CROSSrsdp128balanced_input_type "CROSSrsdp128balanced"
 #define CROSSrsdp128balanced_pem_type "CROSSrsdp128balanced"
+#define OV_Is_evp_type 0
+#define OV_Is_input_type "OV_Is"
+#define OV_Is_pem_type "OV_Is"
+#define p256_OV_Is_evp_type 0
+#define p256_OV_Is_input_type "p256_OV_Is"
+#define p256_OV_Is_pem_type "p256_OV_Is"
+#define OV_Ip_evp_type 0
+#define OV_Ip_input_type "OV_Ip"
+#define OV_Ip_pem_type "OV_Ip"
+#define p256_OV_Ip_evp_type 0
+#define p256_OV_Ip_input_type "p256_OV_Ip"
+#define p256_OV_Ip_pem_type "p256_OV_Ip"
+#define OV_III_evp_type 0
+#define OV_III_input_type "OV_III"
+#define OV_III_pem_type "OV_III"
+#define p384_OV_III_evp_type 0
+#define p384_OV_III_input_type "p384_OV_III"
+#define p384_OV_III_pem_type "p384_OV_III"
+#define OV_V_evp_type 0
+#define OV_V_input_type "OV_V"
+#define OV_V_pem_type "OV_V"
+#define p521_OV_V_evp_type 0
+#define p521_OV_V_input_type "p521_OV_V"
+#define p521_OV_V_pem_type "p521_OV_V"
 #define OV_Is_pkc_evp_type 0
 #define OV_Is_pkc_input_type "OV_Is_pkc"
 #define OV_Is_pkc_pem_type "OV_Is_pkc"
@@ -904,6 +928,18 @@ done:
 #define p256_OV_Ip_pkc_evp_type 0
 #define p256_OV_Ip_pkc_input_type "p256_OV_Ip_pkc"
 #define p256_OV_Ip_pkc_pem_type "p256_OV_Ip_pkc"
+#define OV_III_pkc_evp_type 0
+#define OV_III_pkc_input_type "OV_III_pkc"
+#define OV_III_pkc_pem_type "OV_III_pkc"
+#define p384_OV_III_pkc_evp_type 0
+#define p384_OV_III_pkc_input_type "p384_OV_III_pkc"
+#define p384_OV_III_pkc_pem_type "p384_OV_III_pkc"
+#define OV_V_pkc_evp_type 0
+#define OV_V_pkc_input_type "OV_V_pkc"
+#define OV_V_pkc_pem_type "OV_V_pkc"
+#define p521_OV_V_pkc_evp_type 0
+#define p521_OV_V_pkc_input_type "p521_OV_V_pkc"
+#define p521_OV_V_pkc_pem_type "p521_OV_V_pkc"
 #define OV_Is_pkc_skc_evp_type 0
 #define OV_Is_pkc_skc_input_type "OV_Is_pkc_skc"
 #define OV_Is_pkc_skc_pem_type "OV_Is_pkc_skc"
@@ -916,36 +952,282 @@ done:
 #define p256_OV_Ip_pkc_skc_evp_type 0
 #define p256_OV_Ip_pkc_skc_input_type "p256_OV_Ip_pkc_skc"
 #define p256_OV_Ip_pkc_skc_pem_type "p256_OV_Ip_pkc_skc"
+#define OV_III_pkc_skc_evp_type 0
+#define OV_III_pkc_skc_input_type "OV_III_pkc_skc"
+#define OV_III_pkc_skc_pem_type "OV_III_pkc_skc"
+#define p384_OV_III_pkc_skc_evp_type 0
+#define p384_OV_III_pkc_skc_input_type "p384_OV_III_pkc_skc"
+#define p384_OV_III_pkc_skc_pem_type "p384_OV_III_pkc_skc"
+#define OV_V_pkc_skc_evp_type 0
+#define OV_V_pkc_skc_input_type "OV_V_pkc_skc"
+#define OV_V_pkc_skc_pem_type "OV_V_pkc_skc"
+#define p521_OV_V_pkc_skc_evp_type 0
+#define p521_OV_V_pkc_skc_input_type "p521_OV_V_pkc_skc"
+#define p521_OV_V_pkc_skc_pem_type "p521_OV_V_pkc_skc"
 #define snova2454_evp_type 0
 #define snova2454_input_type "snova2454"
 #define snova2454_pem_type "snova2454"
 #define p256_snova2454_evp_type 0
 #define p256_snova2454_input_type "p256_snova2454"
 #define p256_snova2454_pem_type "p256_snova2454"
+#define snova2454shake_evp_type 0
+#define snova2454shake_input_type "snova2454shake"
+#define snova2454shake_pem_type "snova2454shake"
+#define p256_snova2454shake_evp_type 0
+#define p256_snova2454shake_input_type "p256_snova2454shake"
+#define p256_snova2454shake_pem_type "p256_snova2454shake"
 #define snova2454esk_evp_type 0
 #define snova2454esk_input_type "snova2454esk"
 #define snova2454esk_pem_type "snova2454esk"
 #define p256_snova2454esk_evp_type 0
 #define p256_snova2454esk_input_type "p256_snova2454esk"
 #define p256_snova2454esk_pem_type "p256_snova2454esk"
+#define snova2454shakeesk_evp_type 0
+#define snova2454shakeesk_input_type "snova2454shakeesk"
+#define snova2454shakeesk_pem_type "snova2454shakeesk"
+#define p256_snova2454shakeesk_evp_type 0
+#define p256_snova2454shakeesk_input_type "p256_snova2454shakeesk"
+#define p256_snova2454shakeesk_pem_type "p256_snova2454shakeesk"
 #define snova37172_evp_type 0
 #define snova37172_input_type "snova37172"
 #define snova37172_pem_type "snova37172"
 #define p256_snova37172_evp_type 0
 #define p256_snova37172_input_type "p256_snova37172"
 #define p256_snova37172_pem_type "p256_snova37172"
+#define snova37172shake_evp_type 0
+#define snova37172shake_input_type "snova37172shake"
+#define snova37172shake_pem_type "snova37172shake"
+#define p256_snova37172shake_evp_type 0
+#define p256_snova37172shake_input_type "p256_snova37172shake"
+#define p256_snova37172shake_pem_type "p256_snova37172shake"
+#define snova37172esk_evp_type 0
+#define snova37172esk_input_type "snova37172esk"
+#define snova37172esk_pem_type "snova37172esk"
+#define p256_snova37172esk_evp_type 0
+#define p256_snova37172esk_input_type "p256_snova37172esk"
+#define p256_snova37172esk_pem_type "p256_snova37172esk"
+#define snova37172shakeesk_evp_type 0
+#define snova37172shakeesk_input_type "snova37172shakeesk"
+#define snova37172shakeesk_pem_type "snova37172shakeesk"
+#define p256_snova37172shakeesk_evp_type 0
+#define p256_snova37172shakeesk_input_type "p256_snova37172shakeesk"
+#define p256_snova37172shakeesk_pem_type "p256_snova37172shakeesk"
+#define snova2583_evp_type 0
+#define snova2583_input_type "snova2583"
+#define snova2583_pem_type "snova2583"
+#define p256_snova2583_evp_type 0
+#define p256_snova2583_input_type "p256_snova2583"
+#define p256_snova2583_pem_type "p256_snova2583"
+#define snova2583shake_evp_type 0
+#define snova2583shake_input_type "snova2583shake"
+#define snova2583shake_pem_type "snova2583shake"
+#define p256_snova2583shake_evp_type 0
+#define p256_snova2583shake_input_type "p256_snova2583shake"
+#define p256_snova2583shake_pem_type "p256_snova2583shake"
+#define snova2583esk_evp_type 0
+#define snova2583esk_input_type "snova2583esk"
+#define snova2583esk_pem_type "snova2583esk"
+#define p256_snova2583esk_evp_type 0
+#define p256_snova2583esk_input_type "p256_snova2583esk"
+#define p256_snova2583esk_pem_type "p256_snova2583esk"
+#define snova2583shakeesk_evp_type 0
+#define snova2583shakeesk_input_type "snova2583shakeesk"
+#define snova2583shakeesk_pem_type "snova2583shakeesk"
+#define p256_snova2583shakeesk_evp_type 0
+#define p256_snova2583shakeesk_input_type "p256_snova2583shakeesk"
+#define p256_snova2583shakeesk_pem_type "p256_snova2583shakeesk"
+#define snova56252_evp_type 0
+#define snova56252_input_type "snova56252"
+#define snova56252_pem_type "snova56252"
+#define p384_snova56252_evp_type 0
+#define p384_snova56252_input_type "p384_snova56252"
+#define p384_snova56252_pem_type "p384_snova56252"
+#define snova56252shake_evp_type 0
+#define snova56252shake_input_type "snova56252shake"
+#define snova56252shake_pem_type "snova56252shake"
+#define p384_snova56252shake_evp_type 0
+#define p384_snova56252shake_input_type "p384_snova56252shake"
+#define p384_snova56252shake_pem_type "p384_snova56252shake"
+#define snova56252esk_evp_type 0
+#define snova56252esk_input_type "snova56252esk"
+#define snova56252esk_pem_type "snova56252esk"
+#define p384_snova56252esk_evp_type 0
+#define p384_snova56252esk_input_type "p384_snova56252esk"
+#define p384_snova56252esk_pem_type "p384_snova56252esk"
+#define snova56252shakeesk_evp_type 0
+#define snova56252shakeesk_input_type "snova56252shakeesk"
+#define snova56252shakeesk_pem_type "snova56252shakeesk"
+#define p384_snova56252shakeesk_evp_type 0
+#define p384_snova56252shakeesk_input_type "p384_snova56252shakeesk"
+#define p384_snova56252shakeesk_pem_type "p384_snova56252shakeesk"
+#define snova49113_evp_type 0
+#define snova49113_input_type "snova49113"
+#define snova49113_pem_type "snova49113"
+#define p384_snova49113_evp_type 0
+#define p384_snova49113_input_type "p384_snova49113"
+#define p384_snova49113_pem_type "p384_snova49113"
+#define snova49113shake_evp_type 0
+#define snova49113shake_input_type "snova49113shake"
+#define snova49113shake_pem_type "snova49113shake"
+#define p384_snova49113shake_evp_type 0
+#define p384_snova49113shake_input_type "p384_snova49113shake"
+#define p384_snova49113shake_pem_type "p384_snova49113shake"
+#define snova49113esk_evp_type 0
+#define snova49113esk_input_type "snova49113esk"
+#define snova49113esk_pem_type "snova49113esk"
+#define p384_snova49113esk_evp_type 0
+#define p384_snova49113esk_input_type "p384_snova49113esk"
+#define p384_snova49113esk_pem_type "p384_snova49113esk"
+#define snova49113shakeesk_evp_type 0
+#define snova49113shakeesk_input_type "snova49113shakeesk"
+#define snova49113shakeesk_pem_type "snova49113shakeesk"
+#define p384_snova49113shakeesk_evp_type 0
+#define p384_snova49113shakeesk_input_type "p384_snova49113shakeesk"
+#define p384_snova49113shakeesk_pem_type "p384_snova49113shakeesk"
+#define snova3784_evp_type 0
+#define snova3784_input_type "snova3784"
+#define snova3784_pem_type "snova3784"
+#define p384_snova3784_evp_type 0
+#define p384_snova3784_input_type "p384_snova3784"
+#define p384_snova3784_pem_type "p384_snova3784"
+#define snova3784shake_evp_type 0
+#define snova3784shake_input_type "snova3784shake"
+#define snova3784shake_pem_type "snova3784shake"
+#define p384_snova3784shake_evp_type 0
+#define p384_snova3784shake_input_type "p384_snova3784shake"
+#define p384_snova3784shake_pem_type "p384_snova3784shake"
+#define snova3784esk_evp_type 0
+#define snova3784esk_input_type "snova3784esk"
+#define snova3784esk_pem_type "snova3784esk"
+#define p384_snova3784esk_evp_type 0
+#define p384_snova3784esk_input_type "p384_snova3784esk"
+#define p384_snova3784esk_pem_type "p384_snova3784esk"
+#define snova3784shakeesk_evp_type 0
+#define snova3784shakeesk_input_type "snova3784shakeesk"
+#define snova3784shakeesk_pem_type "snova3784shakeesk"
+#define p384_snova3784shakeesk_evp_type 0
+#define p384_snova3784shakeesk_input_type "p384_snova3784shakeesk"
+#define p384_snova3784shakeesk_pem_type "p384_snova3784shakeesk"
 #define snova2455_evp_type 0
 #define snova2455_input_type "snova2455"
 #define snova2455_pem_type "snova2455"
 #define p384_snova2455_evp_type 0
 #define p384_snova2455_input_type "p384_snova2455"
 #define p384_snova2455_pem_type "p384_snova2455"
+#define snova2455shake_evp_type 0
+#define snova2455shake_input_type "snova2455shake"
+#define snova2455shake_pem_type "snova2455shake"
+#define p384_snova2455shake_evp_type 0
+#define p384_snova2455shake_input_type "p384_snova2455shake"
+#define p384_snova2455shake_pem_type "p384_snova2455shake"
+#define snova2455esk_evp_type 0
+#define snova2455esk_input_type "snova2455esk"
+#define snova2455esk_pem_type "snova2455esk"
+#define p384_snova2455esk_evp_type 0
+#define p384_snova2455esk_input_type "p384_snova2455esk"
+#define p384_snova2455esk_pem_type "p384_snova2455esk"
+#define snova2455shakeesk_evp_type 0
+#define snova2455shakeesk_input_type "snova2455shakeesk"
+#define snova2455shakeesk_pem_type "snova2455shakeesk"
+#define p384_snova2455shakeesk_evp_type 0
+#define p384_snova2455shakeesk_input_type "p384_snova2455shakeesk"
+#define p384_snova2455shakeesk_pem_type "p384_snova2455shakeesk"
+#define snova75332_evp_type 0
+#define snova75332_input_type "snova75332"
+#define snova75332_pem_type "snova75332"
+#define p521_snova75332_evp_type 0
+#define p521_snova75332_input_type "p521_snova75332"
+#define p521_snova75332_pem_type "p521_snova75332"
+#define snova75332shake_evp_type 0
+#define snova75332shake_input_type "snova75332shake"
+#define snova75332shake_pem_type "snova75332shake"
+#define p521_snova75332shake_evp_type 0
+#define p521_snova75332shake_input_type "p521_snova75332shake"
+#define p521_snova75332shake_pem_type "p521_snova75332shake"
+#define snova75332esk_evp_type 0
+#define snova75332esk_input_type "snova75332esk"
+#define snova75332esk_pem_type "snova75332esk"
+#define p521_snova75332esk_evp_type 0
+#define p521_snova75332esk_input_type "p521_snova75332esk"
+#define p521_snova75332esk_pem_type "p521_snova75332esk"
+#define snova75332shakeesk_evp_type 0
+#define snova75332shakeesk_input_type "snova75332shakeesk"
+#define snova75332shakeesk_pem_type "snova75332shakeesk"
+#define p521_snova75332shakeesk_evp_type 0
+#define p521_snova75332shakeesk_input_type "p521_snova75332shakeesk"
+#define p521_snova75332shakeesk_pem_type "p521_snova75332shakeesk"
+#define snova66153_evp_type 0
+#define snova66153_input_type "snova66153"
+#define snova66153_pem_type "snova66153"
+#define p521_snova66153_evp_type 0
+#define p521_snova66153_input_type "p521_snova66153"
+#define p521_snova66153_pem_type "p521_snova66153"
+#define snova66153shake_evp_type 0
+#define snova66153shake_input_type "snova66153shake"
+#define snova66153shake_pem_type "snova66153shake"
+#define p521_snova66153shake_evp_type 0
+#define p521_snova66153shake_input_type "p521_snova66153shake"
+#define p521_snova66153shake_pem_type "p521_snova66153shake"
+#define snova66153esk_evp_type 0
+#define snova66153esk_input_type "snova66153esk"
+#define snova66153esk_pem_type "snova66153esk"
+#define p521_snova66153esk_evp_type 0
+#define p521_snova66153esk_input_type "p521_snova66153esk"
+#define p521_snova66153esk_pem_type "p521_snova66153esk"
+#define snova66153shakeesk_evp_type 0
+#define snova66153shakeesk_input_type "snova66153shakeesk"
+#define snova66153shakeesk_pem_type "snova66153shakeesk"
+#define p521_snova66153shakeesk_evp_type 0
+#define p521_snova66153shakeesk_input_type "p521_snova66153shakeesk"
+#define p521_snova66153shakeesk_pem_type "p521_snova66153shakeesk"
+#define snova60104_evp_type 0
+#define snova60104_input_type "snova60104"
+#define snova60104_pem_type "snova60104"
+#define p521_snova60104_evp_type 0
+#define p521_snova60104_input_type "p521_snova60104"
+#define p521_snova60104_pem_type "p521_snova60104"
+#define snova60104shake_evp_type 0
+#define snova60104shake_input_type "snova60104shake"
+#define snova60104shake_pem_type "snova60104shake"
+#define p521_snova60104shake_evp_type 0
+#define p521_snova60104shake_input_type "p521_snova60104shake"
+#define p521_snova60104shake_pem_type "p521_snova60104shake"
+#define snova60104esk_evp_type 0
+#define snova60104esk_input_type "snova60104esk"
+#define snova60104esk_pem_type "snova60104esk"
+#define p521_snova60104esk_evp_type 0
+#define p521_snova60104esk_input_type "p521_snova60104esk"
+#define p521_snova60104esk_pem_type "p521_snova60104esk"
+#define snova60104shakeesk_evp_type 0
+#define snova60104shakeesk_input_type "snova60104shakeesk"
+#define snova60104shakeesk_pem_type "snova60104shakeesk"
+#define p521_snova60104shakeesk_evp_type 0
+#define p521_snova60104shakeesk_input_type "p521_snova60104shakeesk"
+#define p521_snova60104shakeesk_pem_type "p521_snova60104shakeesk"
 #define snova2965_evp_type 0
 #define snova2965_input_type "snova2965"
 #define snova2965_pem_type "snova2965"
 #define p521_snova2965_evp_type 0
 #define p521_snova2965_input_type "p521_snova2965"
 #define p521_snova2965_pem_type "p521_snova2965"
+#define snova2965shake_evp_type 0
+#define snova2965shake_input_type "snova2965shake"
+#define snova2965shake_pem_type "snova2965shake"
+#define p521_snova2965shake_evp_type 0
+#define p521_snova2965shake_input_type "p521_snova2965shake"
+#define p521_snova2965shake_pem_type "p521_snova2965shake"
+#define snova2965esk_evp_type 0
+#define snova2965esk_input_type "snova2965esk"
+#define snova2965esk_pem_type "snova2965esk"
+#define p521_snova2965esk_evp_type 0
+#define p521_snova2965esk_input_type "p521_snova2965esk"
+#define p521_snova2965esk_pem_type "p521_snova2965esk"
+#define snova2965shakeesk_evp_type 0
+#define snova2965shakeesk_input_type "snova2965shakeesk"
+#define snova2965shakeesk_pem_type "snova2965shakeesk"
+#define p521_snova2965shakeesk_evp_type 0
+#define p521_snova2965shakeesk_input_type "p521_snova2965shakeesk"
+#define p521_snova2965shakeesk_pem_type "p521_snova2965shakeesk"
 #define slhdsasha2128s_evp_type 0
 #define slhdsasha2128s_input_type "slhdsasha2128s"
 #define slhdsasha2128s_pem_type "slhdsasha2128s"
@@ -982,24 +1264,366 @@ done:
 #define slhdsashake256f_evp_type 0
 #define slhdsashake256f_input_type "slhdsashake256f"
 #define slhdsashake256f_pem_type "slhdsashake256f"
+#define mqom2cat1gf2fastr5_evp_type 0
+#define mqom2cat1gf2fastr5_input_type "mqom2cat1gf2fastr5"
+#define mqom2cat1gf2fastr5_pem_type "mqom2cat1gf2fastr5"
+#define p256_mqom2cat1gf2fastr5_evp_type 0
+#define p256_mqom2cat1gf2fastr5_input_type "p256_mqom2cat1gf2fastr5"
+#define p256_mqom2cat1gf2fastr5_pem_type "p256_mqom2cat1gf2fastr5"
+#define mqom2cat1gf2fastr3_evp_type 0
+#define mqom2cat1gf2fastr3_input_type "mqom2cat1gf2fastr3"
+#define mqom2cat1gf2fastr3_pem_type "mqom2cat1gf2fastr3"
+#define p256_mqom2cat1gf2fastr3_evp_type 0
+#define p256_mqom2cat1gf2fastr3_input_type "p256_mqom2cat1gf2fastr3"
+#define p256_mqom2cat1gf2fastr3_pem_type "p256_mqom2cat1gf2fastr3"
+#define mqom2cat1gf2shortr5_evp_type 0
+#define mqom2cat1gf2shortr5_input_type "mqom2cat1gf2shortr5"
+#define mqom2cat1gf2shortr5_pem_type "mqom2cat1gf2shortr5"
+#define p256_mqom2cat1gf2shortr5_evp_type 0
+#define p256_mqom2cat1gf2shortr5_input_type "p256_mqom2cat1gf2shortr5"
+#define p256_mqom2cat1gf2shortr5_pem_type "p256_mqom2cat1gf2shortr5"
+#define mqom2cat1gf2shortr3_evp_type 0
+#define mqom2cat1gf2shortr3_input_type "mqom2cat1gf2shortr3"
+#define mqom2cat1gf2shortr3_pem_type "mqom2cat1gf2shortr3"
+#define p256_mqom2cat1gf2shortr3_evp_type 0
+#define p256_mqom2cat1gf2shortr3_input_type "p256_mqom2cat1gf2shortr3"
+#define p256_mqom2cat1gf2shortr3_pem_type "p256_mqom2cat1gf2shortr3"
 #define mqom2cat1gf16fastr5_evp_type 0
 #define mqom2cat1gf16fastr5_input_type "mqom2cat1gf16fastr5"
 #define mqom2cat1gf16fastr5_pem_type "mqom2cat1gf16fastr5"
 #define p256_mqom2cat1gf16fastr5_evp_type 0
 #define p256_mqom2cat1gf16fastr5_input_type "p256_mqom2cat1gf16fastr5"
 #define p256_mqom2cat1gf16fastr5_pem_type "p256_mqom2cat1gf16fastr5"
+#define mqom2cat1gf16fastr3_evp_type 0
+#define mqom2cat1gf16fastr3_input_type "mqom2cat1gf16fastr3"
+#define mqom2cat1gf16fastr3_pem_type "mqom2cat1gf16fastr3"
+#define p256_mqom2cat1gf16fastr3_evp_type 0
+#define p256_mqom2cat1gf16fastr3_input_type "p256_mqom2cat1gf16fastr3"
+#define p256_mqom2cat1gf16fastr3_pem_type "p256_mqom2cat1gf16fastr3"
+#define mqom2cat1gf16shortr5_evp_type 0
+#define mqom2cat1gf16shortr5_input_type "mqom2cat1gf16shortr5"
+#define mqom2cat1gf16shortr5_pem_type "mqom2cat1gf16shortr5"
+#define p256_mqom2cat1gf16shortr5_evp_type 0
+#define p256_mqom2cat1gf16shortr5_input_type "p256_mqom2cat1gf16shortr5"
+#define p256_mqom2cat1gf16shortr5_pem_type "p256_mqom2cat1gf16shortr5"
+#define mqom2cat1gf16shortr3_evp_type 0
+#define mqom2cat1gf16shortr3_input_type "mqom2cat1gf16shortr3"
+#define mqom2cat1gf16shortr3_pem_type "mqom2cat1gf16shortr3"
+#define p256_mqom2cat1gf16shortr3_evp_type 0
+#define p256_mqom2cat1gf16shortr3_input_type "p256_mqom2cat1gf16shortr3"
+#define p256_mqom2cat1gf16shortr3_pem_type "p256_mqom2cat1gf16shortr3"
+#define mqom2cat1gf256fastr5_evp_type 0
+#define mqom2cat1gf256fastr5_input_type "mqom2cat1gf256fastr5"
+#define mqom2cat1gf256fastr5_pem_type "mqom2cat1gf256fastr5"
+#define p256_mqom2cat1gf256fastr5_evp_type 0
+#define p256_mqom2cat1gf256fastr5_input_type "p256_mqom2cat1gf256fastr5"
+#define p256_mqom2cat1gf256fastr5_pem_type "p256_mqom2cat1gf256fastr5"
+#define mqom2cat1gf256fastr3_evp_type 0
+#define mqom2cat1gf256fastr3_input_type "mqom2cat1gf256fastr3"
+#define mqom2cat1gf256fastr3_pem_type "mqom2cat1gf256fastr3"
+#define p256_mqom2cat1gf256fastr3_evp_type 0
+#define p256_mqom2cat1gf256fastr3_input_type "p256_mqom2cat1gf256fastr3"
+#define p256_mqom2cat1gf256fastr3_pem_type "p256_mqom2cat1gf256fastr3"
+#define mqom2cat1gf256shortr5_evp_type 0
+#define mqom2cat1gf256shortr5_input_type "mqom2cat1gf256shortr5"
+#define mqom2cat1gf256shortr5_pem_type "mqom2cat1gf256shortr5"
+#define p256_mqom2cat1gf256shortr5_evp_type 0
+#define p256_mqom2cat1gf256shortr5_input_type "p256_mqom2cat1gf256shortr5"
+#define p256_mqom2cat1gf256shortr5_pem_type "p256_mqom2cat1gf256shortr5"
+#define mqom2cat1gf256shortr3_evp_type 0
+#define mqom2cat1gf256shortr3_input_type "mqom2cat1gf256shortr3"
+#define mqom2cat1gf256shortr3_pem_type "mqom2cat1gf256shortr3"
+#define p256_mqom2cat1gf256shortr3_evp_type 0
+#define p256_mqom2cat1gf256shortr3_input_type "p256_mqom2cat1gf256shortr3"
+#define p256_mqom2cat1gf256shortr3_pem_type "p256_mqom2cat1gf256shortr3"
+#define mqom2cat3gf2fastr5_evp_type 0
+#define mqom2cat3gf2fastr5_input_type "mqom2cat3gf2fastr5"
+#define mqom2cat3gf2fastr5_pem_type "mqom2cat3gf2fastr5"
+#define p384_mqom2cat3gf2fastr5_evp_type 0
+#define p384_mqom2cat3gf2fastr5_input_type "p384_mqom2cat3gf2fastr5"
+#define p384_mqom2cat3gf2fastr5_pem_type "p384_mqom2cat3gf2fastr5"
+#define mqom2cat3gf2fastr3_evp_type 0
+#define mqom2cat3gf2fastr3_input_type "mqom2cat3gf2fastr3"
+#define mqom2cat3gf2fastr3_pem_type "mqom2cat3gf2fastr3"
+#define p384_mqom2cat3gf2fastr3_evp_type 0
+#define p384_mqom2cat3gf2fastr3_input_type "p384_mqom2cat3gf2fastr3"
+#define p384_mqom2cat3gf2fastr3_pem_type "p384_mqom2cat3gf2fastr3"
+#define mqom2cat3gf2shortr5_evp_type 0
+#define mqom2cat3gf2shortr5_input_type "mqom2cat3gf2shortr5"
+#define mqom2cat3gf2shortr5_pem_type "mqom2cat3gf2shortr5"
+#define p384_mqom2cat3gf2shortr5_evp_type 0
+#define p384_mqom2cat3gf2shortr5_input_type "p384_mqom2cat3gf2shortr5"
+#define p384_mqom2cat3gf2shortr5_pem_type "p384_mqom2cat3gf2shortr5"
+#define mqom2cat3gf2shortr3_evp_type 0
+#define mqom2cat3gf2shortr3_input_type "mqom2cat3gf2shortr3"
+#define mqom2cat3gf2shortr3_pem_type "mqom2cat3gf2shortr3"
+#define p384_mqom2cat3gf2shortr3_evp_type 0
+#define p384_mqom2cat3gf2shortr3_input_type "p384_mqom2cat3gf2shortr3"
+#define p384_mqom2cat3gf2shortr3_pem_type "p384_mqom2cat3gf2shortr3"
 #define mqom2cat3gf16fastr5_evp_type 0
 #define mqom2cat3gf16fastr5_input_type "mqom2cat3gf16fastr5"
 #define mqom2cat3gf16fastr5_pem_type "mqom2cat3gf16fastr5"
 #define p384_mqom2cat3gf16fastr5_evp_type 0
 #define p384_mqom2cat3gf16fastr5_input_type "p384_mqom2cat3gf16fastr5"
 #define p384_mqom2cat3gf16fastr5_pem_type "p384_mqom2cat3gf16fastr5"
+#define mqom2cat3gf16fastr3_evp_type 0
+#define mqom2cat3gf16fastr3_input_type "mqom2cat3gf16fastr3"
+#define mqom2cat3gf16fastr3_pem_type "mqom2cat3gf16fastr3"
+#define p384_mqom2cat3gf16fastr3_evp_type 0
+#define p384_mqom2cat3gf16fastr3_input_type "p384_mqom2cat3gf16fastr3"
+#define p384_mqom2cat3gf16fastr3_pem_type "p384_mqom2cat3gf16fastr3"
+#define mqom2cat3gf16shortr5_evp_type 0
+#define mqom2cat3gf16shortr5_input_type "mqom2cat3gf16shortr5"
+#define mqom2cat3gf16shortr5_pem_type "mqom2cat3gf16shortr5"
+#define p384_mqom2cat3gf16shortr5_evp_type 0
+#define p384_mqom2cat3gf16shortr5_input_type "p384_mqom2cat3gf16shortr5"
+#define p384_mqom2cat3gf16shortr5_pem_type "p384_mqom2cat3gf16shortr5"
+#define mqom2cat3gf16shortr3_evp_type 0
+#define mqom2cat3gf16shortr3_input_type "mqom2cat3gf16shortr3"
+#define mqom2cat3gf16shortr3_pem_type "mqom2cat3gf16shortr3"
+#define p384_mqom2cat3gf16shortr3_evp_type 0
+#define p384_mqom2cat3gf16shortr3_input_type "p384_mqom2cat3gf16shortr3"
+#define p384_mqom2cat3gf16shortr3_pem_type "p384_mqom2cat3gf16shortr3"
+#define mqom2cat3gf256fastr5_evp_type 0
+#define mqom2cat3gf256fastr5_input_type "mqom2cat3gf256fastr5"
+#define mqom2cat3gf256fastr5_pem_type "mqom2cat3gf256fastr5"
+#define p384_mqom2cat3gf256fastr5_evp_type 0
+#define p384_mqom2cat3gf256fastr5_input_type "p384_mqom2cat3gf256fastr5"
+#define p384_mqom2cat3gf256fastr5_pem_type "p384_mqom2cat3gf256fastr5"
+#define mqom2cat3gf256fastr3_evp_type 0
+#define mqom2cat3gf256fastr3_input_type "mqom2cat3gf256fastr3"
+#define mqom2cat3gf256fastr3_pem_type "mqom2cat3gf256fastr3"
+#define p384_mqom2cat3gf256fastr3_evp_type 0
+#define p384_mqom2cat3gf256fastr3_input_type "p384_mqom2cat3gf256fastr3"
+#define p384_mqom2cat3gf256fastr3_pem_type "p384_mqom2cat3gf256fastr3"
+#define mqom2cat3gf256shortr5_evp_type 0
+#define mqom2cat3gf256shortr5_input_type "mqom2cat3gf256shortr5"
+#define mqom2cat3gf256shortr5_pem_type "mqom2cat3gf256shortr5"
+#define p384_mqom2cat3gf256shortr5_evp_type 0
+#define p384_mqom2cat3gf256shortr5_input_type "p384_mqom2cat3gf256shortr5"
+#define p384_mqom2cat3gf256shortr5_pem_type "p384_mqom2cat3gf256shortr5"
+#define mqom2cat3gf256shortr3_evp_type 0
+#define mqom2cat3gf256shortr3_input_type "mqom2cat3gf256shortr3"
+#define mqom2cat3gf256shortr3_pem_type "mqom2cat3gf256shortr3"
+#define p384_mqom2cat3gf256shortr3_evp_type 0
+#define p384_mqom2cat3gf256shortr3_input_type "p384_mqom2cat3gf256shortr3"
+#define p384_mqom2cat3gf256shortr3_pem_type "p384_mqom2cat3gf256shortr3"
+#define mqom2cat5gf2fastr5_evp_type 0
+#define mqom2cat5gf2fastr5_input_type "mqom2cat5gf2fastr5"
+#define mqom2cat5gf2fastr5_pem_type "mqom2cat5gf2fastr5"
+#define p521_mqom2cat5gf2fastr5_evp_type 0
+#define p521_mqom2cat5gf2fastr5_input_type "p521_mqom2cat5gf2fastr5"
+#define p521_mqom2cat5gf2fastr5_pem_type "p521_mqom2cat5gf2fastr5"
+#define mqom2cat5gf2fastr3_evp_type 0
+#define mqom2cat5gf2fastr3_input_type "mqom2cat5gf2fastr3"
+#define mqom2cat5gf2fastr3_pem_type "mqom2cat5gf2fastr3"
+#define p521_mqom2cat5gf2fastr3_evp_type 0
+#define p521_mqom2cat5gf2fastr3_input_type "p521_mqom2cat5gf2fastr3"
+#define p521_mqom2cat5gf2fastr3_pem_type "p521_mqom2cat5gf2fastr3"
+#define mqom2cat5gf2shortr5_evp_type 0
+#define mqom2cat5gf2shortr5_input_type "mqom2cat5gf2shortr5"
+#define mqom2cat5gf2shortr5_pem_type "mqom2cat5gf2shortr5"
+#define p521_mqom2cat5gf2shortr5_evp_type 0
+#define p521_mqom2cat5gf2shortr5_input_type "p521_mqom2cat5gf2shortr5"
+#define p521_mqom2cat5gf2shortr5_pem_type "p521_mqom2cat5gf2shortr5"
+#define mqom2cat5gf2shortr3_evp_type 0
+#define mqom2cat5gf2shortr3_input_type "mqom2cat5gf2shortr3"
+#define mqom2cat5gf2shortr3_pem_type "mqom2cat5gf2shortr3"
+#define p521_mqom2cat5gf2shortr3_evp_type 0
+#define p521_mqom2cat5gf2shortr3_input_type "p521_mqom2cat5gf2shortr3"
+#define p521_mqom2cat5gf2shortr3_pem_type "p521_mqom2cat5gf2shortr3"
 #define mqom2cat5gf16fastr5_evp_type 0
 #define mqom2cat5gf16fastr5_input_type "mqom2cat5gf16fastr5"
 #define mqom2cat5gf16fastr5_pem_type "mqom2cat5gf16fastr5"
 #define p521_mqom2cat5gf16fastr5_evp_type 0
 #define p521_mqom2cat5gf16fastr5_input_type "p521_mqom2cat5gf16fastr5"
 #define p521_mqom2cat5gf16fastr5_pem_type "p521_mqom2cat5gf16fastr5"
+#define mqom2cat5gf16fastr3_evp_type 0
+#define mqom2cat5gf16fastr3_input_type "mqom2cat5gf16fastr3"
+#define mqom2cat5gf16fastr3_pem_type "mqom2cat5gf16fastr3"
+#define p521_mqom2cat5gf16fastr3_evp_type 0
+#define p521_mqom2cat5gf16fastr3_input_type "p521_mqom2cat5gf16fastr3"
+#define p521_mqom2cat5gf16fastr3_pem_type "p521_mqom2cat5gf16fastr3"
+#define mqom2cat5gf16shortr5_evp_type 0
+#define mqom2cat5gf16shortr5_input_type "mqom2cat5gf16shortr5"
+#define mqom2cat5gf16shortr5_pem_type "mqom2cat5gf16shortr5"
+#define p521_mqom2cat5gf16shortr5_evp_type 0
+#define p521_mqom2cat5gf16shortr5_input_type "p521_mqom2cat5gf16shortr5"
+#define p521_mqom2cat5gf16shortr5_pem_type "p521_mqom2cat5gf16shortr5"
+#define mqom2cat5gf16shortr3_evp_type 0
+#define mqom2cat5gf16shortr3_input_type "mqom2cat5gf16shortr3"
+#define mqom2cat5gf16shortr3_pem_type "mqom2cat5gf16shortr3"
+#define p521_mqom2cat5gf16shortr3_evp_type 0
+#define p521_mqom2cat5gf16shortr3_input_type "p521_mqom2cat5gf16shortr3"
+#define p521_mqom2cat5gf16shortr3_pem_type "p521_mqom2cat5gf16shortr3"
+#define mqom2cat5gf256fastr5_evp_type 0
+#define mqom2cat5gf256fastr5_input_type "mqom2cat5gf256fastr5"
+#define mqom2cat5gf256fastr5_pem_type "mqom2cat5gf256fastr5"
+#define p521_mqom2cat5gf256fastr5_evp_type 0
+#define p521_mqom2cat5gf256fastr5_input_type "p521_mqom2cat5gf256fastr5"
+#define p521_mqom2cat5gf256fastr5_pem_type "p521_mqom2cat5gf256fastr5"
+#define mqom2cat5gf256fastr3_evp_type 0
+#define mqom2cat5gf256fastr3_input_type "mqom2cat5gf256fastr3"
+#define mqom2cat5gf256fastr3_pem_type "mqom2cat5gf256fastr3"
+#define p521_mqom2cat5gf256fastr3_evp_type 0
+#define p521_mqom2cat5gf256fastr3_input_type "p521_mqom2cat5gf256fastr3"
+#define p521_mqom2cat5gf256fastr3_pem_type "p521_mqom2cat5gf256fastr3"
+#define mqom2cat5gf256shortr5_evp_type 0
+#define mqom2cat5gf256shortr5_input_type "mqom2cat5gf256shortr5"
+#define mqom2cat5gf256shortr5_pem_type "mqom2cat5gf256shortr5"
+#define p521_mqom2cat5gf256shortr5_evp_type 0
+#define p521_mqom2cat5gf256shortr5_input_type "p521_mqom2cat5gf256shortr5"
+#define p521_mqom2cat5gf256shortr5_pem_type "p521_mqom2cat5gf256shortr5"
+#define mqom2cat5gf256shortr3_evp_type 0
+#define mqom2cat5gf256shortr3_input_type "mqom2cat5gf256shortr3"
+#define mqom2cat5gf256shortr3_pem_type "mqom2cat5gf256shortr3"
+#define p521_mqom2cat5gf256shortr3_evp_type 0
+#define p521_mqom2cat5gf256shortr3_input_type "p521_mqom2cat5gf256shortr3"
+#define p521_mqom2cat5gf256shortr3_pem_type "p521_mqom2cat5gf256shortr3"
+#define faest128s_evp_type 0
+#define faest128s_input_type "faest128s"
+#define faest128s_pem_type "faest128s"
+#define faest128f_evp_type 0
+#define faest128f_input_type "faest128f"
+#define faest128f_pem_type "faest128f"
+#define faest192s_evp_type 0
+#define faest192s_input_type "faest192s"
+#define faest192s_pem_type "faest192s"
+#define faest192f_evp_type 0
+#define faest192f_input_type "faest192f"
+#define faest192f_pem_type "faest192f"
+#define faest256s_evp_type 0
+#define faest256s_input_type "faest256s"
+#define faest256s_pem_type "faest256s"
+#define faest256f_evp_type 0
+#define faest256f_input_type "faest256f"
+#define faest256f_pem_type "faest256f"
+#define faestem128s_evp_type 0
+#define faestem128s_input_type "faestem128s"
+#define faestem128s_pem_type "faestem128s"
+#define faestem128f_evp_type 0
+#define faestem128f_input_type "faestem128f"
+#define faestem128f_pem_type "faestem128f"
+#define faestem192s_evp_type 0
+#define faestem192s_input_type "faestem192s"
+#define faestem192s_pem_type "faestem192s"
+#define faestem192f_evp_type 0
+#define faestem192f_input_type "faestem192f"
+#define faestem192f_pem_type "faestem192f"
+#define faestem256s_evp_type 0
+#define faestem256s_input_type "faestem256s"
+#define faestem256s_pem_type "faestem256s"
+#define faestem256f_evp_type 0
+#define faestem256f_input_type "faestem256f"
+#define faestem256f_pem_type "faestem256f"
+#define sdithcat1short_evp_type 0
+#define sdithcat1short_input_type "sdithcat1short"
+#define sdithcat1short_pem_type "sdithcat1short"
+#define sdithcat1fast_evp_type 0
+#define sdithcat1fast_input_type "sdithcat1fast"
+#define sdithcat1fast_pem_type "sdithcat1fast"
+#define sdithcat3short_evp_type 0
+#define sdithcat3short_input_type "sdithcat3short"
+#define sdithcat3short_pem_type "sdithcat3short"
+#define sdithcat3fast_evp_type 0
+#define sdithcat3fast_input_type "sdithcat3fast"
+#define sdithcat3fast_pem_type "sdithcat3fast"
+#define sdithcat5short_evp_type 0
+#define sdithcat5short_input_type "sdithcat5short"
+#define sdithcat5short_pem_type "sdithcat5short"
+#define sdithcat5fast_evp_type 0
+#define sdithcat5fast_input_type "sdithcat5fast"
+#define sdithcat5fast_pem_type "sdithcat5fast"
+#define qruov1q7l10v740m100aes_evp_type 0
+#define qruov1q7l10v740m100aes_input_type "qruov1q7l10v740m100aes"
+#define qruov1q7l10v740m100aes_pem_type "qruov1q7l10v740m100aes"
+#define qruov1q7l10v740m100shake_evp_type 0
+#define qruov1q7l10v740m100shake_input_type "qruov1q7l10v740m100shake"
+#define qruov1q7l10v740m100shake_pem_type "qruov1q7l10v740m100shake"
+#define qruov1q31l3v165m60aes_evp_type 0
+#define qruov1q31l3v165m60aes_input_type "qruov1q31l3v165m60aes"
+#define qruov1q31l3v165m60aes_pem_type "qruov1q31l3v165m60aes"
+#define qruov1q31l3v165m60shake_evp_type 0
+#define qruov1q31l3v165m60shake_input_type "qruov1q31l3v165m60shake"
+#define qruov1q31l3v165m60shake_pem_type "qruov1q31l3v165m60shake"
+#define qruov1q31l10v600m70aes_evp_type 0
+#define qruov1q31l10v600m70aes_input_type "qruov1q31l10v600m70aes"
+#define qruov1q31l10v600m70aes_pem_type "qruov1q31l10v600m70aes"
+#define qruov1q31l10v600m70shake_evp_type 0
+#define qruov1q31l10v600m70shake_input_type "qruov1q31l10v600m70shake"
+#define qruov1q31l10v600m70shake_pem_type "qruov1q31l10v600m70shake"
+#define qruov1q127l3v156m54aes_evp_type 0
+#define qruov1q127l3v156m54aes_input_type "qruov1q127l3v156m54aes"
+#define qruov1q127l3v156m54aes_pem_type "qruov1q127l3v156m54aes"
+#define qruov1q127l3v156m54shake_evp_type 0
+#define qruov1q127l3v156m54shake_input_type "qruov1q127l3v156m54shake"
+#define qruov1q127l3v156m54shake_pem_type "qruov1q127l3v156m54shake"
+#define qruov3q7l10v1100m140aes_evp_type 0
+#define qruov3q7l10v1100m140aes_input_type "qruov3q7l10v1100m140aes"
+#define qruov3q7l10v1100m140aes_pem_type "qruov3q7l10v1100m140aes"
+#define qruov3q7l10v1100m140shake_evp_type 0
+#define qruov3q7l10v1100m140shake_input_type "qruov3q7l10v1100m140shake"
+#define qruov3q7l10v1100m140shake_pem_type "qruov3q7l10v1100m140shake"
+#define qruov3q31l3v246m87aes_evp_type 0
+#define qruov3q31l3v246m87aes_input_type "qruov3q31l3v246m87aes"
+#define qruov3q31l3v246m87aes_pem_type "qruov3q31l3v246m87aes"
+#define qruov3q31l3v246m87shake_evp_type 0
+#define qruov3q31l3v246m87shake_input_type "qruov3q31l3v246m87shake"
+#define qruov3q31l3v246m87shake_pem_type "qruov3q31l3v246m87shake"
+#define qruov3q31l10v890m100aes_evp_type 0
+#define qruov3q31l10v890m100aes_input_type "qruov3q31l10v890m100aes"
+#define qruov3q31l10v890m100aes_pem_type "qruov3q31l10v890m100aes"
+#define qruov3q31l10v890m100shake_evp_type 0
+#define qruov3q31l10v890m100shake_input_type "qruov3q31l10v890m100shake"
+#define qruov3q31l10v890m100shake_pem_type "qruov3q31l10v890m100shake"
+#define qruov3q127l3v228m78aes_evp_type 0
+#define qruov3q127l3v228m78aes_input_type "qruov3q127l3v228m78aes"
+#define qruov3q127l3v228m78aes_pem_type "qruov3q127l3v228m78aes"
+#define qruov3q127l3v228m78shake_evp_type 0
+#define qruov3q127l3v228m78shake_input_type "qruov3q127l3v228m78shake"
+#define qruov3q127l3v228m78shake_pem_type "qruov3q127l3v228m78shake"
+#define qruov5q7l10v1490m190aes_evp_type 0
+#define qruov5q7l10v1490m190aes_input_type "qruov5q7l10v1490m190aes"
+#define qruov5q7l10v1490m190aes_pem_type "qruov5q7l10v1490m190aes"
+#define qruov5q7l10v1490m190shake_evp_type 0
+#define qruov5q7l10v1490m190shake_input_type "qruov5q7l10v1490m190shake"
+#define qruov5q7l10v1490m190shake_pem_type "qruov5q7l10v1490m190shake"
+#define qruov5q31l3v324m114aes_evp_type 0
+#define qruov5q31l3v324m114aes_input_type "qruov5q31l3v324m114aes"
+#define qruov5q31l3v324m114aes_pem_type "qruov5q31l3v324m114aes"
+#define qruov5q31l3v324m114shake_evp_type 0
+#define qruov5q31l3v324m114shake_input_type "qruov5q31l3v324m114shake"
+#define qruov5q31l3v324m114shake_pem_type "qruov5q31l3v324m114shake"
+#define qruov5q31l10v1120m120aes_evp_type 0
+#define qruov5q31l10v1120m120aes_input_type "qruov5q31l10v1120m120aes"
+#define qruov5q31l10v1120m120aes_pem_type "qruov5q31l10v1120m120aes"
+#define qruov5q31l10v1120m120shake_evp_type 0
+#define qruov5q31l10v1120m120shake_input_type "qruov5q31l10v1120m120shake"
+#define qruov5q31l10v1120m120shake_pem_type "qruov5q31l10v1120m120shake"
+#define qruov5q127l3v306m105aes_evp_type 0
+#define qruov5q127l3v306m105aes_input_type "qruov5q127l3v306m105aes"
+#define qruov5q127l3v306m105aes_pem_type "qruov5q127l3v306m105aes"
+#define qruov5q127l3v306m105shake_evp_type 0
+#define qruov5q127l3v306m105shake_input_type "qruov5q127l3v306m105shake"
+#define qruov5q127l3v306m105shake_pem_type "qruov5q127l3v306m105shake"
+#define sqisignlvl1_evp_type 0
+#define sqisignlvl1_input_type "sqisignlvl1"
+#define sqisignlvl1_pem_type "sqisignlvl1"
+#define p256_sqisignlvl1_evp_type 0
+#define p256_sqisignlvl1_input_type "p256_sqisignlvl1"
+#define p256_sqisignlvl1_pem_type "p256_sqisignlvl1"
+#define sqisignlvl3_evp_type 0
+#define sqisignlvl3_input_type "sqisignlvl3"
+#define sqisignlvl3_pem_type "sqisignlvl3"
+#define p384_sqisignlvl3_evp_type 0
+#define p384_sqisignlvl3_input_type "p384_sqisignlvl3"
+#define p384_sqisignlvl3_pem_type "p384_sqisignlvl3"
+#define sqisignlvl5_evp_type 0
+#define sqisignlvl5_input_type "sqisignlvl5"
+#define sqisignlvl5_pem_type "sqisignlvl5"
+#define p521_sqisignlvl5_evp_type 0
+#define p521_sqisignlvl5_input_type "p521_sqisignlvl5"
+#define p521_sqisignlvl5_pem_type "p521_sqisignlvl5"
 ///// OQS_TEMPLATE_FRAGMENT_ENCODER_DEFINES_END
 
 /* ---------------------------------------------------------------------- */
@@ -2227,6 +2851,62 @@ MAKE_ENCODER(, CROSSrsdp128balanced, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, CROSSrsdp128balanced, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, CROSSrsdp128balanced, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, CROSSrsdp128balanced);
+MAKE_ENCODER(, OV_Is, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_Is, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_Is, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_Is, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_Is, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_Is, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_Is);
+MAKE_ENCODER(, p256_OV_Is, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Is, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_OV_Is, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Is, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_OV_Is, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Is, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_OV_Is);
+MAKE_ENCODER(, OV_Ip, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_Ip, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_Ip, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_Ip, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_Ip, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_Ip, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_Ip);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_OV_Ip, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_OV_Ip);
+MAKE_ENCODER(, OV_III, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_III, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_III);
+MAKE_ENCODER(, p384_OV_III, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_OV_III);
+MAKE_ENCODER(, OV_V, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_V, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_V);
+MAKE_ENCODER(, p521_OV_V, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_OV_V);
 MAKE_ENCODER(, OV_Is_pkc, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, OV_Is_pkc, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, OV_Is_pkc, oqsx, PrivateKeyInfo, der);
@@ -2255,6 +2935,34 @@ MAKE_ENCODER(, p256_OV_Ip_pkc, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_OV_Ip_pkc, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_OV_Ip_pkc, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_OV_Ip_pkc);
+MAKE_ENCODER(, OV_III_pkc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III_pkc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III_pkc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_III_pkc);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_OV_III_pkc);
+MAKE_ENCODER(, OV_V_pkc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V_pkc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V_pkc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_V_pkc);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_OV_V_pkc);
 MAKE_ENCODER(, OV_Is_pkc_skc, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, OV_Is_pkc_skc, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, OV_Is_pkc_skc, oqsx, PrivateKeyInfo, der);
@@ -2283,6 +2991,34 @@ MAKE_ENCODER(, p256_OV_Ip_pkc_skc, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_OV_Ip_pkc_skc, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_OV_Ip_pkc_skc, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_OV_Ip_pkc_skc);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_III_pkc_skc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_III_pkc_skc);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_OV_III_pkc_skc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_OV_III_pkc_skc);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, OV_V_pkc_skc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, OV_V_pkc_skc);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_OV_V_pkc_skc, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_OV_V_pkc_skc);
 MAKE_ENCODER(, snova2454, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, snova2454, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, snova2454, oqsx, PrivateKeyInfo, der);
@@ -2297,6 +3033,20 @@ MAKE_ENCODER(, p256_snova2454, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_snova2454, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_snova2454, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_snova2454);
+MAKE_ENCODER(, snova2454shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2454shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2454shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2454shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2454shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2454shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2454shake);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2454shake);
 MAKE_ENCODER(, snova2454esk, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, snova2454esk, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, snova2454esk, oqsx, PrivateKeyInfo, der);
@@ -2311,6 +3061,20 @@ MAKE_ENCODER(, p256_snova2454esk, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_snova2454esk, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_snova2454esk, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_snova2454esk);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2454shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2454shakeesk);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2454shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2454shakeesk);
 MAKE_ENCODER(, snova37172, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, snova37172, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, snova37172, oqsx, PrivateKeyInfo, der);
@@ -2325,6 +3089,272 @@ MAKE_ENCODER(, p256_snova37172, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_snova37172, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_snova37172, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_snova37172);
+MAKE_ENCODER(, snova37172shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova37172shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova37172shake);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova37172shake);
+MAKE_ENCODER(, snova37172esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova37172esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova37172esk);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova37172esk);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova37172shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova37172shakeesk);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova37172shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova37172shakeesk);
+MAKE_ENCODER(, snova2583, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2583, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2583);
+MAKE_ENCODER(, p256_snova2583, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2583);
+MAKE_ENCODER(, snova2583shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2583shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2583shake);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2583shake);
+MAKE_ENCODER(, snova2583esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2583esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2583esk);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2583esk);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2583shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2583shakeesk);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_snova2583shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_snova2583shakeesk);
+MAKE_ENCODER(, snova56252, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova56252, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova56252);
+MAKE_ENCODER(, p384_snova56252, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova56252);
+MAKE_ENCODER(, snova56252shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova56252shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova56252shake);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova56252shake);
+MAKE_ENCODER(, snova56252esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova56252esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova56252esk);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova56252esk);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova56252shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova56252shakeesk);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova56252shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova56252shakeesk);
+MAKE_ENCODER(, snova49113, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova49113, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova49113);
+MAKE_ENCODER(, p384_snova49113, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova49113);
+MAKE_ENCODER(, snova49113shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova49113shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova49113shake);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova49113shake);
+MAKE_ENCODER(, snova49113esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova49113esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova49113esk);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova49113esk);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova49113shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova49113shakeesk);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova49113shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova49113shakeesk);
+MAKE_ENCODER(, snova3784, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova3784, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova3784);
+MAKE_ENCODER(, p384_snova3784, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova3784);
+MAKE_ENCODER(, snova3784shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova3784shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova3784shake);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova3784shake);
+MAKE_ENCODER(, snova3784esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova3784esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova3784esk);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova3784esk);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova3784shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova3784shakeesk);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova3784shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova3784shakeesk);
 MAKE_ENCODER(, snova2455, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, snova2455, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, snova2455, oqsx, PrivateKeyInfo, der);
@@ -2339,6 +3369,216 @@ MAKE_ENCODER(, p384_snova2455, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p384_snova2455, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p384_snova2455, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p384_snova2455);
+MAKE_ENCODER(, snova2455shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2455shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2455shake);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova2455shake);
+MAKE_ENCODER(, snova2455esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2455esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2455esk);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova2455esk);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2455shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2455shakeesk);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_snova2455shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_snova2455shakeesk);
+MAKE_ENCODER(, snova75332, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova75332, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova75332);
+MAKE_ENCODER(, p521_snova75332, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova75332);
+MAKE_ENCODER(, snova75332shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova75332shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova75332shake);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova75332shake);
+MAKE_ENCODER(, snova75332esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova75332esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova75332esk);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova75332esk);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova75332shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova75332shakeesk);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova75332shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova75332shakeesk);
+MAKE_ENCODER(, snova66153, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova66153, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova66153);
+MAKE_ENCODER(, p521_snova66153, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova66153);
+MAKE_ENCODER(, snova66153shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova66153shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova66153shake);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova66153shake);
+MAKE_ENCODER(, snova66153esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova66153esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova66153esk);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova66153esk);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova66153shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova66153shakeesk);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova66153shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova66153shakeesk);
+MAKE_ENCODER(, snova60104, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova60104, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova60104);
+MAKE_ENCODER(, p521_snova60104, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova60104);
+MAKE_ENCODER(, snova60104shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova60104shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova60104shake);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova60104shake);
+MAKE_ENCODER(, snova60104esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova60104esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova60104esk);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova60104esk);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova60104shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova60104shakeesk);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova60104shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova60104shakeesk);
 MAKE_ENCODER(, snova2965, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, snova2965, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, snova2965, oqsx, PrivateKeyInfo, der);
@@ -2353,6 +3593,48 @@ MAKE_ENCODER(, p521_snova2965, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p521_snova2965, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p521_snova2965, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p521_snova2965);
+MAKE_ENCODER(, snova2965shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2965shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2965shake);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova2965shake);
+MAKE_ENCODER(, snova2965esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2965esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2965esk);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965esk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova2965esk);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, snova2965shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, snova2965shakeesk);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_snova2965shakeesk, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_snova2965shakeesk);
 MAKE_ENCODER(, slhdsasha2128s, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, slhdsasha2128s, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, slhdsasha2128s, oqsx, PrivateKeyInfo, der);
@@ -2437,6 +3719,62 @@ MAKE_ENCODER(, slhdsashake256f, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, slhdsashake256f, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, slhdsashake256f, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, slhdsashake256f);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf2fastr5);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf2fastr5);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf2fastr3);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf2fastr3);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf2shortr5);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf2shortr5);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf2shortr3);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf2shortr3);
 MAKE_ENCODER(, mqom2cat1gf16fastr5, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, mqom2cat1gf16fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, mqom2cat1gf16fastr5, oqsx, PrivateKeyInfo, der);
@@ -2451,6 +3789,160 @@ MAKE_ENCODER(, p256_mqom2cat1gf16fastr5, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p256_mqom2cat1gf16fastr5, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p256_mqom2cat1gf16fastr5, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p256_mqom2cat1gf16fastr5);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf16fastr3);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf16fastr3);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf16shortr5);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf16shortr5);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf16shortr3);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf16shortr3);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf256fastr5);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf256fastr5);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf256fastr3);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf256fastr3);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf256shortr5);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf256shortr5);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat1gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat1gf256shortr3);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_mqom2cat1gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_mqom2cat1gf256shortr3);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf2fastr5);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf2fastr5);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf2fastr3);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf2fastr3);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf2shortr5);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf2shortr5);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf2shortr3);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf2shortr3);
 MAKE_ENCODER(, mqom2cat3gf16fastr5, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, mqom2cat3gf16fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, mqom2cat3gf16fastr5, oqsx, PrivateKeyInfo, der);
@@ -2465,6 +3957,160 @@ MAKE_ENCODER(, p384_mqom2cat3gf16fastr5, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p384_mqom2cat3gf16fastr5, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p384_mqom2cat3gf16fastr5, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p384_mqom2cat3gf16fastr5);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf16fastr3);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf16fastr3);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf16shortr5);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf16shortr5);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf16shortr3);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf16shortr3);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf256fastr5);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf256fastr5);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf256fastr3);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf256fastr3);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf256shortr5);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf256shortr5);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat3gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat3gf256shortr3);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_mqom2cat3gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_mqom2cat3gf256shortr3);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf2fastr5);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf2fastr5);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf2fastr3);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf2fastr3);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf2shortr5);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf2shortr5);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf2shortr3);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf2shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf2shortr3);
 MAKE_ENCODER(, mqom2cat5gf16fastr5, oqsx, EncryptedPrivateKeyInfo, der);
 MAKE_ENCODER(, mqom2cat5gf16fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
 MAKE_ENCODER(, mqom2cat5gf16fastr5, oqsx, PrivateKeyInfo, der);
@@ -2479,4 +4125,438 @@ MAKE_ENCODER(, p521_mqom2cat5gf16fastr5, oqsx, PrivateKeyInfo, pem);
 MAKE_ENCODER(, p521_mqom2cat5gf16fastr5, oqsx, SubjectPublicKeyInfo, der);
 MAKE_ENCODER(, p521_mqom2cat5gf16fastr5, oqsx, SubjectPublicKeyInfo, pem);
 MAKE_TEXT_ENCODER(, p521_mqom2cat5gf16fastr5);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf16fastr3);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf16fastr3);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf16shortr5);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf16shortr5);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf16shortr3);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf16shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf16shortr3);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf256fastr5);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf256fastr5);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf256fastr3);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256fastr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf256fastr3);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf256shortr5);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf256shortr5);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, mqom2cat5gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, mqom2cat5gf256shortr3);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_mqom2cat5gf256shortr3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_mqom2cat5gf256shortr3);
+MAKE_ENCODER(, faest128s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest128s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest128s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest128s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest128s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest128s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest128s);
+MAKE_ENCODER(, faest128f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest128f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest128f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest128f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest128f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest128f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest128f);
+MAKE_ENCODER(, faest192s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest192s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest192s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest192s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest192s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest192s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest192s);
+MAKE_ENCODER(, faest192f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest192f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest192f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest192f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest192f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest192f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest192f);
+MAKE_ENCODER(, faest256s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest256s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest256s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest256s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest256s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest256s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest256s);
+MAKE_ENCODER(, faest256f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faest256f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faest256f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faest256f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faest256f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faest256f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faest256f);
+MAKE_ENCODER(, faestem128s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem128s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem128s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem128s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem128s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem128s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem128s);
+MAKE_ENCODER(, faestem128f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem128f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem128f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem128f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem128f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem128f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem128f);
+MAKE_ENCODER(, faestem192s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem192s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem192s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem192s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem192s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem192s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem192s);
+MAKE_ENCODER(, faestem192f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem192f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem192f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem192f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem192f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem192f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem192f);
+MAKE_ENCODER(, faestem256s, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem256s, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem256s, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem256s, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem256s, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem256s, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem256s);
+MAKE_ENCODER(, faestem256f, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, faestem256f, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem256f, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, faestem256f, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, faestem256f, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, faestem256f, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, faestem256f);
+MAKE_ENCODER(, sdithcat1short, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat1short, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat1short, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat1short, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat1short, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat1short, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat1short);
+MAKE_ENCODER(, sdithcat1fast, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat1fast, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat1fast, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat1fast, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat1fast, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat1fast, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat1fast);
+MAKE_ENCODER(, sdithcat3short, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat3short, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat3short, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat3short, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat3short, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat3short, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat3short);
+MAKE_ENCODER(, sdithcat3fast, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat3fast, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat3fast, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat3fast, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat3fast, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat3fast, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat3fast);
+MAKE_ENCODER(, sdithcat5short, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat5short, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat5short, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat5short, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat5short, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat5short, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat5short);
+MAKE_ENCODER(, sdithcat5fast, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat5fast, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat5fast, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sdithcat5fast, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sdithcat5fast, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sdithcat5fast, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sdithcat5fast);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q7l10v740m100aes);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q7l10v740m100shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q7l10v740m100shake);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q31l3v165m60aes);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l3v165m60shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q31l3v165m60shake);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q31l10v600m70aes);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q31l10v600m70shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q31l10v600m70shake);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q127l3v156m54aes);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov1q127l3v156m54shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov1q127l3v156m54shake);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q7l10v1100m140aes);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q7l10v1100m140shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q7l10v1100m140shake);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q31l3v246m87aes);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l3v246m87shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q31l3v246m87shake);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q31l10v890m100aes);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q31l10v890m100shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q31l10v890m100shake);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q127l3v228m78aes);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov3q127l3v228m78shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov3q127l3v228m78shake);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q7l10v1490m190aes);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q7l10v1490m190shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q7l10v1490m190shake);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q31l3v324m114aes);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l3v324m114shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q31l3v324m114shake);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q31l10v1120m120aes);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q31l10v1120m120shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q31l10v1120m120shake);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105aes, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q127l3v306m105aes);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, qruov5q127l3v306m105shake, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, qruov5q127l3v306m105shake);
+MAKE_ENCODER(, sqisignlvl1, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl1, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl1, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl1, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl1, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl1, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sqisignlvl1);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p256_sqisignlvl1, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p256_sqisignlvl1);
+MAKE_ENCODER(, sqisignlvl3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sqisignlvl3);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p384_sqisignlvl3, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p384_sqisignlvl3);
+MAKE_ENCODER(, sqisignlvl5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, sqisignlvl5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, sqisignlvl5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, sqisignlvl5);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, EncryptedPrivateKeyInfo, der);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, EncryptedPrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, PrivateKeyInfo, der);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, PrivateKeyInfo, pem);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, SubjectPublicKeyInfo, der);
+MAKE_ENCODER(, p521_sqisignlvl5, oqsx, SubjectPublicKeyInfo, pem);
+MAKE_TEXT_ENCODER(, p521_sqisignlvl5);
 ///// OQS_TEMPLATE_FRAGMENT_ENCODER_MAKE_END

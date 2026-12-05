@@ -816,6 +816,22 @@ MAKE_DECODER(, "CROSSrsdp128balanced", CROSSrsdp128balanced, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "CROSSrsdp128balanced", CROSSrsdp128balanced, oqsx,
              SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_Is", OV_Is, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_Is", OV_Is, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_OV_Is", p256_OV_Is, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_OV_Is", p256_OV_Is, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_Ip", OV_Ip, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_Ip", OV_Ip, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_OV_Ip", p256_OV_Ip, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_OV_Ip", p256_OV_Ip, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_III", OV_III, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_III", OV_III, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_OV_III", p384_OV_III, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_OV_III", p384_OV_III, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_V", OV_V, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_V", OV_V, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_OV_V", p521_OV_V, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_OV_V", p521_OV_V, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "OV_Is_pkc", OV_Is_pkc, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "OV_Is_pkc", OV_Is_pkc, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_OV_Is_pkc", p256_OV_Is_pkc, oqsx, PrivateKeyInfo);
@@ -824,6 +840,14 @@ MAKE_DECODER(, "OV_Ip_pkc", OV_Ip_pkc, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "OV_Ip_pkc", OV_Ip_pkc, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_OV_Ip_pkc", p256_OV_Ip_pkc, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p256_OV_Ip_pkc", p256_OV_Ip_pkc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_III_pkc", OV_III_pkc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_III_pkc", OV_III_pkc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_OV_III_pkc", p384_OV_III_pkc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_OV_III_pkc", p384_OV_III_pkc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_V_pkc", OV_V_pkc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_V_pkc", OV_V_pkc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_OV_V_pkc", p521_OV_V_pkc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_OV_V_pkc", p521_OV_V_pkc, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "OV_Is_pkc_skc", OV_Is_pkc_skc, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "OV_Is_pkc_skc", OV_Is_pkc_skc, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_OV_Is_pkc_skc", p256_OV_Is_pkc_skc, oqsx, PrivateKeyInfo);
@@ -834,27 +858,259 @@ MAKE_DECODER(, "OV_Ip_pkc_skc", OV_Ip_pkc_skc, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_OV_Ip_pkc_skc", p256_OV_Ip_pkc_skc, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p256_OV_Ip_pkc_skc", p256_OV_Ip_pkc_skc, oqsx,
              SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_III_pkc_skc", OV_III_pkc_skc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_III_pkc_skc", OV_III_pkc_skc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_OV_III_pkc_skc", p384_OV_III_pkc_skc, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_OV_III_pkc_skc", p384_OV_III_pkc_skc, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "OV_V_pkc_skc", OV_V_pkc_skc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "OV_V_pkc_skc", OV_V_pkc_skc, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_OV_V_pkc_skc", p521_OV_V_pkc_skc, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_OV_V_pkc_skc", p521_OV_V_pkc_skc, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "snova2454", snova2454, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "snova2454", snova2454, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_snova2454", p256_snova2454, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p256_snova2454", p256_snova2454, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2454shake", snova2454shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2454shake", snova2454shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2454shake", p256_snova2454shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2454shake", p256_snova2454shake, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "snova2454esk", snova2454esk, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "snova2454esk", snova2454esk, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_snova2454esk", p256_snova2454esk, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p256_snova2454esk", p256_snova2454esk, oqsx,
              SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2454shakeesk", snova2454shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2454shakeesk", snova2454shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2454shakeesk", p256_snova2454shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2454shakeesk", p256_snova2454shakeesk, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "snova37172", snova37172, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "snova37172", snova37172, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p256_snova37172", p256_snova37172, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p256_snova37172", p256_snova37172, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova37172shake", snova37172shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova37172shake", snova37172shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova37172shake", p256_snova37172shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova37172shake", p256_snova37172shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova37172esk", snova37172esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova37172esk", snova37172esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova37172esk", p256_snova37172esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova37172esk", p256_snova37172esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova37172shakeesk", snova37172shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova37172shakeesk", snova37172shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova37172shakeesk", p256_snova37172shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova37172shakeesk", p256_snova37172shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2583", snova2583, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2583", snova2583, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2583", p256_snova2583, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2583", p256_snova2583, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2583shake", snova2583shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2583shake", snova2583shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2583shake", p256_snova2583shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2583shake", p256_snova2583shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2583esk", snova2583esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2583esk", snova2583esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2583esk", p256_snova2583esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2583esk", p256_snova2583esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2583shakeesk", snova2583shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2583shakeesk", snova2583shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_snova2583shakeesk", p256_snova2583shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_snova2583shakeesk", p256_snova2583shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova56252", snova56252, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova56252", snova56252, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova56252", p384_snova56252, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova56252", p384_snova56252, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova56252shake", snova56252shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova56252shake", snova56252shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova56252shake", p384_snova56252shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova56252shake", p384_snova56252shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova56252esk", snova56252esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova56252esk", snova56252esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova56252esk", p384_snova56252esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova56252esk", p384_snova56252esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova56252shakeesk", snova56252shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova56252shakeesk", snova56252shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova56252shakeesk", p384_snova56252shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova56252shakeesk", p384_snova56252shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova49113", snova49113, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova49113", snova49113, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova49113", p384_snova49113, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova49113", p384_snova49113, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova49113shake", snova49113shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova49113shake", snova49113shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova49113shake", p384_snova49113shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova49113shake", p384_snova49113shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova49113esk", snova49113esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova49113esk", snova49113esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova49113esk", p384_snova49113esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova49113esk", p384_snova49113esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova49113shakeesk", snova49113shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova49113shakeesk", snova49113shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova49113shakeesk", p384_snova49113shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova49113shakeesk", p384_snova49113shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova3784", snova3784, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova3784", snova3784, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova3784", p384_snova3784, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova3784", p384_snova3784, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova3784shake", snova3784shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova3784shake", snova3784shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova3784shake", p384_snova3784shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova3784shake", p384_snova3784shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova3784esk", snova3784esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova3784esk", snova3784esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova3784esk", p384_snova3784esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova3784esk", p384_snova3784esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova3784shakeesk", snova3784shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova3784shakeesk", snova3784shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova3784shakeesk", p384_snova3784shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova3784shakeesk", p384_snova3784shakeesk, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "snova2455", snova2455, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "snova2455", snova2455, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p384_snova2455", p384_snova2455, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p384_snova2455", p384_snova2455, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2455shake", snova2455shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2455shake", snova2455shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova2455shake", p384_snova2455shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova2455shake", p384_snova2455shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2455esk", snova2455esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2455esk", snova2455esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova2455esk", p384_snova2455esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova2455esk", p384_snova2455esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2455shakeesk", snova2455shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2455shakeesk", snova2455shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_snova2455shakeesk", p384_snova2455shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_snova2455shakeesk", p384_snova2455shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova75332", snova75332, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova75332", snova75332, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova75332", p521_snova75332, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova75332", p521_snova75332, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova75332shake", snova75332shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova75332shake", snova75332shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova75332shake", p521_snova75332shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova75332shake", p521_snova75332shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova75332esk", snova75332esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova75332esk", snova75332esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova75332esk", p521_snova75332esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova75332esk", p521_snova75332esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova75332shakeesk", snova75332shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova75332shakeesk", snova75332shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova75332shakeesk", p521_snova75332shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova75332shakeesk", p521_snova75332shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova66153", snova66153, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova66153", snova66153, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova66153", p521_snova66153, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova66153", p521_snova66153, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova66153shake", snova66153shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova66153shake", snova66153shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova66153shake", p521_snova66153shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova66153shake", p521_snova66153shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova66153esk", snova66153esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova66153esk", snova66153esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova66153esk", p521_snova66153esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova66153esk", p521_snova66153esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova66153shakeesk", snova66153shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova66153shakeesk", snova66153shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova66153shakeesk", p521_snova66153shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova66153shakeesk", p521_snova66153shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova60104", snova60104, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova60104", snova60104, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova60104", p521_snova60104, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova60104", p521_snova60104, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova60104shake", snova60104shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova60104shake", snova60104shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova60104shake", p521_snova60104shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova60104shake", p521_snova60104shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova60104esk", snova60104esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova60104esk", snova60104esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova60104esk", p521_snova60104esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova60104esk", p521_snova60104esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova60104shakeesk", snova60104shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova60104shakeesk", snova60104shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova60104shakeesk", p521_snova60104shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova60104shakeesk", p521_snova60104shakeesk, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "snova2965", snova2965, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "snova2965", snova2965, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "p521_snova2965", p521_snova2965, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "p521_snova2965", p521_snova2965, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2965shake", snova2965shake, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2965shake", snova2965shake, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova2965shake", p521_snova2965shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova2965shake", p521_snova2965shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2965esk", snova2965esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2965esk", snova2965esk, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova2965esk", p521_snova2965esk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova2965esk", p521_snova2965esk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "snova2965shakeesk", snova2965shakeesk, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "snova2965shakeesk", snova2965shakeesk, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_snova2965shakeesk", p521_snova2965shakeesk, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_snova2965shakeesk", p521_snova2965shakeesk, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "slhdsasha2128s", slhdsasha2128s, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "slhdsasha2128s", slhdsasha2128s, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "slhdsasha2128f", slhdsasha2128f, oqsx, PrivateKeyInfo);
@@ -879,6 +1135,36 @@ MAKE_DECODER(, "slhdsashake256s", slhdsashake256s, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "slhdsashake256s", slhdsashake256s, oqsx, SubjectPublicKeyInfo);
 MAKE_DECODER(, "slhdsashake256f", slhdsashake256f, oqsx, PrivateKeyInfo);
 MAKE_DECODER(, "slhdsashake256f", slhdsashake256f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2fastr5", mqom2cat1gf2fastr5, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2fastr5", mqom2cat1gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2fastr5", p256_mqom2cat1gf2fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2fastr5", p256_mqom2cat1gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2fastr3", mqom2cat1gf2fastr3, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2fastr3", mqom2cat1gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2fastr3", p256_mqom2cat1gf2fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2fastr3", p256_mqom2cat1gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2shortr5", mqom2cat1gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2shortr5", mqom2cat1gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2shortr5", p256_mqom2cat1gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2shortr5", p256_mqom2cat1gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2shortr3", mqom2cat1gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf2shortr3", mqom2cat1gf2shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2shortr3", p256_mqom2cat1gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf2shortr3", p256_mqom2cat1gf2shortr3, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "mqom2cat1gf16fastr5", mqom2cat1gf16fastr5, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "mqom2cat1gf16fastr5", mqom2cat1gf16fastr5, oqsx,
@@ -886,6 +1172,92 @@ MAKE_DECODER(, "mqom2cat1gf16fastr5", mqom2cat1gf16fastr5, oqsx,
 MAKE_DECODER(, "p256_mqom2cat1gf16fastr5", p256_mqom2cat1gf16fastr5, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "p256_mqom2cat1gf16fastr5", p256_mqom2cat1gf16fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16fastr3", mqom2cat1gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16fastr3", mqom2cat1gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16fastr3", p256_mqom2cat1gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16fastr3", p256_mqom2cat1gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16shortr5", mqom2cat1gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16shortr5", mqom2cat1gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16shortr5", p256_mqom2cat1gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16shortr5", p256_mqom2cat1gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16shortr3", mqom2cat1gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf16shortr3", mqom2cat1gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16shortr3", p256_mqom2cat1gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf16shortr3", p256_mqom2cat1gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256fastr5", mqom2cat1gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256fastr5", mqom2cat1gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256fastr5", p256_mqom2cat1gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256fastr5", p256_mqom2cat1gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256fastr3", mqom2cat1gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256fastr3", mqom2cat1gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256fastr3", p256_mqom2cat1gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256fastr3", p256_mqom2cat1gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256shortr5", mqom2cat1gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256shortr5", mqom2cat1gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256shortr5", p256_mqom2cat1gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256shortr5", p256_mqom2cat1gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256shortr3", mqom2cat1gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat1gf256shortr3", mqom2cat1gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256shortr3", p256_mqom2cat1gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p256_mqom2cat1gf256shortr3", p256_mqom2cat1gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2fastr5", mqom2cat3gf2fastr5, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2fastr5", mqom2cat3gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2fastr5", p384_mqom2cat3gf2fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2fastr5", p384_mqom2cat3gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2fastr3", mqom2cat3gf2fastr3, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2fastr3", mqom2cat3gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2fastr3", p384_mqom2cat3gf2fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2fastr3", p384_mqom2cat3gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2shortr5", mqom2cat3gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2shortr5", mqom2cat3gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2shortr5", p384_mqom2cat3gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2shortr5", p384_mqom2cat3gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2shortr3", mqom2cat3gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf2shortr3", mqom2cat3gf2shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2shortr3", p384_mqom2cat3gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf2shortr3", p384_mqom2cat3gf2shortr3, oqsx,
              SubjectPublicKeyInfo);
 MAKE_DECODER(, "mqom2cat3gf16fastr5", mqom2cat3gf16fastr5, oqsx,
              PrivateKeyInfo);
@@ -895,6 +1267,92 @@ MAKE_DECODER(, "p384_mqom2cat3gf16fastr5", p384_mqom2cat3gf16fastr5, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "p384_mqom2cat3gf16fastr5", p384_mqom2cat3gf16fastr5, oqsx,
              SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16fastr3", mqom2cat3gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16fastr3", mqom2cat3gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16fastr3", p384_mqom2cat3gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16fastr3", p384_mqom2cat3gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16shortr5", mqom2cat3gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16shortr5", mqom2cat3gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16shortr5", p384_mqom2cat3gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16shortr5", p384_mqom2cat3gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16shortr3", mqom2cat3gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf16shortr3", mqom2cat3gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16shortr3", p384_mqom2cat3gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf16shortr3", p384_mqom2cat3gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256fastr5", mqom2cat3gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256fastr5", mqom2cat3gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256fastr5", p384_mqom2cat3gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256fastr5", p384_mqom2cat3gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256fastr3", mqom2cat3gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256fastr3", mqom2cat3gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256fastr3", p384_mqom2cat3gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256fastr3", p384_mqom2cat3gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256shortr5", mqom2cat3gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256shortr5", mqom2cat3gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256shortr5", p384_mqom2cat3gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256shortr5", p384_mqom2cat3gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256shortr3", mqom2cat3gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat3gf256shortr3", mqom2cat3gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256shortr3", p384_mqom2cat3gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p384_mqom2cat3gf256shortr3", p384_mqom2cat3gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2fastr5", mqom2cat5gf2fastr5, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2fastr5", mqom2cat5gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2fastr5", p521_mqom2cat5gf2fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2fastr5", p521_mqom2cat5gf2fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2fastr3", mqom2cat5gf2fastr3, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2fastr3", mqom2cat5gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2fastr3", p521_mqom2cat5gf2fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2fastr3", p521_mqom2cat5gf2fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2shortr5", mqom2cat5gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2shortr5", mqom2cat5gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2shortr5", p521_mqom2cat5gf2shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2shortr5", p521_mqom2cat5gf2shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2shortr3", mqom2cat5gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf2shortr3", mqom2cat5gf2shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2shortr3", p521_mqom2cat5gf2shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf2shortr3", p521_mqom2cat5gf2shortr3, oqsx,
+             SubjectPublicKeyInfo);
 MAKE_DECODER(, "mqom2cat5gf16fastr5", mqom2cat5gf16fastr5, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "mqom2cat5gf16fastr5", mqom2cat5gf16fastr5, oqsx,
@@ -902,5 +1360,208 @@ MAKE_DECODER(, "mqom2cat5gf16fastr5", mqom2cat5gf16fastr5, oqsx,
 MAKE_DECODER(, "p521_mqom2cat5gf16fastr5", p521_mqom2cat5gf16fastr5, oqsx,
              PrivateKeyInfo);
 MAKE_DECODER(, "p521_mqom2cat5gf16fastr5", p521_mqom2cat5gf16fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16fastr3", mqom2cat5gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16fastr3", mqom2cat5gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16fastr3", p521_mqom2cat5gf16fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16fastr3", p521_mqom2cat5gf16fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16shortr5", mqom2cat5gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16shortr5", mqom2cat5gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16shortr5", p521_mqom2cat5gf16shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16shortr5", p521_mqom2cat5gf16shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16shortr3", mqom2cat5gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf16shortr3", mqom2cat5gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16shortr3", p521_mqom2cat5gf16shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf16shortr3", p521_mqom2cat5gf16shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256fastr5", mqom2cat5gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256fastr5", mqom2cat5gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256fastr5", p521_mqom2cat5gf256fastr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256fastr5", p521_mqom2cat5gf256fastr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256fastr3", mqom2cat5gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256fastr3", mqom2cat5gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256fastr3", p521_mqom2cat5gf256fastr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256fastr3", p521_mqom2cat5gf256fastr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256shortr5", mqom2cat5gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256shortr5", mqom2cat5gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256shortr5", p521_mqom2cat5gf256shortr5, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256shortr5", p521_mqom2cat5gf256shortr5, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256shortr3", mqom2cat5gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "mqom2cat5gf256shortr3", mqom2cat5gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256shortr3", p521_mqom2cat5gf256shortr3, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "p521_mqom2cat5gf256shortr3", p521_mqom2cat5gf256shortr3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest128s", faest128s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest128s", faest128s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest128f", faest128f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest128f", faest128f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest192s", faest192s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest192s", faest192s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest192f", faest192f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest192f", faest192f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest256s", faest256s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest256s", faest256s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faest256f", faest256f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faest256f", faest256f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem128s", faestem128s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem128s", faestem128s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem128f", faestem128f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem128f", faestem128f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem192s", faestem192s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem192s", faestem192s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem192f", faestem192f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem192f", faestem192f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem256s", faestem256s, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem256s", faestem256s, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "faestem256f", faestem256f, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "faestem256f", faestem256f, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat1short", sdithcat1short, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat1short", sdithcat1short, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat1fast", sdithcat1fast, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat1fast", sdithcat1fast, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat3short", sdithcat3short, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat3short", sdithcat3short, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat3fast", sdithcat3fast, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat3fast", sdithcat3fast, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat5short", sdithcat5short, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat5short", sdithcat5short, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "sdithcat5fast", sdithcat5fast, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sdithcat5fast", sdithcat5fast, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q7l10v740m100aes", qruov1q7l10v740m100aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q7l10v740m100aes", qruov1q7l10v740m100aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q7l10v740m100shake", qruov1q7l10v740m100shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q7l10v740m100shake", qruov1q7l10v740m100shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q31l3v165m60aes", qruov1q31l3v165m60aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q31l3v165m60aes", qruov1q31l3v165m60aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q31l3v165m60shake", qruov1q31l3v165m60shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q31l3v165m60shake", qruov1q31l3v165m60shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q31l10v600m70aes", qruov1q31l10v600m70aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q31l10v600m70aes", qruov1q31l10v600m70aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q31l10v600m70shake", qruov1q31l10v600m70shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q31l10v600m70shake", qruov1q31l10v600m70shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q127l3v156m54aes", qruov1q127l3v156m54aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q127l3v156m54aes", qruov1q127l3v156m54aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov1q127l3v156m54shake", qruov1q127l3v156m54shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov1q127l3v156m54shake", qruov1q127l3v156m54shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q7l10v1100m140aes", qruov3q7l10v1100m140aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q7l10v1100m140aes", qruov3q7l10v1100m140aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q7l10v1100m140shake", qruov3q7l10v1100m140shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q7l10v1100m140shake", qruov3q7l10v1100m140shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q31l3v246m87aes", qruov3q31l3v246m87aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q31l3v246m87aes", qruov3q31l3v246m87aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q31l3v246m87shake", qruov3q31l3v246m87shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q31l3v246m87shake", qruov3q31l3v246m87shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q31l10v890m100aes", qruov3q31l10v890m100aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q31l10v890m100aes", qruov3q31l10v890m100aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q31l10v890m100shake", qruov3q31l10v890m100shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q31l10v890m100shake", qruov3q31l10v890m100shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q127l3v228m78aes", qruov3q127l3v228m78aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q127l3v228m78aes", qruov3q127l3v228m78aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov3q127l3v228m78shake", qruov3q127l3v228m78shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov3q127l3v228m78shake", qruov3q127l3v228m78shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q7l10v1490m190aes", qruov5q7l10v1490m190aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q7l10v1490m190aes", qruov5q7l10v1490m190aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q7l10v1490m190shake", qruov5q7l10v1490m190shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q7l10v1490m190shake", qruov5q7l10v1490m190shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q31l3v324m114aes", qruov5q31l3v324m114aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q31l3v324m114aes", qruov5q31l3v324m114aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q31l3v324m114shake", qruov5q31l3v324m114shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q31l3v324m114shake", qruov5q31l3v324m114shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q31l10v1120m120aes", qruov5q31l10v1120m120aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q31l10v1120m120aes", qruov5q31l10v1120m120aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q31l10v1120m120shake", qruov5q31l10v1120m120shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q31l10v1120m120shake", qruov5q31l10v1120m120shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q127l3v306m105aes", qruov5q127l3v306m105aes, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q127l3v306m105aes", qruov5q127l3v306m105aes, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "qruov5q127l3v306m105shake", qruov5q127l3v306m105shake, oqsx,
+             PrivateKeyInfo);
+MAKE_DECODER(, "qruov5q127l3v306m105shake", qruov5q127l3v306m105shake, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "sqisignlvl1", sqisignlvl1, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sqisignlvl1", sqisignlvl1, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p256_sqisignlvl1", p256_sqisignlvl1, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p256_sqisignlvl1", p256_sqisignlvl1, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "sqisignlvl3", sqisignlvl3, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sqisignlvl3", sqisignlvl3, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p384_sqisignlvl3", p384_sqisignlvl3, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p384_sqisignlvl3", p384_sqisignlvl3, oqsx,
+             SubjectPublicKeyInfo);
+MAKE_DECODER(, "sqisignlvl5", sqisignlvl5, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "sqisignlvl5", sqisignlvl5, oqsx, SubjectPublicKeyInfo);
+MAKE_DECODER(, "p521_sqisignlvl5", p521_sqisignlvl5, oqsx, PrivateKeyInfo);
+MAKE_DECODER(, "p521_sqisignlvl5", p521_sqisignlvl5, oqsx,
              SubjectPublicKeyInfo);
 ///// OQS_TEMPLATE_FRAGMENT_DECODER_MAKE_END

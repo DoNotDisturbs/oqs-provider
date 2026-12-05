@@ -615,7 +615,8 @@ kem_nid_end: '0x0250'
 kem_nid_hybrid_end: '0x2FFF'
 # need to edit ssl_local.h macros IS_OQS_KEM_CURVEID and IS_OQS_KEM_HYBRID_CURVEID with the above _end values
 
-# Next free signature ID: 0xff63
+# Next free signature ID: 0xfe9c (code points that no oqs-provider release ever used are nearly
+# exhausted; check all oqs-template/generate.yml* files before assigning)
 sigs:
   # -
     # iso (1)
@@ -993,6 +994,8 @@ sigs:
         enable_tls: true
   -
     family: 'UOV'
+    # NIST Round 2 additional signatures: every parameter set is built (enable: true) so that all of
+    # them can be used through the openssl CLI / EVP interface. TLS advertisement (enable_tls) is unchanged.
     variants:
       -
         name: 'OV_Is'
@@ -1000,7 +1003,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_Is'
         oid: '1.3.9999.9.1.1'
         code_point: '0xff0a'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
@@ -1012,7 +1015,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_Ip'
         oid: '1.3.9999.9.2.1'
         code_point: '0xff0b'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
@@ -1024,7 +1027,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_III'
         oid: '1.3.9999.9.3.1'
         code_point: '0xff0c'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
@@ -1036,7 +1039,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_V'
         oid: '1.3.9999.9.4.1'
         code_point: '0xff0d'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
@@ -1072,7 +1075,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_III_pkc'
         oid: '1.3.9999.9.7.1'
         code_point: '0xff10'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
@@ -1084,7 +1087,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_V_pkc'
         oid: '1.3.9999.9.8.1'
         code_point: '0xff11'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
@@ -1120,7 +1123,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_III_pkc_skc'
         oid: '1.3.9999.9.11.1'
         code_point: '0xff14'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
@@ -1132,7 +1135,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_uov_ov_V_pkc_skc'
         oid: '1.3.9999.9.12.1'
         code_point: '0xff15'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
@@ -1140,6 +1143,13 @@ sigs:
                     'code_point': '0xff21'}]
   -
     family: 'SNOVA'
+    # NIST Round 2 additional signatures: every parameter set in liboqs (all spec parameter sets x
+    # AES/SHAKE x ssk/esk) is built (enable: true) so that all of them can be used through the openssl
+    # CLI / EVP interface. Only the variants already advertised for TLS before the Round 2 update keep
+    # enable_tls: true, to stay below the 64 TLS signature algorithm limit of some servers (see README.md);
+    # switch enable_tls on for other variants as needed.
+    # Sets added for Round 2 use OIDs 1.3.9999.10.31.x onwards (1.3.9999.10.13-30 are taken by the
+    # NIST Round 3 integration of SNOVA, whose parameter sets differ).
     variants:
       -
         name: 'snova2454'
@@ -1159,7 +1169,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_24_5_4_SHAKE'
         oid: '1.3.9999.10.2.1'
         code_point: '0xff3c'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
@@ -1183,7 +1193,7 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_24_5_4_SHAKE_esk'
         oid: '1.3.9999.10.4.1'
         code_point: '0xff40'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
@@ -1202,53 +1212,233 @@ sigs:
                     'oid': '1.3.9999.10.5.2',
                     'code_point': '0xff43'}]
       -
+        name: 'snova37172shake'
+        pretty_name: 'SNOVA_37_17_2_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_17_2_SHAKE'
+        oid: '1.3.9999.10.31.1'
+        code_point: '0xff7b'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.31.2',
+                    'code_point': '0xff7c'}]
+      -
+        name: 'snova37172esk'
+        pretty_name: 'SNOVA_37_17_2_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_17_2_esk'
+        oid: '1.3.9999.10.32.1'
+        code_point: '0xff7d'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.32.2',
+                    'code_point': '0xff7e'}]
+      -
+        name: 'snova37172shakeesk'
+        pretty_name: 'SNOVA_37_17_2_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_17_2_SHAKE_esk'
+        oid: '1.3.9999.10.33.1'
+        code_point: '0xff7f'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.33.2',
+                    'code_point': '0xff80'}]
+      -
         name: 'snova2583'
         pretty_name: 'SNOVA_25_8_3'
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_25_8_3'
         oid: '1.3.9999.10.6.1'
         code_point: '0xff44'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
                     'oid': '1.3.9999.10.6.2',
                     'code_point': '0xff45'}]
       -
+        name: 'snova2583shake'
+        pretty_name: 'SNOVA_25_8_3_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_25_8_3_SHAKE'
+        oid: '1.3.9999.10.34.1'
+        code_point: '0xff81'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.34.2',
+                    'code_point': '0xff82'}]
+      -
+        name: 'snova2583esk'
+        pretty_name: 'SNOVA_25_8_3_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_25_8_3_esk'
+        oid: '1.3.9999.10.35.1'
+        code_point: '0xff83'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.35.2',
+                    'code_point': '0xff84'}]
+      -
+        name: 'snova2583shakeesk'
+        pretty_name: 'SNOVA_25_8_3_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_25_8_3_SHAKE_esk'
+        oid: '1.3.9999.10.36.1'
+        code_point: '0xff85'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.10.36.2',
+                    'code_point': '0xff86'}]
+      -
         name: 'snova56252'
         pretty_name: 'SNOVA_56_25_2'
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_56_25_2'
         oid: '1.3.9999.10.7.1'
         code_point: '0xff46'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.10.7.2',
                     'code_point': '0xff47'}]
       -
+        name: 'snova56252shake'
+        pretty_name: 'SNOVA_56_25_2_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_56_25_2_SHAKE'
+        oid: '1.3.9999.10.37.1'
+        code_point: '0xff87'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.37.2',
+                    'code_point': '0xff88'}]
+      -
+        name: 'snova56252esk'
+        pretty_name: 'SNOVA_56_25_2_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_56_25_2_esk'
+        oid: '1.3.9999.10.38.1'
+        code_point: '0xff89'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.38.2',
+                    'code_point': '0xff8a'}]
+      -
+        name: 'snova56252shakeesk'
+        pretty_name: 'SNOVA_56_25_2_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_56_25_2_SHAKE_esk'
+        oid: '1.3.9999.10.39.1'
+        code_point: '0xff8b'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.39.2',
+                    'code_point': '0xff8c'}]
+      -
         name: 'snova49113'
         pretty_name: 'SNOVA_49_11_3'
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_49_11_3'
         oid: '1.3.9999.10.8.1'
         code_point: '0xff48'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.10.8.2',
                     'code_point': '0xff49'}]
       -
+        name: 'snova49113shake'
+        pretty_name: 'SNOVA_49_11_3_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_49_11_3_SHAKE'
+        oid: '1.3.9999.10.40.1'
+        code_point: '0xff8d'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.40.2',
+                    'code_point': '0xff8e'}]
+      -
+        name: 'snova49113esk'
+        pretty_name: 'SNOVA_49_11_3_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_49_11_3_esk'
+        oid: '1.3.9999.10.41.1'
+        code_point: '0xff8f'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.41.2',
+                    'code_point': '0xff90'}]
+      -
+        name: 'snova49113shakeesk'
+        pretty_name: 'SNOVA_49_11_3_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_49_11_3_SHAKE_esk'
+        oid: '1.3.9999.10.42.1'
+        code_point: '0xff91'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.42.2',
+                    'code_point': '0xff92'}]
+      -
         name: 'snova3784'
         pretty_name: 'SNOVA_37_8_4'
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_8_4'
         oid: '1.3.9999.10.9.1'
         code_point: '0xff4a'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.10.9.2',
                     'code_point': '0xff4b'}]
+      -
+        name: 'snova3784shake'
+        pretty_name: 'SNOVA_37_8_4_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_8_4_SHAKE'
+        oid: '1.3.9999.10.43.1'
+        code_point: '0xff93'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.43.2',
+                    'code_point': '0xff94'}]
+      -
+        name: 'snova3784esk'
+        pretty_name: 'SNOVA_37_8_4_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_8_4_esk'
+        oid: '1.3.9999.10.44.1'
+        code_point: '0xff95'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.44.2',
+                    'code_point': '0xff96'}]
+      -
+        name: 'snova3784shakeesk'
+        pretty_name: 'SNOVA_37_8_4_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_37_8_4_SHAKE_esk'
+        oid: '1.3.9999.10.45.1'
+        code_point: '0xff97'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.45.2',
+                    'code_point': '0xff98'}]
       -
         name: 'snova2455'
         pretty_name: 'SNOVA_24_5_5'
@@ -1262,17 +1452,185 @@ sigs:
                     'oid': '1.3.9999.10.10.2',
                     'code_point': '0xff4d'}]
       -
+        name: 'snova2455shake'
+        pretty_name: 'SNOVA_24_5_5_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_24_5_5_SHAKE'
+        oid: '1.3.9999.10.46.1'
+        code_point: '0xff99'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.46.2',
+                    'code_point': '0xff9a'}]
+      -
+        name: 'snova2455esk'
+        pretty_name: 'SNOVA_24_5_5_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_24_5_5_esk'
+        oid: '1.3.9999.10.47.1'
+        code_point: '0xff9b'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.47.2',
+                    'code_point': '0xff9c'}]
+      -
+        name: 'snova2455shakeesk'
+        pretty_name: 'SNOVA_24_5_5_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_24_5_5_SHAKE_esk'
+        oid: '1.3.9999.10.48.1'
+        code_point: '0xff9d'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.10.48.2',
+                    'code_point': '0xff9e'}]
+      -
+        name: 'snova75332'
+        pretty_name: 'SNOVA_75_33_2'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_75_33_2'
+        oid: '1.3.9999.10.49.1'
+        code_point: '0xff9f'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.49.2',
+                    'code_point': '0xffa0'}]
+      -
+        name: 'snova75332shake'
+        pretty_name: 'SNOVA_75_33_2_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_75_33_2_SHAKE'
+        oid: '1.3.9999.10.50.1'
+        code_point: '0xffa1'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.50.2',
+                    'code_point': '0xffa2'}]
+      -
+        name: 'snova75332esk'
+        pretty_name: 'SNOVA_75_33_2_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_75_33_2_esk'
+        oid: '1.3.9999.10.51.1'
+        code_point: '0xffa3'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.51.2',
+                    'code_point': '0xffa4'}]
+      -
+        name: 'snova75332shakeesk'
+        pretty_name: 'SNOVA_75_33_2_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_75_33_2_SHAKE_esk'
+        oid: '1.3.9999.10.52.1'
+        code_point: '0xffa5'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.52.2',
+                    'code_point': '0xffa6'}]
+      -
+        name: 'snova66153'
+        pretty_name: 'SNOVA_66_15_3'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_66_15_3'
+        oid: '1.3.9999.10.53.1'
+        code_point: '0xffa7'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.53.2',
+                    'code_point': '0xffa8'}]
+      -
+        name: 'snova66153shake'
+        pretty_name: 'SNOVA_66_15_3_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_66_15_3_SHAKE'
+        oid: '1.3.9999.10.54.1'
+        code_point: '0xffa9'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.54.2',
+                    'code_point': '0xffaa'}]
+      -
+        name: 'snova66153esk'
+        pretty_name: 'SNOVA_66_15_3_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_66_15_3_esk'
+        oid: '1.3.9999.10.55.1'
+        code_point: '0xffab'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.55.2',
+                    'code_point': '0xffac'}]
+      -
+        name: 'snova66153shakeesk'
+        pretty_name: 'SNOVA_66_15_3_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_66_15_3_SHAKE_esk'
+        oid: '1.3.9999.10.56.1'
+        code_point: '0xffad'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.56.2',
+                    'code_point': '0xffae'}]
+      -
         name: 'snova60104'
         pretty_name: 'SNOVA_60_10_4'
         oqs_meth: 'OQS_SIG_alg_snova_SNOVA_60_10_4'
         oid: '1.3.9999.10.11.1'
         code_point: '0xff4e'
-        enable: false
+        enable: true
         enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
                     'oid': '1.3.9999.10.11.2',
                     'code_point': '0xff4f'}]
+      -
+        name: 'snova60104shake'
+        pretty_name: 'SNOVA_60_10_4_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_60_10_4_SHAKE'
+        oid: '1.3.9999.10.57.1'
+        code_point: '0xffaf'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.57.2',
+                    'code_point': '0xffb0'}]
+      -
+        name: 'snova60104esk'
+        pretty_name: 'SNOVA_60_10_4_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_60_10_4_esk'
+        oid: '1.3.9999.10.58.1'
+        code_point: '0xffb1'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.58.2',
+                    'code_point': '0xffb2'}]
+      -
+        name: 'snova60104shakeesk'
+        pretty_name: 'SNOVA_60_10_4_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_60_10_4_SHAKE_esk'
+        oid: '1.3.9999.10.59.1'
+        code_point: '0xffb3'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.59.2',
+                    'code_point': '0xffb4'}]
       -
         name: 'snova2965'
         pretty_name: 'SNOVA_29_6_5'
@@ -1285,6 +1643,42 @@ sigs:
                     'pretty_name': 'ECDSA p521',
                     'oid': '1.3.9999.10.12.2',
                     'code_point': '0xff52'}]
+      -
+        name: 'snova2965shake'
+        pretty_name: 'SNOVA_29_6_5_SHAKE'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_29_6_5_SHAKE'
+        oid: '1.3.9999.10.60.1'
+        code_point: '0xffb5'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.60.2',
+                    'code_point': '0xffb6'}]
+      -
+        name: 'snova2965esk'
+        pretty_name: 'SNOVA_29_6_5_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_29_6_5_esk'
+        oid: '1.3.9999.10.61.1'
+        code_point: '0xffb7'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.61.2',
+                    'code_point': '0xffb8'}]
+      -
+        name: 'snova2965shakeesk'
+        pretty_name: 'SNOVA_29_6_5_SHAKE_esk'
+        oqs_meth: 'OQS_SIG_alg_snova_SNOVA_29_6_5_SHAKE_esk'
+        oid: '1.3.9999.10.62.1'
+        code_point: '0xffb9'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.10.62.2',
+                    'code_point': '0xffba'}]
   -
     family: 'SLH-DSA'
     variants:
@@ -1398,13 +1792,63 @@ sigs:
         openssl_version: 3.5.0
   -
     family: 'MQOM'
-    # NOTE: for MQOM, all the signature variants present in liboqs are compatible with RFC 8446, and could be
-    # enabled with "enable: true" and "enable_tls: true". We however limit the fully enabled variants to the MQOM
-    # "Fast R5" ones in order to leave room for other signatures: if one wants to test the disabled MQOM variants,
-    # one can explicitly enable them below. For the disabled variants, we use "enable: false" and "enable_tls: true" since
-    # they are disabled by default but are still compatible with TLS: switch to "enable: true" to activate them for your
-    # local compilation.
+    # NOTE: for MQOM, all the signature variants present in liboqs are compatible with RFC 8446.
+    # NIST Round 2 additional signatures: every parameter set in liboqs (GF(2), GF(16) and GF(256);
+    # fast/short; r3/r5) is built (enable: true) so that all of them can be used through the openssl
+    # CLI / EVP interface. Only the MQOM "Fast R5" GF(16) variants are advertised for TLS
+    # (enable_tls: true) in order to stay below the 64 TLS signature algorithm limit of some servers
+    # (see README.md): switch enable_tls on for other variants as needed.
+    # Sets added for Round 2 use OIDs 1.3.9999.11.<cat>.21 onwards (1.3.9999.11.<cat>.9-20 are taken by
+    # the NIST Round 3 (MQOM v3) integration).
     variants:
+      -
+        name: 'mqom2cat1gf2fastr5'
+        pretty_name: 'mqom2_cat1_gf2_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf2_fast_r5'
+        oid: '1.3.9999.11.1.21'
+        code_point: '0xffbb'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.22',
+                    'code_point': '0xffbc'}]
+      -
+        name: 'mqom2cat1gf2fastr3'
+        pretty_name: 'mqom2_cat1_gf2_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf2_fast_r3'
+        oid: '1.3.9999.11.1.23'
+        code_point: '0xffbd'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.24',
+                    'code_point': '0xffbe'}]
+      -
+        name: 'mqom2cat1gf2shortr5'
+        pretty_name: 'mqom2_cat1_gf2_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf2_short_r5'
+        oid: '1.3.9999.11.1.25'
+        code_point: '0xffbf'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.26',
+                    'code_point': '0xffc0'}]
+      -
+        name: 'mqom2cat1gf2shortr3'
+        pretty_name: 'mqom2_cat1_gf2_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf2_short_r3'
+        oid: '1.3.9999.11.1.27'
+        code_point: '0xffc1'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.28',
+                    'code_point': '0xffc2'}]
       -
         name: 'mqom2cat1gf16fastr5'
         pretty_name: 'mqom2_cat1_gf16_fast_r5'
@@ -1423,8 +1867,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf16_fast_r3'
         oid: '1.3.9999.11.1.3'
         code_point: '0xff65'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
                     'oid': '1.3.9999.11.1.4',
@@ -1435,8 +1879,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf16_short_r5'
         oid: '1.3.9999.11.1.5'
         code_point: '0xff67'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
                     'oid': '1.3.9999.11.1.6',
@@ -1447,12 +1891,108 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf16_short_r3'
         oid: '1.3.9999.11.1.7'
         code_point: '0xff69'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p256',
                     'pretty_name': 'ECDSA p256',
                     'oid': '1.3.9999.11.1.8',
                     'code_point': '0xff6a'}]
+      -
+        name: 'mqom2cat1gf256fastr5'
+        pretty_name: 'mqom2_cat1_gf256_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf256_fast_r5'
+        oid: '1.3.9999.11.1.29'
+        code_point: '0xffc3'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.30',
+                    'code_point': '0xffc4'}]
+      -
+        name: 'mqom2cat1gf256fastr3'
+        pretty_name: 'mqom2_cat1_gf256_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf256_fast_r3'
+        oid: '1.3.9999.11.1.31'
+        code_point: '0xffc5'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.32',
+                    'code_point': '0xffc6'}]
+      -
+        name: 'mqom2cat1gf256shortr5'
+        pretty_name: 'mqom2_cat1_gf256_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf256_short_r5'
+        oid: '1.3.9999.11.1.33'
+        code_point: '0xffc7'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.34',
+                    'code_point': '0xffc8'}]
+      -
+        name: 'mqom2cat1gf256shortr3'
+        pretty_name: 'mqom2_cat1_gf256_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat1_gf256_short_r3'
+        oid: '1.3.9999.11.1.35'
+        code_point: '0xffc9'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.11.1.36',
+                    'code_point': '0xffca'}]
+      -
+        name: 'mqom2cat3gf2fastr5'
+        pretty_name: 'mqom2_cat3_gf2_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf2_fast_r5'
+        oid: '1.3.9999.11.3.21'
+        code_point: '0xffcb'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.22',
+                    'code_point': '0xffcc'}]
+      -
+        name: 'mqom2cat3gf2fastr3'
+        pretty_name: 'mqom2_cat3_gf2_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf2_fast_r3'
+        oid: '1.3.9999.11.3.23'
+        code_point: '0xffcd'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.24',
+                    'code_point': '0xffce'}]
+      -
+        name: 'mqom2cat3gf2shortr5'
+        pretty_name: 'mqom2_cat3_gf2_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf2_short_r5'
+        oid: '1.3.9999.11.3.25'
+        code_point: '0xffcf'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.26',
+                    'code_point': '0xffd0'}]
+      -
+        name: 'mqom2cat3gf2shortr3'
+        pretty_name: 'mqom2_cat3_gf2_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf2_short_r3'
+        oid: '1.3.9999.11.3.27'
+        code_point: '0xffd1'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.28',
+                    'code_point': '0xffd2'}]
       -
         name: 'mqom2cat3gf16fastr5'
         pretty_name: 'mqom2_cat3_gf16_fast_r5'
@@ -1471,8 +2011,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf16_fast_r3'
         oid: '1.3.9999.11.3.3'
         code_point: '0xff6d'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.11.3.4',
@@ -1483,8 +2023,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf16_short_r5'
         oid: '1.3.9999.11.3.5'
         code_point: '0xff6f'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.11.3.6',
@@ -1495,12 +2035,108 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf16_short_r3'
         oid: '1.3.9999.11.3.7'
         code_point: '0xff71'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p384',
                     'pretty_name': 'ECDSA p384',
                     'oid': '1.3.9999.11.3.8',
                     'code_point': '0xff72'}]
+      -
+        name: 'mqom2cat3gf256fastr5'
+        pretty_name: 'mqom2_cat3_gf256_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf256_fast_r5'
+        oid: '1.3.9999.11.3.29'
+        code_point: '0xffd3'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.30',
+                    'code_point': '0xffd4'}]
+      -
+        name: 'mqom2cat3gf256fastr3'
+        pretty_name: 'mqom2_cat3_gf256_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf256_fast_r3'
+        oid: '1.3.9999.11.3.31'
+        code_point: '0xffd5'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.32',
+                    'code_point': '0xffd6'}]
+      -
+        name: 'mqom2cat3gf256shortr5'
+        pretty_name: 'mqom2_cat3_gf256_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf256_short_r5'
+        oid: '1.3.9999.11.3.33'
+        code_point: '0xffd7'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.34',
+                    'code_point': '0xffd8'}]
+      -
+        name: 'mqom2cat3gf256shortr3'
+        pretty_name: 'mqom2_cat3_gf256_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat3_gf256_short_r3'
+        oid: '1.3.9999.11.3.35'
+        code_point: '0xffd9'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.11.3.36',
+                    'code_point': '0xffda'}]
+      -
+        name: 'mqom2cat5gf2fastr5'
+        pretty_name: 'mqom2_cat5_gf2_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf2_fast_r5'
+        oid: '1.3.9999.11.5.21'
+        code_point: '0xffdb'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.22',
+                    'code_point': '0xffdc'}]
+      -
+        name: 'mqom2cat5gf2fastr3'
+        pretty_name: 'mqom2_cat5_gf2_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf2_fast_r3'
+        oid: '1.3.9999.11.5.23'
+        code_point: '0xffdd'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.24',
+                    'code_point': '0xffde'}]
+      -
+        name: 'mqom2cat5gf2shortr5'
+        pretty_name: 'mqom2_cat5_gf2_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf2_short_r5'
+        oid: '1.3.9999.11.5.25'
+        code_point: '0xffdf'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.26',
+                    'code_point': '0xffe0'}]
+      -
+        name: 'mqom2cat5gf2shortr3'
+        pretty_name: 'mqom2_cat5_gf2_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf2_short_r3'
+        oid: '1.3.9999.11.5.27'
+        code_point: '0xffe1'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.28',
+                    'code_point': '0xffe2'}]
       -
         name: 'mqom2cat5gf16fastr5'
         pretty_name: 'mqom2_cat5_gf16_fast_r5'
@@ -1519,8 +2155,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf16_fast_r3'
         oid: '1.3.9999.11.5.3'
         code_point: '0xff75'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
                     'oid': '1.3.9999.11.5.4',
@@ -1531,8 +2167,8 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf16_short_r5'
         oid: '1.3.9999.11.5.5'
         code_point: '0xff77'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
                     'oid': '1.3.9999.11.5.6',
@@ -1543,9 +2179,466 @@ sigs:
         oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf16_short_r3'
         oid: '1.3.9999.11.5.7'
         code_point: '0xff79'
-        enable: false
-        enable_tls: true
+        enable: true
+        enable_tls: false
         mix_with: [{'name': 'p521',
                     'pretty_name': 'ECDSA p521',
                     'oid': '1.3.9999.11.5.8',
                     'code_point': '0xff7a'}]
+      -
+        name: 'mqom2cat5gf256fastr5'
+        pretty_name: 'mqom2_cat5_gf256_fast_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf256_fast_r5'
+        oid: '1.3.9999.11.5.29'
+        code_point: '0xffe3'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.30',
+                    'code_point': '0xffe4'}]
+      -
+        name: 'mqom2cat5gf256fastr3'
+        pretty_name: 'mqom2_cat5_gf256_fast_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf256_fast_r3'
+        oid: '1.3.9999.11.5.31'
+        code_point: '0xffe5'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.32',
+                    'code_point': '0xffe6'}]
+      -
+        name: 'mqom2cat5gf256shortr5'
+        pretty_name: 'mqom2_cat5_gf256_short_r5'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf256_short_r5'
+        oid: '1.3.9999.11.5.33'
+        code_point: '0xffe7'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.34',
+                    'code_point': '0xffe8'}]
+      -
+        name: 'mqom2cat5gf256shortr3'
+        pretty_name: 'mqom2_cat5_gf256_short_r3'
+        oqs_meth: 'OQS_SIG_alg_mqom_mqom2_cat5_gf256_short_r3'
+        oid: '1.3.9999.11.5.35'
+        code_point: '0xffe9'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.11.5.36',
+                    'code_point': '0xffea'}]
+  -
+    family: 'FAEST'
+    # Pure (non-hybrid) only, like CROSS: large signatures and limited free private-use code points.
+    # OID arc 1.3.9999.16 (1.3.9999.12 is used by the NIST Round 3 integration of FAEST).
+    # NIST Round 2 additional signatures: every parameter set is built (enable: true) so that all of
+    # them can be used through the openssl CLI / EVP interface. Only one representative is advertised
+    # for TLS (enable_tls: true) to stay below the 64 TLS signature algorithm limit of some servers
+    # (see README.md); switch enable_tls on for other variants as needed.
+    variants:
+      -
+        name: 'faest128s'
+        pretty_name: 'FAEST-128s'
+        oqs_meth: 'OQS_SIG_alg_faest_128s'
+        oid: '1.3.9999.16.1.1'
+        code_point: '0xffeb'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faest128f'
+        pretty_name: 'FAEST-128f'
+        oqs_meth: 'OQS_SIG_alg_faest_128f'
+        oid: '1.3.9999.16.2.1'
+        code_point: '0xffec'
+        enable: true
+        enable_tls: true
+      -
+        name: 'faest192s'
+        pretty_name: 'FAEST-192s'
+        oqs_meth: 'OQS_SIG_alg_faest_192s'
+        oid: '1.3.9999.16.3.1'
+        code_point: '0xffed'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faest192f'
+        pretty_name: 'FAEST-192f'
+        oqs_meth: 'OQS_SIG_alg_faest_192f'
+        oid: '1.3.9999.16.4.1'
+        code_point: '0xffee'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faest256s'
+        pretty_name: 'FAEST-256s'
+        oqs_meth: 'OQS_SIG_alg_faest_256s'
+        oid: '1.3.9999.16.5.1'
+        code_point: '0xffef'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faest256f'
+        pretty_name: 'FAEST-256f'
+        oqs_meth: 'OQS_SIG_alg_faest_256f'
+        oid: '1.3.9999.16.6.1'
+        code_point: '0xfff0'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem128s'
+        pretty_name: 'FAEST-EM-128s'
+        oqs_meth: 'OQS_SIG_alg_faest_em_128s'
+        oid: '1.3.9999.16.7.1'
+        code_point: '0xfff1'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem128f'
+        pretty_name: 'FAEST-EM-128f'
+        oqs_meth: 'OQS_SIG_alg_faest_em_128f'
+        oid: '1.3.9999.16.8.1'
+        code_point: '0xfff2'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem192s'
+        pretty_name: 'FAEST-EM-192s'
+        oqs_meth: 'OQS_SIG_alg_faest_em_192s'
+        oid: '1.3.9999.16.9.1'
+        code_point: '0xfff3'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem192f'
+        pretty_name: 'FAEST-EM-192f'
+        oqs_meth: 'OQS_SIG_alg_faest_em_192f'
+        oid: '1.3.9999.16.10.1'
+        code_point: '0xfff4'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem256s'
+        pretty_name: 'FAEST-EM-256s'
+        oqs_meth: 'OQS_SIG_alg_faest_em_256s'
+        oid: '1.3.9999.16.11.1'
+        code_point: '0xfff5'
+        enable: true
+        enable_tls: false
+      -
+        name: 'faestem256f'
+        pretty_name: 'FAEST-EM-256f'
+        oqs_meth: 'OQS_SIG_alg_faest_em_256f'
+        oid: '1.3.9999.16.12.1'
+        code_point: '0xfff6'
+        enable: true
+        enable_tls: false
+  -
+    family: 'SDitH'
+    # Pure (non-hybrid) only, like CROSS: large signatures and limited free private-use code points.
+    # OID arc 1.3.9999.17 (1.3.9999.13 is used by the NIST Round 3 integration of SDitH).
+    # NIST Round 2 additional signatures: every parameter set is built (enable: true) so that all of
+    # them can be used through the openssl CLI / EVP interface. Only one representative is advertised
+    # for TLS (enable_tls: true) to stay below the 64 TLS signature algorithm limit of some servers
+    # (see README.md); switch enable_tls on for other variants as needed.
+    variants:
+      -
+        name: 'sdithcat1short'
+        pretty_name: 'SDitH-CAT1-SHORT'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat1_short'
+        oid: '1.3.9999.17.1.1'
+        code_point: '0xfff7'
+        enable: true
+        enable_tls: false
+      -
+        name: 'sdithcat1fast'
+        pretty_name: 'SDitH-CAT1-FAST'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat1_fast'
+        oid: '1.3.9999.17.2.1'
+        code_point: '0xfff8'
+        enable: true
+        enable_tls: true
+      -
+        name: 'sdithcat3short'
+        pretty_name: 'SDitH-CAT3-SHORT'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat3_short'
+        oid: '1.3.9999.17.3.1'
+        code_point: '0xfff9'
+        enable: true
+        enable_tls: false
+      -
+        name: 'sdithcat3fast'
+        pretty_name: 'SDitH-CAT3-FAST'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat3_fast'
+        oid: '1.3.9999.17.4.1'
+        code_point: '0xfffa'
+        enable: true
+        enable_tls: false
+      -
+        name: 'sdithcat5short'
+        pretty_name: 'SDitH-CAT5-SHORT'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat5_short'
+        oid: '1.3.9999.17.5.1'
+        code_point: '0xfffb'
+        enable: true
+        enable_tls: false
+      -
+        name: 'sdithcat5fast'
+        pretty_name: 'SDitH-CAT5-FAST'
+        oqs_meth: 'OQS_SIG_alg_sdith_cat5_fast'
+        oid: '1.3.9999.17.6.1'
+        code_point: '0xfffc'
+        enable: true
+        enable_tls: false
+  -
+    family: 'QR-UOV'
+    # Pure (non-hybrid) only, like CROSS: large public keys and limited free private-use code points.
+    # Level 3/5 public keys (34-174 KB) exceed or approach OpenSSL's default 100KB max_cert_list.
+    # OID arc 1.3.9999.18 (1.3.9999.14 is used by the NIST Round 3 integration of QR-UOV).
+    # NIST Round 2 additional signatures: every parameter set is built (enable: true) so that all of
+    # them can be used through the openssl CLI / EVP interface. Only one representative is advertised
+    # for TLS (enable_tls: true) to stay below the 64 TLS signature algorithm limit of some servers
+    # (see README.md); switch enable_tls on for other variants as needed.
+    variants:
+      -
+        name: 'qruov1q7l10v740m100aes'
+        pretty_name: 'qruov1q7l10v740m100aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q7l10_aes'
+        oid: '1.3.9999.18.1.1'
+        code_point: '0xfffd'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q7l10v740m100shake'
+        pretty_name: 'qruov1q7l10v740m100shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q7l10_shake'
+        oid: '1.3.9999.18.2.1'
+        code_point: '0xfffe'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q31l3v165m60aes'
+        pretty_name: 'qruov1q31l3v165m60aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q31l3_aes'
+        oid: '1.3.9999.18.3.1'
+        code_point: '0xffff'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q31l3v165m60shake'
+        pretty_name: 'qruov1q31l3v165m60shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q31l3_shake'
+        oid: '1.3.9999.18.4.1'
+        code_point: '0xfe03'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q31l10v600m70aes'
+        pretty_name: 'qruov1q31l10v600m70aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q31l10_aes'
+        oid: '1.3.9999.18.5.1'
+        code_point: '0xfe04'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q31l10v600m70shake'
+        pretty_name: 'qruov1q31l10v600m70shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q31l10_shake'
+        oid: '1.3.9999.18.6.1'
+        code_point: '0xfe05'
+        enable: true
+        enable_tls: true
+      -
+        name: 'qruov1q127l3v156m54aes'
+        pretty_name: 'qruov1q127l3v156m54aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q127l3_aes'
+        oid: '1.3.9999.18.7.1'
+        code_point: '0xfe06'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov1q127l3v156m54shake'
+        pretty_name: 'qruov1q127l3v156m54shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_1q127l3_shake'
+        oid: '1.3.9999.18.8.1'
+        code_point: '0xfe07'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q7l10v1100m140aes'
+        pretty_name: 'qruov3q7l10v1100m140aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q7l10_aes'
+        oid: '1.3.9999.18.9.1'
+        code_point: '0xfe08'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q7l10v1100m140shake'
+        pretty_name: 'qruov3q7l10v1100m140shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q7l10_shake'
+        oid: '1.3.9999.18.10.1'
+        code_point: '0xfe09'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q31l3v246m87aes'
+        pretty_name: 'qruov3q31l3v246m87aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q31l3_aes'
+        oid: '1.3.9999.18.11.1'
+        code_point: '0xfe0a'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q31l3v246m87shake'
+        pretty_name: 'qruov3q31l3v246m87shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q31l3_shake'
+        oid: '1.3.9999.18.12.1'
+        code_point: '0xfe10'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q31l10v890m100aes'
+        pretty_name: 'qruov3q31l10v890m100aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q31l10_aes'
+        oid: '1.3.9999.18.13.1'
+        code_point: '0xfe11'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q31l10v890m100shake'
+        pretty_name: 'qruov3q31l10v890m100shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q31l10_shake'
+        oid: '1.3.9999.18.14.1'
+        code_point: '0xfe12'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q127l3v228m78aes'
+        pretty_name: 'qruov3q127l3v228m78aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q127l3_aes'
+        oid: '1.3.9999.18.15.1'
+        code_point: '0xfe13'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov3q127l3v228m78shake'
+        pretty_name: 'qruov3q127l3v228m78shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_3q127l3_shake'
+        oid: '1.3.9999.18.16.1'
+        code_point: '0xfe14'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q7l10v1490m190aes'
+        pretty_name: 'qruov5q7l10v1490m190aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q7l10_aes'
+        oid: '1.3.9999.18.17.1'
+        code_point: '0xfe22'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q7l10v1490m190shake'
+        pretty_name: 'qruov5q7l10v1490m190shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q7l10_shake'
+        oid: '1.3.9999.18.18.1'
+        code_point: '0xfe23'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q31l3v324m114aes'
+        pretty_name: 'qruov5q31l3v324m114aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q31l3_aes'
+        oid: '1.3.9999.18.19.1'
+        code_point: '0xfe24'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q31l3v324m114shake'
+        pretty_name: 'qruov5q31l3v324m114shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q31l3_shake'
+        oid: '1.3.9999.18.20.1'
+        code_point: '0xfe25'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q31l10v1120m120aes'
+        pretty_name: 'qruov5q31l10v1120m120aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q31l10_aes'
+        oid: '1.3.9999.18.21.1'
+        code_point: '0xfe26'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q31l10v1120m120shake'
+        pretty_name: 'qruov5q31l10v1120m120shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q31l10_shake'
+        oid: '1.3.9999.18.22.1'
+        code_point: '0xfe2a'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q127l3v306m105aes'
+        pretty_name: 'qruov5q127l3v306m105aes'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q127l3_aes'
+        oid: '1.3.9999.18.23.1'
+        code_point: '0xfe2b'
+        enable: true
+        enable_tls: false
+      -
+        name: 'qruov5q127l3v306m105shake'
+        pretty_name: 'qruov5q127l3v306m105shake'
+        oqs_meth: 'OQS_SIG_alg_qruov_5q127l3_shake'
+        oid: '1.3.9999.18.24.1'
+        code_point: '0xfe2c'
+        enable: true
+        enable_tls: false
+  -
+    family: 'SQIsign'
+    # Small keys and signatures: hybrid with ECDSA like MAYO.
+    # OID arc 1.3.9999.19 (1.3.9999.15 is used by the NIST Round 3 integration of SQIsign).
+    # NIST Round 2 additional signatures: every parameter set is built (enable: true) so that all of
+    # them can be used through the openssl CLI / EVP interface. Only one representative is advertised
+    # for TLS (enable_tls: true) to stay below the 64 TLS signature algorithm limit of some servers
+    # (see README.md); switch enable_tls on for other variants as needed.
+    variants:
+      -
+        name: 'sqisignlvl1'
+        pretty_name: 'SQIsign-lvl1'
+        oqs_meth: 'OQS_SIG_alg_sqisign_lvl1'
+        oid: '1.3.9999.19.1.1'
+        code_point: '0xfe2d'
+        enable: true
+        enable_tls: true
+        mix_with: [{'name': 'p256',
+                    'pretty_name': 'ECDSA p256',
+                    'oid': '1.3.9999.19.1.2',
+                    'code_point': '0xfe2e'}]
+      -
+        name: 'sqisignlvl3'
+        pretty_name: 'SQIsign-lvl3'
+        oqs_meth: 'OQS_SIG_alg_sqisign_lvl3'
+        oid: '1.3.9999.19.2.1'
+        code_point: '0xfe2f'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p384',
+                    'pretty_name': 'ECDSA p384',
+                    'oid': '1.3.9999.19.2.2',
+                    'code_point': '0xfe99'}]
+      -
+        name: 'sqisignlvl5'
+        pretty_name: 'SQIsign-lvl5'
+        oqs_meth: 'OQS_SIG_alg_sqisign_lvl5'
+        oid: '1.3.9999.19.3.1'
+        code_point: '0xfe9a'
+        enable: true
+        enable_tls: false
+        mix_with: [{'name': 'p521',
+                    'pretty_name': 'ECDSA p521',
+                    'oid': '1.3.9999.19.3.2',
+                    'code_point': '0xfe9b'}]
